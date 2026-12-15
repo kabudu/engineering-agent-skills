@@ -2,7 +2,7 @@
 
 Reusable agent skills for engineering rigour, workflow discipline, and AI-assisted development.
 
-This repository is a public catalogue of portable skills that follow the open Agent Skills format. Each skill lives in its own folder under `skills/` and can be installed in compatible tools such as Codex, Claude Code, and Cursor.
+This repository is a public catalogue of portable skills that follow the open Agent Skills format. Each skill lives in its own folder under `skills/` and can be installed in compatible tools such as Codex, Claude Code, and Grok Build (formerly Cursor).
 
 ## Skills
 
@@ -39,9 +39,9 @@ cd engineering-agent-skills
 
 The examples below use symlinks where the host supports them so that a later `git pull` updates every installed skill automatically.
 
-## Install with Codex
+## Install with Codex or Grok Build
 
-Codex discovers personal skills in `~/.agents/skills` and supports symlinked skill folders.
+For local use, install each skill once in `~/.agents/skills/`. Codex, the Grok Build Agents Window and the Grok Build Terminal UI all read this directory. If you already installed the skill here for Codex, you can skip this step.
 
 ```sh
 mkdir -p ~/.agents/skills
@@ -49,6 +49,19 @@ ln -s "$PWD/skills/lazarus-mode" ~/.agents/skills/lazarus-mode
 ```
 
 Codex normally detects skill changes automatically. If the skill does not appear, restart Codex.
+
+### Grok Build installation options
+
+For a narrower installation, choose one of these directories instead of the shared location.
+
+| Use case | Personal skill directory |
+| --- | --- |
+| Terminal UI only | `~/.grok/skills/` |
+| Agents Window, including optional Cloud Agents sync | `~/.cursor/skills/` |
+
+For a local installation, replace both occurrences of `~/.agents/skills` in the commands above with your chosen directory. Existing Cursor installations in `~/.cursor/skills/` still work in the Agents Window.
+
+Only `~/.cursor/skills/` supports personal skill sync to Cloud Agents. To enable it, open **Settings → Agents → Context and Tools** and turn on **Sync Skills for Cloud Agents**. Grok Build moves the contents of that directory into synced storage. See the [Grok Build skills guide](https://docs.grok.com/build/agents-window/skills) for details.
 
 ## Install with Claude Code
 
@@ -60,17 +73,6 @@ ln -s "$PWD/skills/lazarus-mode" ~/.claude/skills/lazarus-mode
 ```
 
 Claude Code watches an existing skills directory for changes. If you created `~/.claude/skills` while Claude Code was running, restart it once.
-
-## Install with Cursor
-
-Cursor discovers personal skills in `~/.cursor/skills`:
-
-```sh
-mkdir -p ~/.cursor/skills
-ln -s "$PWD/skills/lazarus-mode" ~/.cursor/skills/lazarus-mode
-```
-
-Restart Cursor if the skill does not appear in its skills list.
 
 ## Updating
 
