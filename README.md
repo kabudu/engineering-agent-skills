@@ -15,6 +15,21 @@ This repository is a public catalogue of portable skills that follow the open Ag
 | [`rust-review`](skills/rust-review) | Rust review guidance for evidence-backed correctness, safety, and compatibility findings; independently installable. |
 | [`pr-splitter`](skills/pr-splitter) | Decompose oversized pull requests into dependency-aware, reviewable PRs while preserving their combined behaviour. |
 
+### Focused engineering skills
+
+| Skill | Purpose |
+| --- | --- |
+| [`scientific-validation`](skills/scientific-validation) | Test whether a model or algorithm supports a specific claim. |
+| [`benchmark-engineering`](skills/benchmark-engineering) | Measure performance changes under comparable workloads. |
+| [`product-polish`](skills/product-polish) | Check visual quality and whether users can finish key journeys. |
+| [`portfolio-intelligence`](skills/portfolio-intelligence) | Rank projects by value, maintenance risk and evidence. |
+| [`research-novelty-audit`](skills/research-novelty-audit) | Find the closest prior work and narrow originality claims. |
+| [`opensource-adoption`](skills/opensource-adoption) | Reproduce a newcomer’s path from discovery to first success. |
+| [`production-readiness`](skills/production-readiness) | Review rollout risk, operational ownership and recovery. |
+| [`apple-silicon-performance`](skills/apple-silicon-performance) | Compare native CPU and GPU paths on Apple Silicon. |
+
+Each focused skill is a single, independently installable file. Use the folder name in place of `lazarus-mode` in both paths in the installation examples below.
+
 ## Clone the repository
 
 ```sh
@@ -81,6 +96,14 @@ Optional companion files, templates, scripts, or agent metadata should live insi
 
 ```text
 skills/
+  apple-silicon-performance/SKILL.md
+  benchmark-engineering/SKILL.md
+  opensource-adoption/SKILL.md
+  portfolio-intelligence/SKILL.md
+  product-polish/SKILL.md
+  production-readiness/SKILL.md
+  research-novelty-audit/SKILL.md
+  scientific-validation/SKILL.md
   lazarus-mode/
     SKILL.md
     agents/
