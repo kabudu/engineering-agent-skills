@@ -37,3 +37,9 @@ Exercise secondary clicks, wheel events and held reveal keys over focused naviga
 List each prerequisite and the earliest point where it should matter. Exercise independent paths in both orders and try each gate with every proper subset of its requirements. Backtrack and reload between steps. Check that collecting an optional clue late still works and that revisiting a solved puzzle cannot grant the reward twice. For a small graph, enumerate reachable states and check that every one has a path to a valid ending.
 
 Load the actual authored answers through the shipping parser. Compare them with inputs produced by real controls and repeat after a save round trip. Numeric types, string normalization and ordering can change across serialization. For short codes test every combination against an independently specified answer. After each rejection try the correct input without restarting. Include a deliberately broken fixture that makes the correct input fail.
+
+## Detect stranded cycles
+
+A winning route and an exit from every room can coexist with an inescapable loop. Collect directed transitions from the game, including backtracking, withdrawal and reload. Keep distinct states when location, items or knowledge change future actions. Canonicalize equivalent states. Explore from the start, then follow reversed edges from every accepted ending. Every reachable state should be in that second set.
+
+Run `python3 scripts/check_routes.py graph.json` from the skill directory. Supply a JSON adjacency map, for example `{"start":"a","ends":["c"],"edges":{"a":["b","c"],"b":["a"],"c":[]}}`. Exit 0 means the supplied graph passes. Exit 1 reports unreachable or stranded states and a shortest path to the first reachable trap if present. Exit 2 indicates invalid input. A missing transition can create a false alarm. An omitted state can hide a defect. Confirm reported paths in the actual game and disclose omitted actions.
