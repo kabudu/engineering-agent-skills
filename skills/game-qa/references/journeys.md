@@ -19,6 +19,8 @@ Map state transitions before counting clicks. A useful row looks like this.
 
 ## Save and restore
 
+After adding a system with numeric defaults, round-trip a pristine profile and a save from an earlier location through the actual serializer before unlocking it. Verify Continue and the first unlock. Some formats decode integers as floats. Accept equivalent integral values after validating type and range, reject fractional or forged progress, and check older profiles without the new fields.
+
 Record the save contract. Distinguish checkpoint progress, transient animation and durable preferences. Quit and relaunch at the start, before and after each irreversible transition, during a conversation and at completion. Compare inventory, unlocked targets, characters, log, goals and settings. Verify the restored game remains finishable. Test absent, malformed, older and unwritable profiles in isolation. Preserve a known-good save through a failed write. Check for silent resets and leftover test profiles.
 
 ## Controls and legibility
