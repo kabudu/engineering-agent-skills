@@ -8,6 +8,8 @@ Record platform, hardware, engine and export version, graphics API, actual rende
 - Build into a dedicated staging directory from the intended revision. Verify startup scene, version, resources, fonts, notices, save location, import filters and absence of test data, secrets or proprietary source masters. Launch the real executable without a test script. Run the critical path again from an extracted copy of the exact distribution archive with a clean profile.
 - Check archive integrity and platform-specific signing or installation requirements within authorization. Report local verification, signing, platform review, distribution and player testing separately. Never publish, notarize or transmit private materials just because a build passed.
 
+During a timed route, count frames outside the expected gameplay state. A script can continue to change scenes behind a pause menu and produce plausible frame times. Reject interrupted trials, preserve the interruption count and rerun the entire route. Report pause recovery separately.
+
 When frame intervals fluctuate, bracket active play with two short control periods at the same resolution, refresh and cap. Disable scene logic and hide the scene during controls. Measure update through draw submission separately from wall time. Document what still runs. A slow control signals uncertainty about attribution. It does not waive the player-visible budget.
 
 ## Stress and shutdown
