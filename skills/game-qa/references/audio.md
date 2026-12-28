@@ -20,3 +20,7 @@ Make a cue sheet covering state, trigger, expected onset, source, bus, position,
 ## Distinguish interrupted playback from a mixer defect
 
 Record the expected screen and playback state during every timed wait. A window losing focus can pause the simulation while the capture keeps recording. If multiple unrelated cues fail together, inspect the first affected frame and note when the game left the expected screen. Keep the failed evidence, repeat in isolation and require one uninterrupted pass. Exercise intentional focus loss and resume separately. Never disable the player's pause behaviour to make a test pass.
+
+## Cast clarity
+
+Compare adjacent speakers on the same exchange before and after a mix change, first isolated and then over the score. Listen without the portraits or subtitles. Check low-frequency masking and intelligibility at matched playback level. Confirm each actor reaches the intended dialogue bus, including new scene variants. A different bus name or pitch setting alone cannot demonstrate distinct performances. When speed changes, check mouth cues against source time, subtitle holds against playback duration and pause recovery against both clocks. Audition the end of every generated batch for unintended speaker changes.
