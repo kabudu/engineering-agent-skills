@@ -9,6 +9,10 @@ Inventory every actor, portrait, prop, camera state and effect. Include idle, tu
 5. Inspect eyelid shape at partial and full closure, hair and glasses, mouth corners, teeth, tongue, jaw, portrait crop and speaker reaction. Verify the base painting cannot show a second expression. Check silent and delayed lines, skip, pause, close-up and return.
 6. Inspect menus and overlays over bright and dark backgrounds. Look for camera shake, clipped text, hidden targets, cursor mismatch, pop-in, texture shimmer and sudden brightness changes. Recheck in reduced motion.
 
+## Stopping beside interactive objects
+
+Walk to every hotspot from both directions. Inspect the frame after the character settles and again after closing the interaction. A valid click target can still place the player over a companion’s face or a clue. Keep the approach position separate from the point the character should face. Verify gaze, feet, nearby silhouettes and the next clickable target together. Recheck after a character or prop changes position.
+
 ## Example regression
 
 A resting sleeve was baked into a scene. The animated arm passed every joint constraint while both sleeves appeared in the final frame. Check the resting region *and* the moving elbow at the same phase. For a fixed camera, sample small regions of the rendered image and compare colour or silhouette coverage against reviewed examples. Calibrate on idle, the broken build and a repaired build. Under camera motion, transform regions from actor space or use aligned crops. Document thresholds, rendering scale and their limits. Preserve the before/after frames. Recheck the full scene whenever art or lighting changes.
