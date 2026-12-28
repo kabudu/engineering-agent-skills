@@ -1,0 +1,18 @@
+# Audio and dialogue review
+
+Make a cue sheet covering state, trigger, expected onset, source, bus, position, interruption, completion and persistence. Include silence. Resolve each cue to a shipped resource and check imports, sample rate, channel count, codec, loop metadata and first-play latency.
+
+## Listen and measure
+
+- Capture isolated groups and the final stereo mix at default settings. Keep an event log aligned to the recording. Listen across each transition and the whole critical route. Use overlapping excerpts for long takes. Recheck encoded playback. Identify which captures were actually heard.
+- Measure integrated loudness, loudness range, true peak and short passages with dialogue over the busiest effects. Compare representative voices and quiet lines. Check left, right, mono fold-down, unexpected silence, DC offset, distortion and repeated transients. Choose targets for the platform. A limiter cannot fix masking.
+- With FFmpeg, run `ffmpeg -hide_banner -i play.wav -af ebur128=peak=true -f null -`. Record units and version. The optional [PCM window checker](../scripts/check_mix.py) checks measured silence and audibility against an explicit timeline. It accepts 16-bit PCM WAV. See its help for syntax. Preserve the original when converting. RMS and sample peaks cannot establish true peak, loudness or artistic quality.
+- Audition the same mix at low listening level and on available headphones and speakers. Do not change the user's system volume. Report untested output devices.
+
+## Exercise transitions
+
+1. Hear the beginning, steady state and wrap of each music and ambience loop in the engine. Seek close to the boundary for rapid checks and allow a natural wrap when possible. Compare the last and first frames and listen for clicks, tempo slips, doubled accents and reverb tails.
+2. Change puzzle state on and between beats. Reverse before a scheduled change, rush through milestones and restore directly into a later state. Check competing melodies, missing attacks, repeated stingers, silence, layering and stale cues. Time the recovery after a deliberate musical rest.
+3. Match footsteps to contact and surface. Check room perspective, positional cues, distance, variation, cooldowns, foreground versus background and long idle repetition. Verify rare events with a controlled seed. Ensure one audio event per physical action.
+4. Sweep all dialogue clips. Check speaker, subtitle, first phoneme, natural duration, facial movement across mouth shapes, close at rest and return of the music. Listen for cut tails and volume pumping. Measure audiovisual offset with output latency accounted for. Pose counts alone cannot prove phonetic alignment.
+5. Isolate each slider at zero and maximum. Mute during speech, unmute, pause inside a cue, resume after focus loss, skip before delayed audio, replay, reload and exit. Confirm muted speech still drives captions and lip timing where intended. Listen for stale playback, doubled buses and startup leakage. Inspect the waveform after allowing for the actual mixer buffer and reverb tail.

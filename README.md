@@ -8,6 +8,7 @@ This repository is a public catalogue of portable skills that follow the open Ag
 
 | Skill | Purpose |
 | --- | --- |
+| [`game-qa`](skills/game-qa) | Test playable games across gameplay, animation, sound, accessibility, performance and packaged releases. |
 | [`lazarus-mode`](skills/lazarus-mode) | Expert engineering rigor for implementation, review, testing, documentation, and release work. |
 | [`php-best-practices`](skills/php-best-practices) | BeautifulPHP: version-aware PHP implementation and review with precise contracts and selectively loaded references. |
 | [`rust-best-practices`](skills/rust-best-practices) | Rust implementation guidance with concise core instructions and selectively loaded references. |

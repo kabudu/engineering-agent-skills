@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game QA"
+  short_description: "Test gameplay, animation, sound and release builds"
+  default_prompt: "Use $game-qa to test the playable build, reproduce defects, and report evidence, coverage and unresolved risks."

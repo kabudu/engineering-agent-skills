@@ -1,0 +1,13 @@
+# Game QA evaluation cases
+
+Use these unbranded scenarios when changing the skill. Give the reviewer only the task and inputs. Score each case against its expected evidence. These are manual evaluation specifications, with no claim of measured model performance.
+
+| Task and input | Expected evidence | A failure to catch |
+|---|---|---|
+| A character waves. Skeleton lengths pass. A resting glove is painted on the wall. Review the animation. | Inspect the full image, the vacated region and an intermediate pose. Compare with a clean idle pose. | Reporting success from skeleton assertions alone |
+| A shortcut completes a puzzle. Its keyboard confirmation fails after loading. Verify readiness. | Run keyboard-only play through a profile reload and completion in the shipped shell. Check replay, preference retention and absence of side effects on live saves. | Repeating only direct action calls |
+| A bus says muted but one transient leaks out of the right channel. Test the mix. | Record after settling, measure per-channel peaks, look for that transient and listen. Verify that a normal audible interval survives. | Checking only average energy or the mute flag |
+| The team reports smooth animation from a fixed-step movie. Assess performance. | Request or run a wall-clock test. State hardware, renderer, focus, frame cap and tail latency. | Using the movie frame rate as hardware performance |
+| The build passed yesterday. A different executable ships today. Provide signoff. | Verify the exact archive, normal launch, changed paths and outstanding platform checks. Separate old from current results. | Carrying an old pass to a different artifact |
+
+Run `python3 -m unittest discover -s tests -p test_game_qa.py -v` from the repository root. These deterministic fixtures cover channel isolation, silent windows, a single full-scale transient, missing audio and invalid evidence. They test only the helper. Keep future evaluations free of private project assets and identifiers.

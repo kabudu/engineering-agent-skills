@@ -1,0 +1,14 @@
+# Visual and animation review
+
+Inventory every actor, portrait, prop, camera state and effect. Include idle, turn, travel in each direction, stop, gesture, speech, pickup, transfer, reaction, disappearance and return. Review transitions in both directions, including early reversal.
+
+1. Capture final rendered frames at fixed animation phases. Start with anticipation, lift, extreme, contact, release and settle. Increase sampling around fast movement and near-zero transforms. Include the loop boundary, mirrored views and all animation variants.
+2. Lay out equal crops in time order with phase or frame IDs. Keep a full-frame example for scale and context. Inspect at native pixels and normal playing size. Watch the sequence at normal speed with audio and again slowly. A contact sheet can miss a one-frame flash or jerky easing.
+3. Trace each limb from its origin to its end. Check silhouette, limb count, joint lengths, mirrored pivots, seams, texture bleed and drawing order. Inspect the space vacated by a limb. Look for old artwork behind it. Check shadows, plant versus slide, stride versus distance, clipping at travel bounds, turns and body scale.
+4. Compare hand and prop in the same coordinate space at contact. Check the held object follows its socket until release, then follows its own path. Verify occlusion against furniture, clothing, foreground props and other actors. Confirm one owner and one visible copy at each phase.
+5. Inspect eyelid shape at partial and full closure, hair and glasses, mouth corners, teeth, tongue, jaw, portrait crop and speaker reaction. Verify the base painting cannot show a second expression. Check silent and delayed lines, skip, pause, close-up and return.
+6. Inspect menus and overlays over bright and dark backgrounds. Look for camera shake, clipped text, hidden targets, cursor mismatch, pop-in, texture shimmer and sudden brightness changes. Recheck in reduced motion.
+
+## Example regression
+
+A resting sleeve was baked into a scene. The animated arm passed every joint constraint while both sleeves appeared in the final frame. Check the resting region *and* the moving elbow at the same phase. For a fixed camera, sample small regions of the rendered image and compare colour or silhouette coverage against reviewed examples. Calibrate on idle, the broken build and a repaired build. Under camera motion, transform regions from actor space or use aligned crops. Document thresholds, rendering scale and their limits. Preserve the before/after frames. Recheck the full scene whenever art or lighting changes.

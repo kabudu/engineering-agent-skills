@@ -1,0 +1,19 @@
+# Godot 4 examples
+
+Identify the installed executable and matching export templates. Read the project settings, presets, scene entry point and test scripts. The commands below are patterns. Replace names with real paths and inspect the scripts for writes before running.
+
+```sh
+godot --version
+godot --headless --import
+godot --headless --script tests/logic.gd
+godot --resolution 1440x810 --script tests/window.gd
+godot --resolution 1280x720 --fixed-fps 30 --write-movie "$capture" --script tests/route.gd
+godot --headless --export-release "$preset" "$target"
+```
+
+- Make SceneTree test drivers finish with an explicit count and a nonzero exit on mismatch. Use a watchdog and require a completion marker. Inspect both output streams for parse, rendering, audio and teardown errors.
+- Run the normal shell as well as any isolated scene harness. Use a test-only profile set before adding the scene to the tree. Confirm that deferred callbacks and scene reloads keep the isolated profile. Do not allow fixtures to fall back to player saves.
+- Send input through the viewport using its actual transform. Distinguish direct handler calls from dispatched events. Wait for destination, state or completion signals with a timeout. Capture after RenderingServer.frame_post_draw. A headless renderer cannot validate final pixels or an audible mix.
+- Pin animation phase and random seed for diagnostic images. Preserve camera, scale, sprite transforms and all occluders. Sample segments just before and after cutoff values, especially thin polygons. Recheck real-time reversals at variable delta.
+- Inspect loaded streams, bus names, send order, loop flags and limiter. Capture final output through an audio-capable run. Compare playback position with time since the last mix and output latency. Check voice pause separately from a muted bus. Stop players, allow mixer cleanup and verify exit logs.
+- Run release tests against the exported binary where supported. Keep test scripts outside the shipped pack. An external script can bypass the main scene, so also launch without overrides. Recheck extracted artifacts after any rebuild.

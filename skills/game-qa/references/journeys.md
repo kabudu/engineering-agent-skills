@@ -1,0 +1,27 @@
+# Player journeys
+
+Map state transitions before counting clicks. A useful row looks like this.
+
+| Starting state | Input | Expected result | Recovery |
+|---|---|---|---|
+| Two uncombined items | Select A then B | Replace both exactly once, play cue, update goal | Reload retains the combined item |
+| Same state | Select B then A | Follow the intended order rule | Retry without losing either item |
+| Missing prerequisite | Use destination | Explain what is missing | Acquire prerequisite and succeed |
+
+## Explore and interrupt
+
+- Cover every reachable interaction and dialogue branch, including repeated and out-of-order actions, early triggers, item-on-self, invalid combinations, empty slots, cancelling, revisiting and using an already consumed object. Compare reachable lines to the shipped dialogue and audio manifest in both directions.
+- Check hints and goal text at every milestone. They should help without solving future steps. Repeated hints, log browsing and inspection should preserve progress.
+- Interrupt navigation with a new target, hint or menu. Skip before, during and after speech, delayed replies, object exchanges and camera changes. Double-click, hold, repeat and release inputs across scene boundaries. Check duplicate effects, stale destinations, stolen focus and input leaking through overlays.
+- Verify start, pause, focus loss, resume, restart confirmation and cancellation, win, replay and quit. Repeat the ending and ensure one reward, one completion cue and a clean next run.
+- For procedural or timed play record seed and input timing. Compare outcomes at low and high frame rates. For connected play cover disconnect, reconnect and ownership only on authorized test systems.
+
+## Save and restore
+
+Record the save contract. Distinguish checkpoint progress, transient animation and durable preferences. Quit and relaunch at the start, before and after each irreversible transition, during a conversation and at completion. Compare inventory, unlocked targets, characters, log, goals and settings. Verify the restored game remains finishable. Test absent, malformed, older and unwritable profiles in isolation. Preserve a known-good save through a failed write. Check for silent resets and leftover test profiles.
+
+## Controls and legibility
+
+Finish with each supported primary input method independently. Test focus order, reverse traversal, visible focus, remapping where supported, switching devices and mouse-free menu exit. Test target centres, edges, overlaps and letterbox bars with the actual viewport transform. Compare hover, cursor, prompt, activation and cancellation.
+
+Check minimum size, intended size, alternate aspect, high DPI, fullscreen and live resize. Use long lines, largest text, reduced motion, mute and persistent interaction markers. Verify names, choices, inventory, hints and subtitles remain legible and no essential cue depends solely on sound, colour or movement. Separate scripted event coverage from physical device and first-time player testing.
