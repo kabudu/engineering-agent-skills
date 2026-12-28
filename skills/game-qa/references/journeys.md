@@ -10,6 +10,8 @@ Map state transitions before counting clicks. A useful row looks like this.
 
 ## Explore and interrupt
 
+- For repeatable controls, Tab to a noninitial choice once and activate it repeatedly through a full cycle. Check the focus indicator, selected control and value after each press. A helper that reacquires the target before every action can hide lost focus.
+
 - Cover every reachable interaction and dialogue branch, including repeated and out-of-order actions, early triggers, item-on-self, invalid combinations, empty slots, cancelling, revisiting and using an already consumed object. Compare reachable lines to the shipped dialogue and audio manifest in both directions.
 - Check hints and goal text at every milestone. They should help without solving future steps. Repeated hints, log browsing and inspection should preserve progress.
 - Invoke help inside each puzzle or conversation panel as well as in the room. Check that it describes the visible task and preserves the current choice and progress. Dismiss one layer at a time and verify the next input reaches the intended panel. Repeat after the room changes purpose.
