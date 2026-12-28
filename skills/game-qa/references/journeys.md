@@ -26,6 +26,12 @@ Finish with each supported primary input method independently. Test focus order,
 
 Check minimum size, intended size, alternate aspect, high DPI, fullscreen and live resize. Use long lines, largest text, reduced motion, mute and persistent interaction markers. Verify names, choices, inventory, hints and subtitles remain legible and no essential cue depends solely on sound, colour or movement. Separate scripted event coverage from physical device and first-time player testing.
 
+## Knowledge and input parity
+
+When inspection reveals a complete clue, try the dependent action immediately using that knowledge. Repeat with every supported way to inspect, then save, reload and retry. Check that the visible information and the recorded discovery agree. Keep passive inspection distinct from collecting an item.
+
+Exercise secondary clicks, wheel events and held reveal keys over focused navigation, replay and puzzle controls. Check that they cannot submit, travel or discard progress. Compare a direct transition with a cold load from its preceding result screen. Verify the spawn, first line, fade and sound play once in both cases.
+
 ## Independent paths and data-driven puzzles
 
 List each prerequisite and the earliest point where it should matter. Exercise independent paths in both orders and try each gate with every proper subset of its requirements. Backtrack and reload between steps. Check that collecting an optional clue late still works and that revisiting a solved puzzle cannot grant the reward twice. For a small graph, enumerate reachable states and check that every one has a path to a valid ending.
