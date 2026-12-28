@@ -25,6 +25,8 @@ Record the save contract. Distinguish checkpoint progress, transient animation a
 
 Finish with each supported primary input method independently. Test focus order, reverse traversal, visible focus, remapping where supported, switching devices and mouse-free menu exit. Test target centres, edges, overlaps and letterbox bars with the actual viewport transform. Compare hover, cursor, prompt, activation and cancellation.
 
+For a character or other foreground object in front of an exit, probe the visible silhouette as well as the registered bounds. Check which action wins at shared pixels, then confirm the exposed exit still works. Assert the active scene immediately after each probe. Stop or restore on an unexpected crossing so later clicks cannot trigger unrelated actions.
+
 Check minimum size, intended size, alternate aspect, high DPI, fullscreen and live resize. Use long lines, largest text, reduced motion, mute and persistent interaction markers. Verify names, choices, inventory, hints and subtitles remain legible and no essential cue depends solely on sound, colour or movement. Separate scripted event coverage from physical device and first-time player testing.
 
 ## Knowledge and input parity
