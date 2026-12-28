@@ -25,3 +25,9 @@ Record the save contract. Distinguish checkpoint progress, transient animation a
 Finish with each supported primary input method independently. Test focus order, reverse traversal, visible focus, remapping where supported, switching devices and mouse-free menu exit. Test target centres, edges, overlaps and letterbox bars with the actual viewport transform. Compare hover, cursor, prompt, activation and cancellation.
 
 Check minimum size, intended size, alternate aspect, high DPI, fullscreen and live resize. Use long lines, largest text, reduced motion, mute and persistent interaction markers. Verify names, choices, inventory, hints and subtitles remain legible and no essential cue depends solely on sound, colour or movement. Separate scripted event coverage from physical device and first-time player testing.
+
+## Independent paths and data-driven puzzles
+
+List each prerequisite and the earliest point where it should matter. Exercise independent paths in both orders and try each gate with every proper subset of its requirements. Backtrack and reload between steps. Check that collecting an optional clue late still works and that revisiting a solved puzzle cannot grant the reward twice. For a small graph, enumerate reachable states and check that every one has a path to a valid ending.
+
+Load the actual authored answers through the shipping parser. Compare them with inputs produced by real controls and repeat after a save round trip. Numeric types, string normalization and ordering can change across serialization. For short codes test every combination against an independently specified answer. After each rejection try the correct input without restarting. Include a deliberately broken fixture that makes the correct input fail.
