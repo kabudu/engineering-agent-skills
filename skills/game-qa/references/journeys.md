@@ -12,6 +12,7 @@ Map state transitions before counting clicks. A useful row looks like this.
 
 - Cover every reachable interaction and dialogue branch, including repeated and out-of-order actions, early triggers, item-on-self, invalid combinations, empty slots, cancelling, revisiting and using an already consumed object. Compare reachable lines to the shipped dialogue and audio manifest in both directions.
 - Check hints and goal text at every milestone. They should help without solving future steps. Repeated hints, log browsing and inspection should preserve progress.
+- Invoke help inside each puzzle or conversation panel as well as in the room. Check that it describes the visible task and preserves the current choice and progress. Dismiss one layer at a time and verify the next input reaches the intended panel. Repeat after the room changes purpose.
 - Interrupt navigation with a new target, hint or menu. Skip before, during and after speech, delayed replies, object exchanges and camera changes. Double-click, hold, repeat and release inputs across scene boundaries. Check duplicate effects, stale destinations, stolen focus and input leaking through overlays.
 - Verify start, pause, focus loss, resume, restart confirmation and cancellation, win, replay and quit. Repeat the ending and ensure one reward, one completion cue and a clean next run.
 - For procedural or timed play record seed and input timing. Compare outcomes at low and high frame rates. For connected play cover disconnect, reconnect and ownership only on authorized test systems.
