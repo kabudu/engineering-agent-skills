@@ -57,6 +57,8 @@ Reach a shared location through every legitimate entrance, including the one wit
 
 A graph can be fully finishable while silently forcing one quest order. Require a reachable example for each promised independent milestone with the other still unfinished. For cyclic mechanisms enumerate each legal control setting and confirm that every reachable combination admits recovery without a restart.
 
+For mutually exclusive rewards or settlements that should stay open until commitment, compute reverse reachability from each outcome separately. Require each uncommitted state to reach every promised outcome, across every prior entry route. The union can hide a lost choice. Interrupt at the last reversible input, reload and choose the other path. After commitment, retry and confirm no double reward or switched outcome.
+
 When large graphs are tested in separate parts, list the state each part omits. For each shared consequence, finish one branch before the first visit to another and again after a partial visit. Save and reload at the boundary. Check the greeting, inspection and primary action, objective, inventory label and next hint against the same world state. Include a combined ending route and state which combinations remain untested.
 
 When an overlay repeats the name of an object in the scene, verify each visible choice by hitting its displayed position. Confirm the underlying object cannot intercept it. Recheck keyboard focus and numeric shortcuts independently, since a shortcut can bypass a misplaced button.
