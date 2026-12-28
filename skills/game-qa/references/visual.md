@@ -7,7 +7,7 @@ Inventory every actor, portrait, prop, camera state and effect. Include idle, tu
 3. Trace each limb from its origin to its end. Check silhouette, limb count, joint lengths, mirrored pivots, seams, texture bleed and drawing order. Inspect the space vacated by a limb. Look for old artwork behind it. Check shadows, plant versus slide, stride versus distance, clipping at travel bounds, turns and body scale.
 4. Compare hand and prop in the same coordinate space at contact. Check the held object follows its socket until release, then follows its own path. Verify occlusion against furniture, clothing, foreground props and other actors. Confirm one owner and one visible copy at each phase.
 5. Inspect eyelid shape at partial and full closure, hair and glasses, mouth corners, teeth, tongue, jaw, portrait crop and speaker reaction. Verify the base painting cannot show a second expression. Check silent and delayed lines, skip, pause, close-up and return.
-6. Inspect menus and overlays over bright and dark backgrounds. Look for camera shake, clipped text, hidden targets, cursor mismatch, pop-in, texture shimmer and sudden brightness changes. Recheck in reduced motion.
+6. Inspect menus and overlays over bright and dark backgrounds. Look for camera shake, clipped text, hidden targets, cursor mismatch, pop-in, texture shimmer and sudden brightness changes. Recheck in reduced motion. Compare the exposed margins before, during and after a modal. World effects, badges and lights must stay attached to their landmarks even when the active hit map switches to menu controls. Sample positions against the scene art independently of the current input bounds.
 
 ## Stopping beside interactive objects
 
