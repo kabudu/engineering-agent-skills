@@ -12,6 +12,8 @@ During a timed route, count frames outside the expected gameplay state. A script
 
 When frame intervals fluctuate, bracket active play with two short control periods at the same resolution, refresh and cap. Disable scene logic and hide the scene during controls. Measure update through draw submission separately from wall time. Document what still runs. A slow control signals uncertainty about attribution. It does not waive the player-visible budget.
 
+When changing frame limiters, compare identical exported routes with each launch mode. Record the active display, measured or reported refresh, effective cap and sync mode. Check the slowest frames as well as percentiles. If the engine consumes launch flags, preserve the initial window state across scene restarts. Reading back a mode changed by Auto can incorrectly disable player controls. Exercise automatic and manual settings, older preferences, scene reload, fresh launch with and without overrides, and display changes. Distinguish policy simulations from physical display tests. Timing traces alone cannot establish freedom from tearing.
+
 ## Stress and shutdown
 
 Separate rapid state enumeration from live media playback. A graph walk can enqueue thousands of sounds before the mixer gets a frame. Suspend presentation during enumeration, compare its exported graph with the original run and keep a separate real-time route with playback enabled. Never suppress the diagnostic itself.
