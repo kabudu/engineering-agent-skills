@@ -43,3 +43,9 @@ Load the actual authored answers through the shipping parser. Compare them with 
 A winning route and an exit from every room can coexist with an inescapable loop. Collect directed transitions from the game, including backtracking, withdrawal and reload. Keep distinct states when location, items or knowledge change future actions. Canonicalize equivalent states. Explore from the start, then follow reversed edges from every accepted ending. Every reachable state should be in that second set.
 
 Run `python3 scripts/check_routes.py graph.json` from the skill directory. Supply a JSON adjacency map, for example `{"start":"a","ends":["c"],"edges":{"a":["b","c"],"b":["a"],"c":[]}}`. Exit 0 means the supplied graph passes. Exit 1 reports unreachable or stranded states and a shortest path to the first reachable trap if present. Exit 2 indicates invalid input. A missing transition can create a false alarm. An omitted state can hide a defect. Confirm reported paths in the actual game and disclose omitted actions.
+
+## Shared locations and independent goals
+
+Reach a shared location through every legitimate entrance, including the one with fewer prerequisites. Save inside after a partial change, cold-load, then take Back. Check the actual destination. Re-enter from the other side and confirm the shared changes survived. Include the entrance in the graph state whenever it changes a later exit. Reject impossible combinations of origin and access rights while preserving older profiles.
+
+A graph can be fully finishable while silently forcing one quest order. Require a reachable example for each promised independent milestone with the other still unfinished. For cyclic mechanisms enumerate each legal control setting and confirm that every reachable combination admits recovery without a restart.
