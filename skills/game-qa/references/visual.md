@@ -12,3 +12,7 @@ Inventory every actor, portrait, prop, camera state and effect. Include idle, tu
 ## Example regression
 
 A resting sleeve was baked into a scene. The animated arm passed every joint constraint while both sleeves appeared in the final frame. Check the resting region *and* the moving elbow at the same phase. For a fixed camera, sample small regions of the rendered image and compare colour or silhouette coverage against reviewed examples. Calibrate on idle, the broken build and a repaired build. Under camera motion, transform regions from actor space or use aligned crops. Document thresholds, rendering scale and their limits. Preserve the before/after frames. Recheck the full scene whenever art or lighting changes.
+
+## Comparing renderers
+
+Freeze the same simulation time, animation phase, camera, settings and input state in each build. Capture into fresh folders. At readback, assert the expected screen and check for focus-loss menus or unexpected overlays. Require the same complete set of image names and dimensions before computing differences. Inspect the composites and local detail, especially text, thin strokes, alpha edges and lighting. A low whole-frame error can hide a missing cursor or a covered scene. Keep image readback out of performance trials.
