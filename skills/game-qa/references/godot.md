@@ -17,3 +17,7 @@ godot --headless --export-release "$preset" "$target"
 - Pin animation phase and random seed for diagnostic images. Preserve camera, scale, sprite transforms and all occluders. Sample segments just before and after cutoff values, especially thin polygons. Recheck real-time reversals at variable delta.
 - Inspect loaded streams, bus names, send order, loop flags and limiter. Capture final output through an audio-capable run. Compare playback position with time since the last mix and output latency. Check voice pause separately from a muted bus. Stop players, allow mixer cleanup and verify exit logs.
 - Run release tests against the exported binary where supported. Keep test scripts outside the shipped pack. An external script can bypass the main scene, so also launch without overrides. Recheck extracted artifacts after any rebuild.
+
+## Verify that captured play progressed
+
+A growing Movie Maker file can contain repeated frames if another window obscures the game. Keep the capture visible. Compare decoded frame count and duration with engine progress and the expected simulation time. Require the final gameplay assertion and inspect motion across several timestamped beats. A static accessibility mode or deliberate pause needs its own expectations. Reject a stalled capture even if the process reaches its frame limit and exits successfully. Run real-time performance checks separately.
