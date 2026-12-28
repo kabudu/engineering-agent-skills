@@ -9,3 +9,9 @@ Record platform, hardware, engine and export version, graphics API, actual rende
 - Check archive integrity and platform-specific signing or installation requirements within authorization. Report local verification, signing, platform review, distribution and player testing separately. Never publish, notarize or transmit private materials just because a build passed.
 
 When frame intervals fluctuate, bracket active play with two short control periods at the same resolution, refresh and cap. Disable scene logic and hide the scene during controls. Measure update through draw submission separately from wall time. Document what still runs. A slow control signals uncertainty about attribution. It does not waive the player-visible budget.
+
+## Stress and shutdown
+
+Separate rapid state enumeration from live media playback. A graph walk can enqueue thousands of sounds before the mixer gets a frame. Suspend presentation during enumeration, compare its exported graph with the original run and keep a separate real-time route with playback enabled. Never suppress the diagnostic itself.
+
+Exercise quitting during a load, changing course before prefetch completes, alternating distant scenes and immediate reload after entering a scene. Track pending jobs, cache residency and process exit. For an intermittent warning, compare one change at a time with the same route and state counts. Keep the console attached until process exit and repeat the corrected run. A success message before teardown is insufficient.
