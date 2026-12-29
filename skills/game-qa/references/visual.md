@@ -39,6 +39,8 @@ For a centred stack of actions, compare each rendered button midpoint against th
 
 ## Nested messages after rendering changes
 
+When an action opens a message and changes the scene at the same time, capture the first response with the message still open. Can the player see the intended feedback before dismissing anything? A brief effect can play entirely behind an opaque panel. If it carries meaning, show it on the panel, move it into view or cue it after dismissal. Check the lasting change separately after closing, on reload and with motion reduced. Reopening a receipt should never grant the reward twice.
+
 If an overlay skips drawing the world behind it, capture its edges before, during and after a nested hint, rejected action or confirmation. Check that hidden controls stay hidden and that dismissing the message restores focus and the working state. Compare fixed landmarks outside both panels in the same viewport. Mask deliberate animation or lighting changes. Include the transition back to the world after closing the whole overlay. A screenshot cropped to the message misses flashes at the edges.
 
 ## Reading the same instrument in two views
