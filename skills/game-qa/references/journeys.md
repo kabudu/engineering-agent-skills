@@ -132,3 +132,7 @@ For a puzzle with several objectives, reach each partial success and ask for eve
 ## Can the player reach every correction?
 
 When several rules overlap, an earlier check can hide a later message even if the puzzle accepts exactly the right answers. Enumerate legal inputs for small puzzles, including incomplete attempts. Derive violations independently from the rules, submit through the player action and compare the displayed correction with the intended priority. Keep one reachable example for each promised correction. For larger spaces, construct examples and include combinations of mistakes. If a message has no example, change the priority or combine the advice, then replay both failing and successful attempts.
+
+## Stale actions and invalid selections
+
+Replay an action from the previous scene after a transition and a selection from the previous panel after the choices shrink. Check both ends of a route. In engines that allow negative indexing, a failed lookup can activate the last option or enter an unrelated scene. Verify that an unknown command cannot submit a choice, start a walk or change the saved location. Follow with a valid action to prove the interface still works. Distinguish deliberate injection into the dispatcher from a sequence a player can produce. If the release build crashes, compare the same trace in a debug build and record the first invalid operation.
