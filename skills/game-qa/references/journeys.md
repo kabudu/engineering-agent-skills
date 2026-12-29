@@ -71,6 +71,10 @@ When a recording teaches a clue, identify the precise moment when the game credi
 
 When a skippable action leads to a new message, test each skip input before, during and after contact. Check the rendered message immediately after one input, including a click on a dimmed background control. One gesture should finish the action and leave the new message readable until separately dismissed. Pause during the action and verify that motion and delayed effects resume together. Compare with reduced motion and reload, checking that the reward is granted once and the clue remains recoverable.
 
+## Presses and releases at window borders
+
+Test a taller window and a wider one. Measure the actual play area in window coordinates, then inject presses just inside and outside each visible edge. Bypass any test helper that rejects offscreen points. For inert borders, check that a new press leaves speech, overlays and movement unchanged. Restore the same starting state before testing the opposite edge. Start a drag inside, cross the edge with the button held, verify the drag is active, then release in the border. Check cancellation or completion according to the control’s design and confirm the next click works. Filtering every outside event can strand a captured gesture.
+
 ## Click and drag on the same item
 
 Test both interaction paths from the same save. A press can become a click, a drag or a cancellation. Verify that nothing is consumed before release, even with a different item already selected. Check slight hand movement, a quick drop without a motion event, both combination orders, an invalid target, and releasing over an unrelated control. Try a missed release, a cancelled pointer event, keyboard cancellation, focus loss and a save reload while holding an item. After each interruption, send the late release and verify that the restored screen, inventory, navigation and rewards stay unchanged. Finish a normal interaction afterwards. Check the preview and drop location at multiple scales, including near the edges.
