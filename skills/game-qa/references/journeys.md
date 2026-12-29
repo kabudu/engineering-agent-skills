@@ -61,6 +61,8 @@ For mutually exclusive rewards or settlements that should stay open until commit
 
 When large graphs are tested in separate parts, list the state each part omits. For each shared consequence, finish one branch before the first visit to another and again after a partial visit. Save and reload at the boundary. Check the greeting, inspection and primary action, objective, inventory label and next hint against the same world state. Include a combined ending route and state which combinations remain untested.
 
+For a reversible rule that affects several areas, test the state between reversing the rule and collecting its reward. Visit every return path in that interval. Follow the hint from each location and verify the player arrives where the next action is possible. Restore a save on each side of the boundary and check motion, sound, interaction and evidence independently in affected and exempt areas.
+
 When an overlay repeats the name of an object in the scene, verify each visible choice by hitting its displayed position. Confirm the underlying object cannot intercept it. Recheck keyboard focus and numeric shortcuts independently, since a shortcut can bypass a misplaced button.
 
 When a recording teaches a clue, identify the precise moment when the game credits it. Pause and reload before that moment and again after it. Try manual advance, rapid skips, automatic playback and replay. Check the journal, unlocked action and dialogue history independently. Confirm that an interrupted player can recover the clue, replay never duplicates a reward and leaving stops all playback layers. Inspect close-ups at full size during a blink and an open vowel, including the most tightly cropped shot.
