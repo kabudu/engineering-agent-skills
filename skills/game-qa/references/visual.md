@@ -107,6 +107,8 @@ After a repaint, compare the playable composite with the old frame. Check entran
 
 ## Keep state changes out of the base painting
 
+For local lighting, compare the source, its intended subject and an area that should stay unchanged. Hold actor position and exposure constant and sample the same patches after transitions settle. Check that another light stays off and that the illuminated detail remains legible. Check the path against the visible interface too. New foreground scenery can force an otherwise clear walk under an inventory bar.
+
 Review the idle background alone before approving an illustration. Then place the idle, active, stopped and restored composites side by side with the same framing. If a machine emits light, liquid, smoke or debris on activation, ensure the base layer does not already show that output. Check that motion reduction still leaves a distinct active state. A test that only measures the difference between frames will miss a permanent false signal visible in both.
 
 ## Match descriptions to visible details
