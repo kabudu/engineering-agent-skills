@@ -36,3 +36,7 @@ When an interaction moves a character onto another clickable object, test both t
 ## Checking modal layouts
 
 For a centred stack of actions, compare each rendered button midpoint against the panel centre. A narrow secondary action can inherit the left edge of a wider primary action and still pass every click and containment test. Check the single-action and multiple-action states at both UI scales. Use the intended alignment for each state and allow for pixel rounding. Inspect the composited frame and exercise dismissal and reopening to verify placement and focus together.
+
+## Nested messages after rendering changes
+
+If an overlay skips drawing the world behind it, capture its edges before, during and after a nested hint, rejected action or confirmation. Check that hidden controls stay hidden and that dismissing the message restores focus and the working state. Compare fixed landmarks outside both panels in the same viewport. Mask deliberate animation or lighting changes. Include the transition back to the world after closing the whole overlay. A screenshot cropped to the message misses flashes at the edges.
