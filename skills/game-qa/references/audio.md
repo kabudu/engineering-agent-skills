@@ -28,3 +28,7 @@ Compare adjacent speakers on the same exchange before and after a mix change, fi
 ## Room ambience tails
 
 Measure the outgoing layer during the fade and again after its stop threshold. Check the recorded mix and the player state separately. Derive the deadline from the fade law, starting gain, target gain, stop threshold and mixer latency. An exponential fade in linear gain is nonlinear in decibels when its target is nonzero. A quiet player can still consume resources indefinitely. Reverse direction during the tail and check that only one layer returns, without a volume jump.
+
+## Sounds deferred until a panel closes
+
+When an arrival cue waits for an introduction to close, test a visit where that introduction is skipped. Check the intended sound on entry, then dismiss an unrelated hint, inspection and menu. None should release a stale cue. Repeat after leaving before answering, loading a checkpoint and completing the event. Verify the trigger count and the audible result separately, since replaying a still-active sound can mask a duplicate trigger.
