@@ -148,3 +148,7 @@ For puzzles that accept a set of choices, distinguish the number of successful i
 ## Choices that change the puzzle rules
 
 If an earlier decision changes a later puzzle, pair identical board states across the branches. Include a position that wins on one branch and fails on the other, then reverse the test. Compare the displayed obstacles, rejection text, hints and save validation with independently derived answers for each branch. Load the two saves in alternating order within one session to catch rules cached from the previous playthrough. Check old evidence and local help after each solution.
+
+## Verifying a network puzzle
+
+For reversible connections, check the play logic by tracing backward from each destination with an independent table of port pairs. Derive this table from the visible connector shapes. Require a match on both sides of each joint. Test edges, row wrapping, isolated loops, a live path reaching the wrong destination and changes outside the connected path. Count valid solutions for each destination on small boards. Verify that changing an unused piece preserves a valid connection and that breaking one visible joint removes progress. Inspect the rendered highlights at the break and after restoring a partial connection. For one-way networks, reverse the edges explicitly before doing the backward check.
