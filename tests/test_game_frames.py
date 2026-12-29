@@ -44,3 +44,32 @@ class Frames(unittest.TestCase):
                 rows[-1]["frame"] = "2"
             with self.assertRaises(ValueError):
                 measure(rows, 59.5, 20, 50, 5)
+
+
+class FrameCLI(unittest.TestCase):
+    def run_check(self, text):
+        import subprocess
+        import sys
+        import tempfile
+        script = Path(__file__).resolve().parents[1] / "skills/game-qa/scripts/check_frames.py"
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "sample.csv"
+            path.write_text(text, encoding="utf-8")
+            return subprocess.run([sys.executable, str(script), str(path),
+                                   "--minimum-fps", "59.5", "--maximum-fps", "60.5",
+                                   "--minimum-seconds", "1", "--p99-ms", "20", "--maximum-ms", "50"],
+                                  text=True, capture_output=True)
+
+    def test_cli_limits(self):
+        import json
+        for delta, expected in [(16667, 0), (8333, 1), (18182, 1)]:
+            data = "frame,previous_us,post_us,scene\n" + "".join(
+                f"{i+1},{i*delta},{(i+1)*delta},room\n" for i in range(150))
+            result = self.run_check(data)
+            self.assertEqual(result.returncode, expected, result.stderr)
+            self.assertEqual(json.loads(result.stdout)["failures"], ["fps"] if expected else [])
+
+    def test_cli_bad_headers_and_rows(self):
+        for text in ["", "frame,previous_us\n1,0\n", "frame,previous_us,post_us\n1,x,5\n",
+                     "frame,previous_us,post_us,post_us\n1,0,9999,10000\n"]:
+            self.assertEqual(self.run_check(text).returncode, 2)

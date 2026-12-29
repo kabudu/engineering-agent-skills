@@ -6,10 +6,12 @@ import math
 import sys
 
 
-def measure(rows, minimum_fps, p99_ms, maximum_ms, minimum_seconds):
+def measure(rows, minimum_fps, p99_ms, maximum_ms, minimum_seconds, maximum_fps=None):
     limits = minimum_fps, p99_ms, maximum_ms, minimum_seconds
     if not all(math.isfinite(x) and x > 0 for x in limits) or maximum_ms < p99_ms:
         raise ValueError("invalid timing limits")
+    if maximum_fps is not None and (not math.isfinite(maximum_fps) or maximum_fps < minimum_fps):
+        raise ValueError("invalid frame rate range")
     intervals = []
     first = previous = None
     for index, row in enumerate(rows, 1):
@@ -30,7 +32,7 @@ def measure(rows, minimum_fps, p99_ms, maximum_ms, minimum_seconds):
     worst = max(intervals)
     percentile = sorted(intervals)[count * 99 // 100]
     failures = [name for name, failed in (
-        ("duration", seconds < minimum_seconds), ("fps", fps < minimum_fps),
+        ("duration", seconds < minimum_seconds), ("fps", fps < minimum_fps or (maximum_fps is not None and fps > maximum_fps)),
         ("p99", percentile > p99_ms), ("maximum", worst > maximum_ms)
     ) if failed]
     return dict(frames=count, seconds=seconds, fps=fps, p99_ms=percentile,
@@ -42,10 +44,15 @@ def main():
     parser.add_argument("csv_file")
     for name in ("minimum-fps", "p99-ms", "maximum-ms", "minimum-seconds"):
         parser.add_argument("--" + name, type=float, required=True)
+    parser.add_argument("--maximum-fps", type=float)
     args = vars(parser.parse_args())
     try:
         with open(args.pop("csv_file"), newline="", encoding="utf-8") as stream:
-            result = measure(csv.DictReader(stream, strict=True), **args)
+            rows = csv.DictReader(stream, strict=True)
+            columns = rows.fieldnames or []
+            if len(set(columns)) != len(columns) or not {"frame", "previous_us", "post_us"} <= set(columns):
+                raise ValueError("missing or duplicate columns")
+            result = measure(rows, **args)
     except (OSError, csv.Error, ValueError, TypeError, KeyError, OverflowError) as exc:
         print(f"Invalid capture or limits: {exc}", file=sys.stderr)
         return 2
