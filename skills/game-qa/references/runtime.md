@@ -35,3 +35,7 @@ Check the starting state and first available action before timing. For repeated 
 ## Focus during capture
 
 Run foreground recording and windowed performance tests one at a time when losing focus pauses gameplay. Keep the pause behaviour enabled. Require the expected final scene, interaction checks and clean log before encoding the recording. A valid movie file and a normal frame count can hide several minutes of a pause menu. If a recording stalls, compare the first stalled frame with the launch time of other windows, preserve a sample and rerun in isolation. Track the exit and completion marker of each background check separately so a failed recording cannot silently cancel unrelated coverage.
+
+## Testing automatic performance adjustments
+
+Feed the decision logic ordered frame times from a failing session and from clean controls, including a single hitch and a pause. Record when the adjustment activates and whether it oscillates. Verify the effective setting in the running game, then try a manual override, a display change and a restart. Separate three claims in the report. Did the detector recognise the problem? Did the device accept the change? Did delivery improve when the problem actually occurred? A repeat that stays smooth without activating recovery answers only how the normal path performed.
