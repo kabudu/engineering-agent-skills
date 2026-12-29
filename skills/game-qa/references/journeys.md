@@ -74,3 +74,11 @@ When a skippable action leads to a new message, test each skip input before, dur
 ## Click and drag on the same item
 
 Test both interaction paths from the same save. A press can become a click, a drag or a cancellation. Verify that nothing is consumed before release, even with a different item already selected. Check slight hand movement, a quick drop without a motion event, both combination orders, an invalid target, and releasing over an unrelated control. Try a missed release, a cancelled pointer event, keyboard cancellation, focus loss and a save reload while holding an item. After each interruption, send the late release and verify that the restored screen, inventory, navigation and rewards stay unchanged. Finish a normal interaction afterwards. Check the preview and drop location at multiple scales, including near the edges.
+
+## Transfers from a fixed supply
+
+For a small distribution puzzle, enumerate every legal allocation independently of the game. Restore the same allocation before testing each outgoing action. Check the exact source, destination, unchanged stores and total, including a transfer from an empty store. A fixed total alone misses a transfer to the wrong neighbour. Round-trip allocations through the save format before and after acceptance. Reject fabricated totals, fractions and negative values. Verify a route from each failed attempt to a solution without starting a new game.
+
+## Autosave without movement
+
+After changing a dial, accepting a decision or collecting a reward, leave the character stationary. Let the normal autosave interval elapse. Check the persisted profile before any helper forces a checkpoint, changes location, opens a menu or quits. Load a copy through the normal resume path. Restore tests that force a save can prove serialization while hiding a missing notification that progress changed. Compare a stationary change with a change followed by movement.
