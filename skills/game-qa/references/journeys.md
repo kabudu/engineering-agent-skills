@@ -166,3 +166,7 @@ Group hidden answers that would produce the same observations. For each group, d
 ## Checking the meaning of puzzle clues
 
 For a small logic puzzle, construct an independent answer table from the exact statements shown to the player. Record who each sentence refers to, what it asserts and any negation or exception. Reject unknown wording instead of silently treating it as the opposite claim. Check the number of solutions, the reason shown for each rejected answer and whether the suggested changes lead to a solution. Repeat when a prior choice or translation changes the clues. As a negative control, invert one visible claim without changing the rules and confirm that the check fails.
+
+## Player guesses and puzzle hints
+
+Keep confirmed observations separate from editable guesses. Enter a guess that fits nearby clues but conflicts with the full set, save and reload, then request help. Check each suggested correction against deductions from visible evidence alone. If more than one answer remains possible, the hint should explain the uncertainty or suggest an experiment. For puzzles designed to offer stepwise recovery, follow hints from an empty attempt and a completely wrong one. Record repeated states, hints that require a reset and any correct work lost along the way. Verify undo and the next input after a correction.
