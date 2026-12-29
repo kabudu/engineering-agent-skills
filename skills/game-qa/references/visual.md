@@ -40,3 +40,7 @@ For a centred stack of actions, compare each rendered button midpoint against th
 ## Nested messages after rendering changes
 
 If an overlay skips drawing the world behind it, capture its edges before, during and after a nested hint, rejected action or confirmation. Check that hidden controls stay hidden and that dismissing the message restores focus and the working state. Compare fixed landmarks outside both panels in the same viewport. Mask deliberate animation or lighting changes. Include the transition back to the world after closing the whole overlay. A screenshot cropped to the message misses flashes at the edges.
+
+## Reading the same instrument in two views
+
+When a puzzle has a close-up and a smaller instrument painted into the scene, compare both at initial, partial, solved and restored settings. Dismiss the close-up before capturing the scene. Read the displayed values independently from the final pixels or by inspection. Reject ambiguous readings. A test that checks the game variable twice will miss a dial frozen in the background art. Keep an example with the original static art as a negative control. For moving, finely detailed props, compare consecutive frames near the smallest rendered size and verify the exported texture’s mipmaps and filtering if fine details sparkle.
