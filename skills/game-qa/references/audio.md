@@ -24,3 +24,7 @@ Record the expected screen and playback state during every timed wait. A window 
 ## Cast clarity
 
 Compare adjacent speakers on the same exchange before and after a mix change, first isolated and then over the score. Listen without the portraits or subtitles. Check low-frequency masking and intelligibility at matched playback level. Confirm each actor reaches the intended dialogue bus, including new scene variants. A different bus name or pitch setting alone cannot demonstrate distinct performances. When speed changes, check mouth cues against source time, subtitle holds against playback duration and pause recovery against both clocks. Audition each line in a generated batch against an approved character reference. A voice can change mid-batch and switch back before the last cue. Isolate the accepted takes, verify their subtitle mapping after cuts and listen again through the character bus.
+
+## Room ambience tails
+
+Measure the outgoing layer during the fade and again after its stop threshold. Check the recorded mix and the player state separately. Derive the deadline from the fade law, starting gain, target gain, stop threshold and mixer latency. An exponential fade in linear gain is nonlinear in decibels when its target is nonzero. A quiet player can still consume resources indefinitely. Reverse direction during the tail and check that only one layer returns, without a volume jump.
