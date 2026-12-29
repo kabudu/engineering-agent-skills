@@ -104,3 +104,7 @@ If a character can speak through a prop, remote device or event before a direct 
 ## Linked controls and save validation
 
 A setting can be within range on every dial and still be impossible to reach. For a small linked puzzle, derive the reachable combinations independently from the initial layout and documented moves. Compare that set with what the save loader accepts, including valid alternative solutions. Round-trip each reachable arrangement and follow the hints after loading. Verify that unreachable combinations are rejected or safely repaired before they can strand the player.
+
+## Deductions that survive a reset
+
+For a deduction puzzle, calculate each possible answer’s predicted observation independently of the game. After each experiment, compare the displayed possibilities with the answers consistent with every observation so far. Check an invalid experiment, a repeat, a different experiment that gives no new information and a valid shortcut. Repeat after clearing the apparatus and after reloading a partially prepared experiment. Keep the current setup separate from established facts. If the game requires proof, a guessed answer must stay locked until the observations uniquely identify it. Try a damaged history containing individually legal observations that cannot all be true.
