@@ -19,6 +19,8 @@ Compare existing areas alongside new work. Hide names and look for a repeated ho
 
 Check the composition and movement separately. Changing an actor’s stopping position cannot by itself change the painting. For a receding route, compare apparent character size against nearby doors, sample the whole walk and check draw order when crossing another actor. Use actual clicks on the painted details as well as scripted poses. Revisit with later characters, acquired objects, new interface controls and older saves. Check both sides of the walkable boundary after changing it.
 
+When scenery projects into a path, test the space between valid stops. Walk both ways from each entrance and between targets across the obstruction. Redirect mid-stride and restore a save from the old floor. Check foot clearance along each segment, changes in stride and facing at bends, and that only the final target triggers an action. Confirm the actor leaves the next clue visible.
+
 ## Check painted detail at delivery size
 
 Measure source pixels, imported texture size and the largest on-screen use of each important painting, including inspection views and camera pushes. Review the most enlarged details at native display size. A large screenshot can contain a small texture stretched to fill it. Distinguish an intentional low-resolution style from an unintended loss of detail.
