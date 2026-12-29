@@ -100,3 +100,7 @@ For a two-step command, ask for help before selecting anything, after selecting 
 ## First contact outside the usual introduction
 
 If a character can speak through a prop, remote device or event before a direct conversation, play both orders. Check the greeting, displayed name, current objective, prior knowledge and next reply. Distinguish hearing a voice, learning an identity and obtaining testimony. Interrupt after first contact, resume, then verify that the character recognises completed actions without awarding undiscovered clues.
+
+## Linked controls and save validation
+
+A setting can be within range on every dial and still be impossible to reach. For a small linked puzzle, derive the reachable combinations independently from the initial layout and documented moves. Compare that set with what the save loader accepts, including valid alternative solutions. Round-trip each reachable arrangement and follow the hints after loading. Verify that unreachable combinations are rejected or safely repaired before they can strand the player.
