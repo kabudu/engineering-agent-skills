@@ -13,6 +13,12 @@ Inventory every actor, portrait, prop, camera state and effect. Include idle, tu
 
 Walk to every hotspot from both directions. Inspect the frame after the character settles and again after closing the interaction. A valid click target can still place the player over a companion’s face or a clue. Keep the approach position separate from the point the character should face. Verify gaze, feet, nearby silhouettes and the next clickable target together. Recheck after a character or prop changes position.
 
+## Review staging across the playable world
+
+Compare existing areas alongside new work. Hide names and look for a repeated horizon, an identical walking strip and rows of unrelated objects at a single depth. Separate repetition that helps navigation or serves a puzzle from repetition that flattens the space. Record where an existing scene needs a change and what that change should let the player see or do.
+
+Check the composition and movement separately. Changing an actor’s stopping position cannot by itself change the painting. For a receding route, compare apparent character size against nearby doors, sample the whole walk and check draw order when crossing another actor. Use actual clicks on the painted details as well as scripted poses. Revisit with later characters, acquired objects, new interface controls and older saves. Check both sides of the walkable boundary after changing it.
+
 ## Check painted detail at delivery size
 
 Measure source pixels, imported texture size and the largest on-screen use of each important painting, including inspection views and camera pushes. Review the most enlarged details at native display size. A large screenshot can contain a small texture stretched to fill it. Distinguish an intentional low-resolution style from an unintended loss of detail.
