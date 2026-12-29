@@ -22,3 +22,9 @@ godot --headless --export-release "$preset" "$target"
 ## Verify that captured play progressed
 
 A growing Movie Maker file can contain repeated frames if another window obscures the game. Keep the capture visible. Compare decoded frame count and duration with engine progress and the expected simulation time. Require the final gameplay assertion and inspect motion across several timestamped beats. A static accessibility mode or deliberate pause needs its own expectations. Reject a stalled capture even if the process reaches its frame limit and exits successfully. Run real-time performance checks separately.
+
+## Separate simulation, rendering and speech clocks
+
+Return from screenshot helpers before awaiting a draw when capture is disabled. A headless run can otherwise stop at its first screenshot hook until the frame watchdog ends it. Require a completed assertion summary for each script, even on a zero exit code.
+
+Before testing natural dialogue advance, check whether the audio driver follows simulated time. Fixed FPS can advance a simulation timer while a live speech stream is still playing its first lines. Compare the first failed action and active subtitle with a normal-speed run and a synchronized Movie Maker run. Keep accelerated input skipping separate from natural playback. Avoid treating later failures as independent gameplay defects until the first timing mismatch is understood.
