@@ -71,6 +71,8 @@ If an overlay skips drawing the world behind it, capture its edges before, durin
 
 When a puzzle has a close-up and a smaller instrument painted into the scene, compare both at initial, partial, solved and restored settings. Dismiss the close-up before capturing the scene. Read the displayed values independently from the final pixels or by inspection. Reject ambiguous readings. A test that checks the game variable twice will miss a dial frozen in the background art. Keep an example with the original static art as a negative control. For moving, finely detailed props, compare consecutive frames near the smallest rendered size and verify the exported texture’s mipmaps and filtering if fine details sparkle.
 
+For a bank of indicators, test each position independently. A reversed row can still pass all-off and all-on checks. Use asymmetric patterns and include a transition that turns a light back off. Enumerate small input sets where practical. Derive the expected pattern from the puzzle rules independently of the renderer, then compare positions as well as counts. Check that collecting an adjacent reward leaves the correct pattern visible.
+
 ## Keeping interactive clues visible
 
 Leave the pointer on the object that opened a close-up. Dismiss the close-up and capture the scene with that object hovered, keyboard-focused and marked by persistent accessibility cues. Compare with an unobstructed frame. Check that labels, focus rings and markers leave the clue legible in every state, including the result of a successful action. Use the smallest supported viewport and largest text. A reachable target can still hide the information the player needs.
