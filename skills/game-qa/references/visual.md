@@ -20,3 +20,7 @@ A resting sleeve was baked into a scene. The animated arm passed every joint con
 ## Comparing renderers
 
 Freeze the same simulation time, animation phase, camera, settings and input state in each build. Capture into fresh folders. At readback, assert the expected screen and check for focus-loss menus or unexpected overlays. Require the same complete set of image names and dimensions before computing differences. Inspect the composites and local detail, especially text, thin strokes, alpha edges and lighting. A low whole-frame error can hide a missing cursor or a covered scene. Keep image readback out of performance trials.
+
+## Returning to altered scenery
+
+When progress adds or moves a large prop in an earlier scene, compare each arrival point, restored position and interaction stopping point against the prop at both ends of its travel. Inspect a composited frame before moving and another after approach. Keep faces and actionable details readable. Check secondary inspection and focus markers against the visible prop in motion, with reduced motion and after reloading. Passing a center-point click alone misses a character covering the clue.
