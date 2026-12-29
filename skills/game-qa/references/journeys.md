@@ -113,6 +113,8 @@ If a character can speak through a prop, remote device or event before a direct 
 
 A setting can be within range on every dial and still be impossible to reach. For a small linked puzzle, derive the reachable combinations independently from the initial layout and documented moves. Compare that set with what the save loader accepts, including valid alternative solutions. Round-trip each reachable arrangement and follow the hints after loading. Verify that unreachable combinations are rejected or safely repaired before they can strand the player.
 
+For a limited undo history, save snapshots after a varied sequence that exceeds the limit. Check the moves just before, at and just after the limit. Reload, undo to the oldest retained state and compare every step with the snapshots. One more undo must explain the limit and leave the board intact. Verify reset still reaches the original start. Include a sequence whose oldest retained state differs from the start. Repeating the same move and its inverse can hide a shifted history.
+
 ## Deductions that survive a reset
 
 For a deduction puzzle, calculate each possible answer’s predicted observation independently of the game. After each experiment, compare the displayed possibilities with the answers consistent with every observation so far. Check an invalid experiment, a repeat, a different experiment that gives no new information and a valid shortcut. Repeat after clearing the apparatus and after reloading a partially prepared experiment. Keep the current setup separate from established facts. If the game requires proof, a guessed answer must stay locked until the observations uniquely identify it. Try a damaged history containing individually legal observations that cannot all be true.
