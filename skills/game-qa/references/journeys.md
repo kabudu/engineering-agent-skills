@@ -124,3 +124,7 @@ A local hit test may omit higher-priority input handlers. List persistent contro
 ## Shared controls with different obstacles
 
 When a single input moves several pieces, model their positions together. A wall can hold one piece while another moves, so reversing the control may fail to restore the prior state. For small boards, enumerate reachable tuples and transitions independently. Work backwards from the goal through incoming edges to measure the shortest remaining distance for each tuple. Replay each displayed hint from its actual state and check that it advances the solution. For shortest-path hints, each step should reduce the distance by one. Verify partial blocks, complete blocks, Undo and save restoration, including what happens when a blocked move opens a message.
+
+## Hints after partial success
+
+For a puzzle with several objectives, reach each partial success and ask for every hint tier through the UI. Include returning after a reload, when hint depth may have reset. A shortest-path solver can be correct while the introductory advice keeps telling players to repeat a completed step. Check that advice identifies the remaining work and preserves completed objectives where possible. If a solution requires temporarily undoing progress, explain why. Distinguish the right object arriving at a destination from another object occupying it.
