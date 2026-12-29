@@ -13,6 +13,12 @@ Inventory every actor, portrait, prop, camera state and effect. Include idle, tu
 
 Walk to every hotspot from both directions. Inspect the frame after the character settles and again after closing the interaction. A valid click target can still place the player over a companion’s face or a clue. Keep the approach position separate from the point the character should face. Verify gaze, feet, nearby silhouettes and the next clickable target together. Recheck after a character or prop changes position.
 
+## Check painted detail at delivery size
+
+Measure source pixels, imported texture size and the largest on-screen use of each important painting, including inspection views and camera pushes. Review the most enlarged details at native display size. A large screenshot can contain a small texture stretched to fill it. Distinguish an intentional low-resolution style from an unintended loss of detail.
+
+If detail is missing, check import limits and find the original layers before repainting. Preserve the source. Verify any higher-resolution replacement in motion and recheck alignment, transparency, loading time and texture memory.
+
 ## Match moving figures to painted light
 
 Compare a standing figure with neighbouring objects at several points along the path. A small contact shadow can hide a missing cast shadow. Check direction, length, tint and softness against the scene’s light sources. Watch the shadow at a planted foot, a raised foot, a turn and a change of slope. Try both directions of travel. Flipping a sprite should leave the sun in place.
