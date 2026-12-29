@@ -144,3 +144,7 @@ Replay an action from the previous scene after a transition and a selection from
 ## Order-independent choices
 
 For puzzles that accept a set of choices, distinguish the number of successful input sequences from the number of distinct solutions. Compute the expected sets independently of the game’s solver. Before merging equivalent states, play each ordering on small boards, including reversed paths, and compare acceptance, feedback, saved progress and recovery. Include partial selections and attempts to add beyond capacity. If success depends on a drawn shape, check that its visible boundaries and landmarks agree with the geometric rule at the smallest supported scale.
+
+## Choices that change the puzzle rules
+
+If an earlier decision changes a later puzzle, pair identical board states across the branches. Include a position that wins on one branch and fails on the other, then reverse the test. Compare the displayed obstacles, rejection text, hints and save validation with independently derived answers for each branch. Load the two saves in alternating order within one session to catch rules cached from the previous playthrough. Check old evidence and local help after each solution.
