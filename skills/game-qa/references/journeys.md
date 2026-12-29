@@ -108,3 +108,9 @@ A setting can be within range on every dial and still be impossible to reach. Fo
 ## Deductions that survive a reset
 
 For a deduction puzzle, calculate each possible answer’s predicted observation independently of the game. After each experiment, compare the displayed possibilities with the answers consistent with every observation so far. Check an invalid experiment, a repeat, a different experiment that gives no new information and a valid shortcut. Repeat after clearing the apparatus and after reloading a partially prepared experiment. Keep the current setup separate from established facts. If the game requires proof, a guessed answer must stay locked until the observations uniquely identify it. Try a damaged history containing individually legal observations that cannot all be true.
+
+## Optional actions after a list grows
+
+Leave an optional action pending, unlock several later entries, then return and restore a save. Verify the action appears on its intended entry and disappears on adjacent entries. Invoke it once and verify the correct recipient, updated entry and feedback on repeat visits. Bind the action to its owner. A check against the last page can silently transfer it to a different character as content grows.
+
+After acquiring an item that replaces an earlier one in a shared slot, cross every exit that exposes that slot. Check the rendered label, the object opened by each input, and any instructions in its description against the current milestone. A correct objective and saved inventory can coexist with stale controls. Revisit the original physical source separately to confirm the historical record remains accurate.
