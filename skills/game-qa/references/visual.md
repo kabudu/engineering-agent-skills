@@ -52,3 +52,7 @@ Leave the pointer on the object that opened a close-up. Dismiss the close-up and
 ## Collecting output from a machine
 
 Separate completion of a process from collection of its product. Capture the source, output slot and inventory before processing, while the product awaits collection and after transfer. Interrupt the handoff, then reload on either side of the moment ownership changes. Inspect the actual scene after closing any confirmation. A collected item can remain painted in its slot or a machine can still ask for collection even when inventory and save data agree. Verify that an unclaimed product stays recoverable and a claimed one cannot be collected twice.
+
+## Sampling a letterboxed scene
+
+Identify which image the test reads. A window capture can include borders that the viewport texture omits. Use the window transform for window events and map pixel samples into the captured content rectangle. Verify the mapping against a known landmark away from the centre at both matching and mismatched aspect ratios. Sample the result during its confirmation as well as after dismissal. Keep the same frame and change only the coordinate conversion when diagnosing a false failure. Never relax the colour threshold to compensate for a displaced sample.
