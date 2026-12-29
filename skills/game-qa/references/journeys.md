@@ -162,3 +162,7 @@ For reversible connections, check the play logic by tracing backward from each d
 ## Deduction from partial information
 
 Group hidden answers that would produce the same observations. For each group, derive the remaining possibilities independently from the observations available to the player. Check that hints give the same next experiment for indistinguishable answers and that each outcome retains every possibility consistent with it. Include experiments that reveal nothing. Restore a partial history and compare the displayed possibilities, available actions and hints. Require enough evidence for a unique conclusion before awarding proof, even when a guess happens to be correct. Test every possible answer on small boards.
+
+## Checking the meaning of puzzle clues
+
+For a small logic puzzle, construct an independent answer table from the exact statements shown to the player. Record who each sentence refers to, what it asserts and any negation or exception. Reject unknown wording instead of silently treating it as the opposite claim. Check the number of solutions, the reason shown for each rejected answer and whether the suggested changes lead to a solution. Repeat when a prior choice or translation changes the clues. As a negative control, invert one visible claim without changing the rules and confirm that the check fails.
