@@ -82,3 +82,9 @@ For a small distribution puzzle, enumerate every legal allocation independently 
 ## Autosave without movement
 
 After changing a dial, accepting a decision or collecting a reward, leave the character stationary. Let the normal autosave interval elapse. Check the persisted profile before any helper forces a checkpoint, changes location, opens a menu or quits. Load a copy through the normal resume path. Restore tests that force a save can prove serialization while hiding a missing notification that progress changed. Compare a stationary change with a change followed by movement.
+
+## Conversation history and journal layout
+
+For each new speaker, play a line, open history by shortcut, then resume a saved conversation and open history from the menu. Verify the visible name, words, order, pagination and return to play. Check the render log for exceptions even if navigation succeeds. Exercise recorded messages and written replies as well as voiced lines. Compare each identity with the expected speaker independently of the display lookup.
+
+Populate a journal with every clue that can coexist with its action button. Measure the final text bounds using the shipped font, wrap width and baseline at every text size. Check clearance against the first control and inspect the rendered page on the smallest supported viewport. Button hit rectangles alone cannot detect text covering a button.
