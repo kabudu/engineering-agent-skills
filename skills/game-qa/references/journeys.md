@@ -88,3 +88,11 @@ After changing a dial, accepting a decision or collecting a reward, leave the ch
 For each new speaker, play a line, open history by shortcut, then resume a saved conversation and open history from the menu. Verify the visible name, words, order, pagination and return to play. Check the render log for exceptions even if navigation succeeds. Exercise recorded messages and written replies as well as voiced lines. Compare each identity with the expected speaker independently of the display lookup.
 
 Populate a journal with every clue that can coexist with its action button. Measure the final text bounds using the shipped font, wrap width and baseline at every text size. Check clearance against the first control and inspect the rendered page on the smallest supported viewport. Button hit rectangles alone cannot detect text covering a button.
+
+## Local clues and changing objectives
+
+Bookmark an older journal page, close the journal, discover a clue and reopen it. Verify the new entry is discoverable according to the game's navigation design. Repeat after a milestone, an interrupted save and a return visit. Revisit the physical source of an earlier clue after the active objective changes. Confirm its own text or consequences still make sense independently of the current inventory document. Check both objects separately, including secondary inspection.
+
+## Hints during a partial move
+
+For a two-step command, ask for help before selecting anything, after selecting the recommended source and after selecting a different source. Follow the displayed instructions literally. Check whether they explain how to cancel or change a selection when needed. Include an empty source, a valid but inconvenient move, an already solved arrangement and a save made with a selection pending. Verify that hints do not change the puzzle state.
