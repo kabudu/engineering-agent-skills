@@ -32,3 +32,5 @@ Measure the outgoing layer during the fade and again after its stop threshold. C
 ## Sounds deferred until a panel closes
 
 When an arrival cue waits for an introduction to close, test a visit where that introduction is skipped. Check the intended sound on entry, then dismiss an unrelated hint, inspection and menu. None should release a stale cue. Repeat after leaving before answering, loading a checkpoint and completing the event. Verify the trigger count and the audible result separately, since replaying a still-active sound can mask a duplicate trigger.
+
+For controls that share a sound with a preceding action, prove the cue starts again. Test once after the previous sound has ended, then repeat rapidly while it is active. Compare the new onset or playback event count and the rendered output. Disable only the second trigger in an isolated test fixture and require a failure. A player that is still busy from setup can make a silent button pass. For a timed rest in a single layer, measure that layer before, during and after the rest while verifying that the rest of the mix continues.
