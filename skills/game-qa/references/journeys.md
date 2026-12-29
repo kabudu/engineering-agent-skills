@@ -67,6 +67,10 @@ When an overlay repeats the name of an object in the scene, verify each visible 
 
 When a recording teaches a clue, identify the precise moment when the game credits it. Pause and reload before that moment and again after it. Try manual advance, rapid skips, automatic playback and replay. Check the journal, unlocked action and dialogue history independently. Confirm that an interrupted player can recover the clue, replay never duplicates a reward and leaving stops all playback layers. Inspect close-ups at full size during a blink and an open vowel, including the most tightly cropped shot.
 
+## Skipping into a follow-up message
+
+When a skippable action leads to a new message, test each skip input before, during and after contact. Check the rendered message immediately after one input, including a click on a dimmed background control. One gesture should finish the action and leave the new message readable until separately dismissed. Pause during the action and verify that motion and delayed effects resume together. Compare with reduced motion and reload, checking that the reward is granted once and the clue remains recoverable.
+
 ## Click and drag on the same item
 
 Test both interaction paths from the same save. A press can become a click, a drag or a cancellation. Verify that nothing is consumed before release, even with a different item already selected. Check slight hand movement, a quick drop without a motion event, both combination orders, an invalid target, and releasing over an unrelated control. Try a missed release, a cancelled pointer event, keyboard cancellation, focus loss and a save reload while holding an item. After each interruption, send the late release and verify that the restored screen, inventory, navigation and rewards stay unchanged. Finish a normal interaction afterwards. Check the preview and drop location at multiple scales, including near the edges.
