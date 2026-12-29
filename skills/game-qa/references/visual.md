@@ -76,3 +76,7 @@ After a repaint, compare the playable composite with the old frame. Check entran
 ## Keep state changes out of the base painting
 
 Review the idle background alone before approving an illustration. Then place the idle, active, stopped and restored composites side by side with the same framing. If a machine emits light, liquid, smoke or debris on activation, ensure the base layer does not already show that output. Check that motion reduction still leaves a distinct active state. A test that only measures the difference between frames will miss a permanent false signal visible in both.
+
+## Match descriptions to visible details
+
+When a line describes something the player can see, list its checkable claims about count, direction, order and distinguishing marks. Have a reviewer independently describe the object in the playable frame before showing them the line. Compare that observation with speech, subtitles, journal and close-up views at the smallest supported size. Check mirrored views and sample motion where a moving piece could hide a number or change the apparent count. If the discrepancy is an intentional clue or a character is lying, verify the player can discover the reason. Otherwise correct the inconsistent source and repeat the comparison after reload.
