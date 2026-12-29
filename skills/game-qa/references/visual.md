@@ -32,3 +32,7 @@ When an input changes a target immediately but the rendered indicator moves over
 ## Following a relocated character
 
 When an interaction moves a character onto another clickable object, test both targets independently. Click the character at its visibly occupied position, then the supporting object and the vacated position. Check hover labels, inspection, keyboard focus, approach direction and hotspot markers. Repeat after an early dismissal, a room revisit and a save reload. Verify that loading a pre-move save restores the original layout. A test that clicks the centre returned by the hit map can keep passing after the character moves away.
+
+## Checking modal layouts
+
+For a centred stack of actions, compare each rendered button midpoint against the panel centre. A narrow secondary action can inherit the left edge of a wider primary action and still pass every click and containment test. Check the single-action and multiple-action states at both UI scales. Use the intended alignment for each state and allow for pixel rounding. Inspect the composited frame and exercise dismissal and reopening to verify placement and focus together.
