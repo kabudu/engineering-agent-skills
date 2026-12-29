@@ -138,3 +138,7 @@ When several rules overlap, an earlier check can hide a later message even if th
 ## Stale actions and invalid selections
 
 Replay an action from the previous scene after a transition and a selection from the previous panel after the choices shrink. Check both ends of a route. In engines that allow negative indexing, a failed lookup can activate the last option or enter an unrelated scene. Verify that an unknown command cannot submit a choice, start a walk or change the saved location. Follow with a valid action to prove the interface still works. Distinguish deliberate injection into the dispatcher from a sequence a player can produce. If the release build crashes, compare the same trace in a debug build and record the first invalid operation.
+
+## Order-independent choices
+
+For puzzles that accept a set of choices, distinguish the number of successful input sequences from the number of distinct solutions. Compute the expected sets independently of the game’s solver. Before merging equivalent states, play each ordering on small boards, including reversed paths, and compare acceptance, feedback, saved progress and recovery. Include partial selections and attempts to add beyond capacity. If success depends on a drawn shape, check that its visible boundaries and landmarks agree with the geometric rule at the smallest supported scale.
