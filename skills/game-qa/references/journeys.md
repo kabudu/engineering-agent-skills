@@ -158,3 +158,7 @@ If an earlier decision changes a later puzzle, pair identical board states acros
 ## Verifying a network puzzle
 
 For reversible connections, check the play logic by tracing backward from each destination with an independent table of port pairs. Derive this table from the visible connector shapes. Require a match on both sides of each joint. Test edges, row wrapping, isolated loops, a live path reaching the wrong destination and changes outside the connected path. Count valid solutions for each destination on small boards. Verify that changing an unused piece preserves a valid connection and that breaking one visible joint removes progress. Inspect the rendered highlights at the break and after restoring a partial connection. For one-way networks, reverse the edges explicitly before doing the backward check.
+
+## Deduction from partial information
+
+Group hidden answers that would produce the same observations. For each group, derive the remaining possibilities independently from the observations available to the player. Check that hints give the same next experiment for indistinguishable answers and that each outcome retains every possibility consistent with it. Include experiments that reveal nothing. Restore a partial history and compare the displayed possibilities, available actions and hints. Require enough evidence for a unique conclusion before awarding proof, even when a guess happens to be correct. Test every possible answer on small boards.
