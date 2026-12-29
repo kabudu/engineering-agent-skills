@@ -38,3 +38,5 @@ For controls that share a sound with a preceding action, prove the cue starts ag
 ## Playing a sound puzzle in silence
 
 Complete the puzzle from a fresh state with sound muted, using only visible clues. Check that the player can identify each cue, its position and any repeated occurrences without relying on colour. Include a wrong attempt, correction and resume. With sound enabled, compare each visible indicator to the actual cue onset, including the last cue. Pause midway through a sequence and verify that the indicator and playback resume together. Cancel, reopen and start another pattern. Check for stale highlights, overlapping playback, skipped steps and premature rewards.
+
+When a decision changes cue order, derive each expected sequence from the design. Follow the same sound into different positions and compare its audible identity, caption and accepted answer. Replay after an interruption and verify a fresh onset with no overlap or extra progress. A test that reads the expected answer from the current sequence can miss a caption and sound that are both bound to the wrong slot.
