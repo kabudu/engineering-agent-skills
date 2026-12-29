@@ -31,3 +31,7 @@ From the skill directory run `python3 scripts/check_frames.py capture.csv --mini
 ## Validate the benchmark route
 
 Check the starting state and first available action before timing. For repeated transitions, verify the source before issuing each command and the destination after it settles. Stop on the first mismatch, log the expected and actual states and discard that timing sample. A direct action call can bypass interface checks and send a benchmark into unrelated areas. Deliberately start one step early to exercise the guard. If a run crashes, retain its diagnostics and separately replay the reachable sequence through normal controls.
+
+## Focus during capture
+
+Run foreground recording and windowed performance tests one at a time when losing focus pauses gameplay. Keep the pause behaviour enabled. Require the expected final scene, interaction checks and clean log before encoding the recording. A valid movie file and a normal frame count can hide several minutes of a pause menu. If a recording stalls, compare the first stalled frame with the launch time of other windows, preserve a sample and rerun in isolation. Track the exit and completion marker of each background check separately so a failed recording cannot silently cancel unrelated coverage.
