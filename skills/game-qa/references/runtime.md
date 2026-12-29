@@ -39,6 +39,8 @@ When a hitch appears only after sustained play, repeat the same actions across c
 
 Compare the recurring slow frames with ordinary frames performing the same action. Inspect the worst frame separately. Align timings for suspected work with frame boundaries and check whether the same work grows across the cluster. Distinguish a first-use cost, a sustained slowdown and an isolated stall. After a fix, repeat the long run on the exported build without detailed probes. Report remaining failures even when the targeted work is cheaper.
 
+A fixed walk can make elapsed time and location look like the same cause. Record position, action and monotonic time for each frame. Compare every pass through the suspect area, then vary the starting end or delay the first action by a known amount while keeping other settings fixed. Check both the original time window and the original location. A repeat in another scene is useful as a control. A clean repeat alone leaves the cause unresolved.
+
 ## Focus during capture
 
 Run foreground recording and windowed performance tests one at a time when losing focus pauses gameplay. Keep the pause behaviour enabled. Require the expected final scene, interaction checks and clean log before encoding the recording. A valid movie file and a normal frame count can hide several minutes of a pause menu. If a recording stalls, compare the first stalled frame with the launch time of other windows, preserve a sample and rerun in isolation. Track the exit and completion marker of each background check separately so a failed recording cannot silently cancel unrelated coverage.
