@@ -180,3 +180,7 @@ Keep confirmed observations separate from editable guesses. Enter a guess that f
 ## Repeated labels on distinct targets
 
 If a clue can describe more than one selectable object, follow each matching choice. Record which object received the input by position or stable identity. Two paths can display the same words so far while only one can finish. Save each path and verify that loading restores the exact selections, their order, the next legal actions and the available recovery. Check whether the most explicit hint distinguishes the right copy using a visible or accessible cue. Follow the hint using the actual controls. Repeat for translations that turn previously distinct labels into the same word and for layouts that reorder the choices.
+
+## Routes that change with a decision
+
+For each alternative outcome, check the same walk before the decision, immediately after dismissal and after loading. A shortcut may open for one solution while another clears the entire area. Compare the rendered barriers with the paths taken and click each newly exposed patch of floor. Test from both sides, interrupt the walk, and resume from an older save inside a new obstacle. Check that the character reaches a safe point without changing the decision. Sample the transition with normal and reduced motion. A flag and a final destination alone cannot prove the route was clear.
