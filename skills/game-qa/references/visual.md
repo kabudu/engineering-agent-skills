@@ -73,6 +73,10 @@ When a puzzle has a close-up and a smaller instrument painted into the scene, co
 
 For a bank of indicators, test each position independently. A reversed row can still pass all-off and all-on checks. Use asymmetric patterns and include a transition that turns a light back off. Enumerate small input sets where practical. Derive the expected pattern from the puzzle rules independently of the renderer, then compare positions as well as counts. Check that collecting an adjacent reward leaves the correct pattern visible.
 
+## Checking alignment against a fixed target
+
+When a puzzle requires absolute alignment, move every part the same distance away from the target. The parts may still fit together and look solved. Check that a stationary reference distinguishes this near miss from success in both the close-up and the room. Read each part against that reference in the rendered image. Include the smallest adjustment, the extremes and an asymmetric setting. For a sloped or tilted surface, follow the projection of the surface when sampling positions. Confirm the reference stays visible and stationary as the parts move.
+
 ## Keeping interactive clues visible
 
 Leave the pointer on the object that opened a close-up. Dismiss the close-up and capture the scene with that object hovered, keyboard-focused and marked by persistent accessibility cues. Compare with an unobstructed frame. Check that labels, focus rings and markers leave the clue legible in every state, including the result of a successful action. Use the smallest supported viewport and largest text. A reachable target can still hide the information the player needs.
