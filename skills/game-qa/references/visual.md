@@ -21,6 +21,8 @@ Check the composition and movement separately. Changing an actor’s stopping po
 
 When scenery projects into a path, test the space between valid stops. Walk both ways from each entrance and between targets across the obstruction. Redirect mid-stride and restore a save from the old floor. Check foot clearance along each segment, changes in stride and facing at bends, and that only the final target triggers an action. Confirm the actor leaves the next clue visible.
 
+For a character passing behind scenery, capture the same frame with the character elsewhere and at several crossings. Compare a patch above the edge where the character must appear and one below where the scenery should be unchanged. Include any opening through which the character should still show. Keep camera, lighting and animation phase fixed. Checking the hidden patch alone can pass when the character disappears entirely.
+
 ## Check painted detail at delivery size
 
 Measure source pixels, imported texture size and the largest on-screen use of each important painting, including inspection views and camera pushes. Review the most enlarged details at native display size. A large screenshot can contain a small texture stretched to fill it. Distinguish an intentional low-resolution style from an unintended loss of detail.
