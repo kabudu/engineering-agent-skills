@@ -83,6 +83,8 @@ For a small distribution puzzle, enumerate every legal allocation independently 
 
 After changing a dial, accepting a decision or collecting a reward, leave the character stationary. Let the normal autosave interval elapse. Check the persisted profile before any helper forces a checkpoint, changes location, opens a menu or quits. Load a copy through the normal resume path. Restore tests that force a save can prove serialization while hiding a missing notification that progress changed. Compare a stationary change with a change followed by movement.
 
+If autosave compares a cached snapshot before serializing, derive a separate coverage check from the live serializer. In an isolated profile, make one field of the comparison snapshot stale at a time and call the normal save check without forcing it. Verify that it notices each change, repairs the snapshot and reports no write failure. Document any fields derived solely from another tested field. This probe supplements the real input, disk and resume tests above.
+
 ## Conversation history and journal layout
 
 For each new speaker, play a line, open history by shortcut, then resume a saved conversation and open history from the menu. Verify the visible name, words, order, pagination and return to play. Check the render log for exceptions even if navigation succeeds. Exercise recorded messages and written replies as well as voiced lines. Compare each identity with the expected speaker independently of the display lookup.
