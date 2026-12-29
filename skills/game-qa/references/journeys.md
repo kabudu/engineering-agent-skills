@@ -10,6 +10,8 @@ Map state transitions before counting clicks. A useful row looks like this.
 
 ## Explore and interrupt
 
+- If several visible objects lead to one action, click each object on the rendered scene. Verify that inspection and activation agree with the primary control before and after completion. Check nearby empty space, inventory and modal overlays for accidental activation. A helper that clicks the primary control by name can pass while a second painted target is dead.
+
 - For repeatable controls, Tab to a noninitial choice once and activate it repeatedly through a full cycle. Check the focus indicator, selected control and value after each press. A helper that reacquires the target before every action can hide lost focus.
 
 - Cover every reachable interaction and dialogue branch, including repeated and out-of-order actions, early triggers, item-on-self, invalid combinations, empty slots, cancelling, revisiting and using an already consumed object. Compare reachable lines to the shipped dialogue and audio manifest in both directions.
