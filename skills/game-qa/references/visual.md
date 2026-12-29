@@ -63,7 +63,13 @@ Test a one-step move across the wrap point in both directions. Inspect intermedi
 
 ## Distinguishing places
 
+Start with the intended player experience. List which places should feel related, which boundaries should signal travel and where repetition or disorientation is deliberate. Agree on a landmark or other cue for each decision the player must make. For a deliberately repeated layout, check whether players can still find the required exit or recognise a meaningful change.
+
 Compare destination entrances, later rooms and return visits together at thumbnail size with names and interface hidden. Shuffle them. Ask a reviewer to group scenes by place and identify each room’s purpose from the image. Record confusions and the cues used. Repeat in greyscale to expose dependence on colour. Keep a shared illustration style, give each destination recognizable construction, materials and light, and give each room a distinct silhouette or activity. A different prop on the same stage can still imply the same building.
+
+Play the approach, crossing and return at normal speed. Check the view from the actual spawn point and the reverse angle. In a 3D or procedural game, sample several camera directions or seeds. Listen for changes in ambience, surface sounds and acoustics. Repeat muted and with the normal interface restored to check whether markers obscure a landmark. For audio-led games, run the equivalent recognition test using sound alone.
+
+Record the expected location, the reviewer’s guess, the cue they used and any wrong turn. If testers repeatedly confuse two places that should be distinct, revise the layout, skyline, material or landmark causing the confusion and repeat the comparison with a fresh reviewer when possible. Separate an internal art review from evidence gathered with first-time players.
 
 After a repaint, compare the playable composite with the old frame. Check entrances, foot contact, moving light sources, target centres and edges. Test before and after collecting painted objects and after reload. Recheck any patches sampled from the old scenery. A logical hit test can pass with the control over empty space.
 
