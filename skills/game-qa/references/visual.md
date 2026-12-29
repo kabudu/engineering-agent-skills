@@ -13,11 +13,19 @@ Inventory every actor, portrait, prop, camera state and effect. Include idle, tu
 
 Walk to every hotspot from both directions. Inspect the frame after the character settles and again after closing the interaction. A valid click target can still place the player over a companion’s face or a clue. Keep the approach position separate from the point the character should face. Verify gaze, feet, nearby silhouettes and the next clickable target together. Recheck after a character or prop changes position.
 
+## Match moving figures to painted light
+
+Compare a standing figure with neighbouring objects at several points along the path. A small contact shadow can hide a missing cast shadow. Check direction, length, tint and softness against the scene’s light sources. Watch the shadow at a planted foot, a raised foot, a turn and a change of slope. Try both directions of travel. Flipping a sprite should leave the sun in place.
+
+Separate paint defects from motion defects. Inspect the background alone and with the actor moving. Retouch a fixed seam on a separate layer. Fix a sliding or detached shadow in the animation or renderer. Retest in the playable view, including places where foreground objects or the interface hide part of the shadow.
+
 ## Example regression
 
 A resting sleeve was baked into a scene. The animated arm passed every joint constraint while both sleeves appeared in the final frame. Check the resting region *and* the moving elbow at the same phase. For a fixed camera, sample small regions of the rendered image and compare colour or silhouette coverage against reviewed examples. Calibrate on idle, the broken build and a repaired build. Under camera motion, transform regions from actor space or use aligned crops. Document thresholds, rendering scale and their limits. Preserve the before/after frames. Recheck the full scene whenever art or lighting changes.
 
 ## Comparing renderers
+
+Confirm each image contains the intended visible subject before comparing pixels. A logically active scene can still be hidden by a fade. Check a landmark and a feature that changes between poses. Two identical captures of a transition are a failed setup. Wait for the reveal before freezing animation, then recapture both sides.
 
 Freeze the same simulation time, animation phase, camera, settings and input state in each build. Capture into fresh folders. At readback, assert the expected screen and check for focus-loss menus or unexpected overlays. Require the same complete set of image names and dimensions before computing differences. Inspect the composites and local detail, especially text, thin strokes, alpha edges and lighting. A low whole-frame error can hide a missing cursor or a covered scene. Keep image readback out of performance trials.
 
