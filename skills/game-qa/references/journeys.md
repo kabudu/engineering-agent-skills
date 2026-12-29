@@ -170,3 +170,7 @@ For a small logic puzzle, construct an independent answer table from the exact s
 ## Player guesses and puzzle hints
 
 Keep confirmed observations separate from editable guesses. Enter a guess that fits nearby clues but conflicts with the full set, save and reload, then request help. Check each suggested correction against deductions from visible evidence alone. If more than one answer remains possible, the hint should explain the uncertainty or suggest an experiment. For puzzles designed to offer stepwise recovery, follow hints from an empty attempt and a completely wrong one. Record repeated states, hints that require a reset and any correct work lost along the way. Verify undo and the next input after a correction.
+
+## Repeated labels on distinct targets
+
+If a clue can describe more than one selectable object, follow each matching choice. Record which object received the input by position or stable identity. Two paths can display the same words so far while only one can finish. Save each path and verify that loading restores the exact selections, their order, the next legal actions and the available recovery. Check whether the most explicit hint distinguishes the right copy using a visible or accessible cue. Follow the hint using the actual controls. Repeat for translations that turn previously distinct labels into the same word and for layouts that reorder the choices.
