@@ -119,6 +119,8 @@ For a two-step command, ask for help before selecting anything, after selecting 
 
 If a character can speak through a prop, remote device or event before a direct conversation, play both orders. Check the greeting, displayed name, current objective, prior knowledge and next reply. Distinguish hearing a voice, learning an identity and obtaining testimony. Interrupt after first contact, resume, then verify that the character recognises completed actions without awarding undiscovered clues.
 
+For a one-time introduction, dismiss it and leave before touching anything else. Return immediately and after reloading elsewhere. Then make a move, undo it or cycle every control back to its initial value, leave and return again. A familiar scene can have exactly the same puzzle arrangement as a fresh visit. Check the visible prompt and the first usable action on each return. Include a repeat trip with the introduction enabled when measuring transition timing.
+
 ## Linked controls and save validation
 
 A setting can be within range on every dial and still be impossible to reach. For a small linked puzzle, derive the reachable combinations independently from the initial layout and documented moves. Compare that set with what the save loader accepts, including valid alternative solutions. Round-trip each reachable arrangement and follow the hints after loading. Verify that unreachable combinations are rejected or safely repaired before they can strand the player.
