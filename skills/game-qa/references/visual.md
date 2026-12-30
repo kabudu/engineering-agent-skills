@@ -51,6 +51,8 @@ Freeze the same simulation time, animation phase, camera, settings and input sta
 
 When progress adds or moves a large prop in an earlier scene, compare each arrival point, restored position and interaction stopping point against the prop at both ends of its travel. Inspect a composited frame before moving and another after approach. Keep faces and actionable details readable. Check secondary inspection and focus markers against the visible prop in motion, with reduced motion and after reloading. Passing a center-point click alone misses a character covering the clue.
 
+When repetition carries meaning, check each pass and the quiet interval between passes. At the return entrance, compare the same phase on successive passes with the interval where the cue is absent. Look for occlusion midway through the path, including the actor’s head and the cursor label. Verify that reduced motion preserves the meaning through a still, caption or persistent record. Two identical frames prove little unless the cue is visible in both and disappears when expected.
+
 ## Interrupting a moving indicator
 
 When an input changes a target immediately but the rendered indicator moves over time, send a second input during that motion. Try both directions, reset and a move that reaches a limit. Compare the visible position just before the input with the new animation’s origin. Starting from the previous target can produce a jump even when every saved value and final pose is correct. Verify the settled value, instant reduced-motion path, disabled or redundant input sounds and resume during motion.
