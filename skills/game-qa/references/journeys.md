@@ -104,6 +104,10 @@ Test a taller window and a wider one. Measure the actual play area in window coo
 
 Test both interaction paths from the same save. A press can become a click, a drag or a cancellation. Verify that nothing is consumed before release, even with a different item already selected. Check slight hand movement, a quick drop without a motion event, both combination orders, an invalid target, and releasing over an unrelated control. Try a missed release, a cancelled pointer event, keyboard cancellation, focus loss and a save reload while holding an item. After each interruption, send the late release and verify that the restored screen, inventory, navigation and rewards stay unchanged. Finish a normal interaction afterwards. Check the preview and drop location at multiple scales, including near the edges.
 
+## Ordered pieces with shared constraints
+
+When the same piece contributes to more than one clue, work out the legal arrangements from the clues players see. Check each clue independently. Include a wrong answer that satisfies only the first clue and one that satisfies only the second. Verify the message identifies the failing clue without discarding the arrangement. For small sets, restore every legal partial sequence, including wrong starts. Follow the visible guidance to completion with a step limit. Compare removing a placed piece directly with using its original selector. Check which later pieces return to the supply, that each piece exists once and that an error message blocks clicks on the pieces behind it.
+
 ## Transfers from a fixed supply
 
 For a small distribution puzzle, enumerate every legal allocation independently of the game. Restore the same allocation before testing each outgoing action. Check the exact source, destination, unchanged stores and total, including a transfer from an empty store. A fixed total alone misses a transfer to the wrong neighbour. Round-trip allocations through the save format before and after acceptance. Reject fabricated totals, fractions and negative values. Verify a route from each failed attempt to a solution without starting a new game.
