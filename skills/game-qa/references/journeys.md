@@ -104,6 +104,12 @@ After changing a dial, accepting a decision or collecting a reward, leave the ch
 
 If autosave compares a cached snapshot before serializing, derive a separate coverage check from the live serializer. In an isolated profile, make one field of the comparison snapshot stale at a time and call the normal save check without forcing it. Verify that it notices each change, repairs the snapshot and reports no write failure. Document any fields derived solely from another tested field. This probe supplements the real input, disk and resume tests above.
 
+## Autosave on arrival
+
+Correlate frame spikes with the exact moment a character stops. Repeat at different destinations and compare arrival frames with continuous walking and idle frames. Record time before update, before drawing and after drawing. Report outliers even if average FPS is steady.
+
+If position saves run in the background, delay one write in an isolated profile. Change progress without moving again, quit, restart and change options in separate trials while a write is pending. Reload from disk and verify the latest intended state wins, including an intentionally empty profile. Check a failed replacement, the visible error, recovery on the next successful write and cleanup of temporary files. Keep the worker away from live game objects.
+
 ## Conversation history and journal layout
 
 For each new speaker, play a line, open history by shortcut, then resume a saved conversation and open history from the menu. Verify the visible name, words, order, pagination and return to play. Check the render log for exceptions even if navigation succeeds. Exercise recorded messages and written replies as well as voiced lines. Compare each identity with the expected speaker independently of the display lookup.
