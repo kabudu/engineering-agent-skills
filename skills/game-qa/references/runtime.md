@@ -25,6 +25,8 @@ Separate rapid state enumeration from live media playback. A graph walk can enqu
 
 Exercise quitting during a load, changing course before prefetch completes, alternating distant scenes and immediate reload after entering a scene. Track pending jobs, cache residency and process exit. For an intermittent warning, compare one change at a time with the same route and state counts. Keep the console attached until process exit and repeat the corrected run. A success message before teardown is insufficient.
 
+When later progress adds a character or prop to an earlier scene, walk back from each newly relevant neighbour in a fresh process. Check resource residency just before the transition, including layers that only appear after progression. Compare direct entry cost with the longest delivered frame. A cached background can hide a synchronous load of the new layer. Verify that prefetch keeps the cache bounded, works with rapid backtracking and leaves early visits unchanged.
+
 ## Frame delivery and pacing
 
 Check delivered frame count divided by elapsed wall time independently of spikes. Consistent 18 ms intervals can meet a 20 ms tail budget while delivering fewer than 56 frames per second. Conversely, a brief stall may disappear from both the average and p99. Keep a separate maximum. Test the measurement with a deliberately lower cap, a single hitch and missing data. Set limits before running.
