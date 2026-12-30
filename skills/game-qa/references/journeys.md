@@ -225,3 +225,9 @@ When more than one route wins, take a longer valid route and ask for help. The h
 Play through neighbouring objectives without chapter jumps. Describe what the player actually does, leaving out proper names and art direction. Record how the player discovers the problem, what decisions change the rules, where the interaction happens and how the result becomes visible or audible. Check whether the same sequence keeps returning under different artwork. Keep familiar controls and recurring story motifs. Flag stretches where the next action is predictable before the player understands the situation.
 
 For a revision, compare the entire sequence again. Can the player explain why this activity belongs here? Did something happen in the world that they can point to? A short reaction can carry the story without delaying the next action. Check it while moving, with reduced motion, with sound off, after an interruption and on a return visit. A replayable reaction must never award progress twice.
+
+## Optional puzzle guidance
+
+Replace the known solution in a playthrough with a loop that follows the suggested action through ordinary controls. Check that the marker, hit target and keyboard action agree. Inspect the rendered result on small controls and with focus, hover and accessibility overlays active. Bound the loop and report the state and last move if it stalls.
+
+Start again after a wrong move, a partially selected tool and an undo. Check that advice updates after another hint, a reload and a mode change. Preserve the player's choice between valid routes. Verify that a solved board still waits for any required confirmation and that guidance disappears after completion or when another screen owns input. Compare progress with guidance disabled and time the most expensive hint in live play.
