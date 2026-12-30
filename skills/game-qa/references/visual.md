@@ -95,6 +95,8 @@ When a puzzle requires absolute alignment, move every part the same distance awa
 
 Leave the pointer on the object that opened a close-up. Dismiss the close-up and capture the scene with that object hovered, keyboard-focused and marked by persistent accessibility cues. Compare with an unobstructed frame. Check that labels, focus rings and markers leave the clue legible in every state, including the result of a successful action. Use the smallest supported viewport and largest text. A reachable target can still hide the information the player needs.
 
+Check character markers against the full motion of the eyes, brows and mouth. Freeze the same pose with markers off, on and focused. Repeat at the extremes of speech and idle motion and during a blink. A label can be readable while the marker hides a reaction. If that happens, move the marker to a stable part of the costume or body, keep the face clickable and verify both targets still select the speaker.
+
 Where players can reveal every target, freeze the scene and compare each focused label with the other markers hidden and visible. Check the rendered text, especially when neighbouring markers draw later. Then check the reverse direction. Does the label conceal another marker or a clue painted on the scene? A label moved clear of a symbol can land on an unmarked puzzle detail. Recheck the original puzzle evidence as well as the interface, at each supported scale.
 
 ## Collecting output from a machine
