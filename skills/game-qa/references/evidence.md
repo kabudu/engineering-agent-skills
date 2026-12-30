@@ -8,6 +8,8 @@ Record a small table per milestone. Link the exact artifacts that support each c
 
 Use passed, failed, blocked, untested or inapplicable with a reason. Distinguish observed, measured and inferred results. Say which input paths were automated and which material was seen or heard. List tool versions, commands, test data, random seeds, reference frames and timings needed to reproduce. Counts measure coverage of named cases. Avoid converting them to an overall quality score.
 
+For a full visual sweep, derive the expected scenes and interactions from playable content independently of the capture list. Compare their identifiers with successful captures and report which frames received visual review. A duplicate can hide a missing view in the total. Track entry, interaction and review coverage separately. Give scenes with unusual layouts their own checks and record any exclusions with reasons.
+
 ## Close a defect
 
 - Keep the smallest failing setup and a clean control. Capture the affected pixels, sound or saved state before and after. If only a proxy is available, explain the gap.
