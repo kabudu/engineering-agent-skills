@@ -36,6 +36,31 @@ class Frames(unittest.TestCase):
     def test_short(self):
         self.assertEqual(self.check([16667] * 30)["failures"], ["duration"])
 
+    def test_entry_and_steady_frames(self):
+        rows = list(trace([16667, 20500, 16000, 22000, 20000]))
+        for row, room, crossing in zip(rows, "ABBAA", "01010"):
+            row.update(scene=room, entry=crossing)
+        baseline = measure(rows, 50, 20, 50, 0.08)
+        report = measure(rows, 50, 20, 50, 0.08, group_by=["scene", "entry"])
+        groups = report.pop("groups")
+        self.assertEqual(report, baseline)
+        self.assertEqual(report["failures"], ["p99"])
+        self.assertEqual([g["frames"] for g in groups], [2, 1, 1, 1])
+        self.assertEqual([g["above_p99_limit"] for g in groups], [0, 1, 0, 1])
+        self.assertEqual(groups[0]["worst_frame"], 5)
+        self.assertEqual(groups[3]["labels"], {"scene": "A", "entry": "1"})
+        self.assertEqual(groups[3]["maximum_ms"], 22)
+
+    def test_missing_group(self):
+        for columns in (["scene"], ["entry"], ["entry", "entry"]):
+            rows = list(trace([16667] * 3))
+            for row in rows:
+                row["entry"] = "0"
+            if len(columns) == 1:
+                rows[1]["entry"] = " "
+            with self.assertRaises(ValueError):
+                measure(rows, 59.5, 20, 50, 0.01, group_by=columns)
+
     def test_bad_evidence(self):
         for values in ([], [0], [-1], [1, 1, 1]):
             rows = list(trace(values))

@@ -6,12 +6,15 @@ import math
 import sys
 
 
-def measure(rows, minimum_fps, p99_ms, maximum_ms, minimum_seconds, maximum_fps=None):
+def measure(rows, minimum_fps, p99_ms, maximum_ms, minimum_seconds, maximum_fps=None, group_by=()):
     limits = minimum_fps, p99_ms, maximum_ms, minimum_seconds
     if not all(math.isfinite(x) and x > 0 for x in limits) or maximum_ms < p99_ms:
         raise ValueError("invalid timing limits")
     if maximum_fps is not None and (not math.isfinite(maximum_fps) or maximum_fps < minimum_fps):
         raise ValueError("invalid frame rate range")
+    if len(set(group_by)) != len(group_by):
+        raise ValueError("duplicate grouping field")
+    groups = {}
     intervals = []
     first = previous = None
     for index, row in enumerate(rows, 1):
@@ -23,7 +26,18 @@ def measure(rows, minimum_fps, p99_ms, maximum_ms, minimum_seconds, maximum_fps=
         elif previous != start:
             raise ValueError(f"discontinuous capture at frame {index}")
         previous = end
-        intervals.append((end - start) / 1000)
+        dt = (end - start) / 1000
+        intervals.append(dt)
+        if group_by:
+            key = tuple(row.get(name) for name in group_by)
+            if any(value is None or not str(value).strip() for value in key):
+                raise ValueError(f"missing group at frame {index}")
+            group = groups.setdefault(key, dict(labels=dict(zip(group_by, key)), frames=0,
+                                                above_p99_limit=0, maximum_ms=0, worst_frame=None))
+            group["frames"] += 1
+            group["above_p99_limit"] += int(dt > p99_ms)
+            if dt > group["maximum_ms"]:
+                group.update(maximum_ms=dt, worst_frame=index)
     if not intervals:
         raise ValueError("no frames")
     seconds = (previous - first) / 1_000_000
@@ -35,8 +49,11 @@ def measure(rows, minimum_fps, p99_ms, maximum_ms, minimum_seconds, maximum_fps=
         ("duration", seconds < minimum_seconds), ("fps", fps < minimum_fps or (maximum_fps is not None and fps > maximum_fps)),
         ("p99", percentile > p99_ms), ("maximum", worst > maximum_ms)
     ) if failed]
-    return dict(frames=count, seconds=seconds, fps=fps, p99_ms=percentile,
+    result = dict(frames=count, seconds=seconds, fps=fps, p99_ms=percentile,
                 maximum_ms=worst, worst_frame=intervals.index(worst) + 1, failures=failures)
+    if group_by:
+        result["groups"] = list(groups.values())
+    return result
 
 
 def main():
@@ -45,6 +62,8 @@ def main():
     for name in ("minimum-fps", "p99-ms", "maximum-ms", "minimum-seconds"):
         parser.add_argument("--" + name, type=float, required=True)
     parser.add_argument("--maximum-fps", type=float)
+    parser.add_argument("--group-by", action="append", default=[], metavar="COLUMN",
+                        help="Report counts and peaks by label. Repeat to combine columns.")
     args = vars(parser.parse_args())
     try:
         with open(args.pop("csv_file"), newline="", encoding="utf-8") as stream:
