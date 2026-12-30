@@ -10,6 +10,12 @@ Make a cue sheet covering state, trigger, expected onset, source, bus, position,
 - With FFmpeg, run `ffmpeg -hide_banner -i play.wav -af ebur128=peak=true -f null -`. Record units and version. The optional [PCM window checker](../scripts/check_mix.py) checks measured silence and audibility against an explicit timeline. It accepts 16-bit PCM WAV. See its help for syntax. Preserve the original when converting. RMS and sample peaks cannot establish true peak, loudness or artistic quality.
 - Audition the same mix at low listening level and on available headphones and speakers. Do not change the user's system volume. Report untested output devices.
 
+## Puzzles that use sound
+
+Write down the intended sequence independently of the playback code. Include overlapping sounds, rests, repeated notes or effects and the final tail. Capture an incorrect arrangement and a correct one. Compare the audible events with the visible indicators, including which events occur together. Where practical, match the dry effects against the recorded mix and check timing against an actual clock. Confirm that an omitted, swapped or extra sound fails the check. A running audio player alone cannot establish what reached the speakers.
+
+Solve again with audio muted and motion reduced. Check that the same distinctions survive in shapes, text or static positions and that the player can inspect them without racing a moving cursor. Change a control during playback, stop, replay, leave and reload. Check for stale cues, stuck indicators and any change to the saved solution. Measure timing separately during an isolated real-time run if concurrent test jobs affect recording speed.
+
 ## Exercise transitions
 
 1. Hear the beginning, steady state and wrap of each music and ambience loop in the engine. Seek close to the boundary for rapid checks and allow a natural wrap when possible. Compare the last and first frames and listen for clicks, tempo slips, doubled accents and reverb tails.
