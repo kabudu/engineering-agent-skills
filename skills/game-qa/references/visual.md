@@ -152,3 +152,11 @@ Review the idle background alone before approving an illustration. Then place th
 ## Match descriptions to visible details
 
 When a line describes something the player can see, list its checkable claims about count, direction, order and distinguishing marks. Have a reviewer independently describe the object in the playable frame before showing them the line. Compare that observation with speech, subtitles, journal and close-up views at the smallest supported size. Check mirrored views and sample motion where a moving piece could hide a number or change the apparent count. If the discrepancy is an intentional clue or a character is lying, verify the player can discover the reason. Otherwise correct the inconsistent source and repeat the comparison after reload.
+
+## Whole-game creative review
+
+Once every location and ending is playable, repeat the review in campaign order. A good isolated encounter can feel repetitive between two others. Include hubs, travel spaces, optional areas, alternate outcomes and early scenes that passed before the rest existed. Compare each area against the closest neighbour and a similar space elsewhere.
+
+Before showing names or screenshots, ask what the player remembers, who wanted what, what made them smile or pause, how they would get back and why the solution worked there. Record actual responses separately from designer intent. Look for a recognisable personality, a distinctive silhouette and route, a comic or emotional beat appropriate to the moment, and an action linked to local clues. Check whether a puzzle could move unchanged to another setting. Preserve deliberate quiet and useful recurring rules. A decorative change alone cannot fix a repeated experience.
+
+Reconcile a review register with the full world inventory. Track whole locations separately from individual spaces. Include build identity, evidence, findings, changes and replay. Reopen affected comparisons after revisions. Coverage checks can find missing or stale records. Creative acceptance needs judgement in context.
