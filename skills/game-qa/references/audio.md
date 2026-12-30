@@ -38,6 +38,8 @@ For a voice that belongs to a physical object, preserve a direct attack and test
 
 For recognition over a long game, compare characters who never share a scene. Choose short clips without names, catchphrases or obvious plot clues where possible. Keep one line per character for familiarisation and shuffle different lines for recall. Hide labels, portraits and answers, include an unsure response, and record which pairs listeners confuse in each direction. Repeat after a delay and in representative mixes. A developer who knows the script can screen for problems but cannot stand in for an unfamiliar player. Compare old and new versions on the same words, then check other lines for consistency. Separate an intentional callback from accidental reuse of the same performance. Keep any private listening kit offline.
 
+When the cast grows, reconcile the credited speakers, shipped recordings, comparison page, quizzes and test fixtures. Check actual playable controls and unique answers, including small review groups. A new role can have a reference and a separate recall line without a prior take. Omit the unavailable comparison and reject fabricated or duplicated baselines. Confirm that a test double cannot silently create a button missing from the real page.
+
 ## Room ambience tails
 
 Measure the outgoing layer during the fade and again after its stop threshold. Check the recorded mix and the player state separately. Derive the deadline from the fade law, starting gain, target gain, stop threshold and mixer latency. An exponential fade in linear gain is nonlinear in decibels when its target is nonzero. A quiet player can still consume resources indefinitely. Reverse direction during the tail and check that only one layer returns, without a volume jump.
