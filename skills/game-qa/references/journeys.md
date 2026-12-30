@@ -156,6 +156,10 @@ For a limited undo history, save snapshots after a varied sequence that exceeds 
 
 For a deduction puzzle, calculate each possible answer’s predicted observation independently of the game. After each experiment, compare the displayed possibilities with the answers consistent with every observation so far. Check an invalid experiment, a repeat, a different experiment that gives no new information and a valid shortcut. Repeat after clearing the apparatus and after reloading a partially prepared experiment. Keep the current setup separate from established facts. If the game requires proof, a guessed answer must stay locked until the observations uniquely identify it. Try a damaged history containing individually legal observations that cannot all be true.
 
+## Revisiting optional quests late
+
+Take an advanced save from before the quest existed or omit its new fields in a verified copy. Return to the original giver, try a wrong answer, leave and complete the quest later. Compare the entire serialized progress record before and after. Name the fields allowed to change, including incidental movement, and fail on unexpected additions, removals or edits. Check the new reward, later objectives and exits after a cold load. Repeat without earning the reward to prove the main route remains open.
+
 ## Optional actions after a list grows
 
 Leave an optional action pending, unlock several later entries, then return and restore a save. Verify the action appears on its intended entry and disappears on adjacent entries. Invoke it once and verify the correct recipient, updated entry and feedback on repeat visits. Bind the action to its owner. A check against the last page can silently transfer it to a different character as content grows.
