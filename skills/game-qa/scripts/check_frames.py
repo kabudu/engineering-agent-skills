@@ -6,7 +6,7 @@ import math
 import sys
 
 
-def measure(rows, minimum_fps, p99_ms, maximum_ms, minimum_seconds, maximum_fps=None, group_by=()):
+def measure(rows, minimum_fps, p99_ms, maximum_ms, minimum_seconds, maximum_fps=None, group_by=(), require=()):
     limits = minimum_fps, p99_ms, maximum_ms, minimum_seconds
     if not all(math.isfinite(x) and x > 0 for x in limits) or maximum_ms < p99_ms:
         raise ValueError("invalid timing limits")
@@ -14,6 +14,10 @@ def measure(rows, minimum_fps, p99_ms, maximum_ms, minimum_seconds, maximum_fps=
         raise ValueError("invalid frame rate range")
     if len(set(group_by)) != len(group_by):
         raise ValueError("duplicate grouping field")
+    expected = dict(require)
+    if len(expected) != len(require) or any(not k.strip() or not v.strip() for k, v in expected.items()):
+        raise ValueError("invalid or duplicate required field")
+    violations = {}
     groups = {}
     intervals = []
     first = previous = None
@@ -28,6 +32,12 @@ def measure(rows, minimum_fps, p99_ms, maximum_ms, minimum_seconds, maximum_fps=
         previous = end
         dt = (end - start) / 1000
         intervals.append(dt)
+        for field, value in expected.items():
+            observed = row.get(field)
+            if observed is None or not str(observed).strip():
+                raise ValueError(f"missing {field} at frame {index}")
+            if str(observed) != value:
+                violations.setdefault(field, dict(count=0, first_frame=index))["count"] += 1
         if group_by:
             key = tuple(row.get(name) for name in group_by)
             if any(value is None or not str(value).strip() for value in key):
@@ -49,10 +59,13 @@ def measure(rows, minimum_fps, p99_ms, maximum_ms, minimum_seconds, maximum_fps=
         ("duration", seconds < minimum_seconds), ("fps", fps < minimum_fps or (maximum_fps is not None and fps > maximum_fps)),
         ("p99", percentile > p99_ms), ("maximum", worst > maximum_ms)
     ) if failed]
+    failures.extend(violations)
     result = dict(frames=count, seconds=seconds, fps=fps, p99_ms=percentile,
                 maximum_ms=worst, worst_frame=intervals.index(worst) + 1, failures=failures)
     if group_by:
         result["groups"] = list(groups.values())
+    if expected:
+        result["violations"] = violations
     return result
 
 
@@ -64,6 +77,8 @@ def main():
     parser.add_argument("--maximum-fps", type=float)
     parser.add_argument("--group-by", action="append", default=[], metavar="COLUMN",
                         help="Report counts and peaks by label. Repeat to combine columns.")
+    parser.add_argument("--require", nargs=2, action="append", default=[], metavar=("COLUMN", "VALUE"),
+                        help="Require a literal value on every frame. Repeat for different columns.")
     args = vars(parser.parse_args())
     try:
         with open(args.pop("csv_file"), newline="", encoding="utf-8") as stream:

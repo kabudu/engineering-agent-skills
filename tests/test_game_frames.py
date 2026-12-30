@@ -51,6 +51,21 @@ class Frames(unittest.TestCase):
         self.assertEqual(groups[3]["labels"], {"scene": "A", "entry": "1"})
         self.assertEqual(groups[3]["maximum_ms"], 22)
 
+    def test_interrupted_capture(self):
+        rows = list(trace([16667] * 300))
+        for row in rows:
+            row.update(focused="1", page="play")
+        def run():
+            return measure(rows, 59.5, 20, 50, 5, require=[("focused", "1"), ("page", "play")])
+        self.assertEqual(run()["failures"], [])
+        rows[17]["focused"] = "0"
+        rows[18]["page"] = "pause"
+        self.assertEqual(run()["failures"], ["focused", "page"])
+        self.assertEqual(run()["violations"]["focused"], {"count": 1, "first_frame": 18})
+        del rows[-1]["page"]
+        with self.assertRaises(ValueError):
+            run()
+
     def test_missing_group(self):
         for columns in (["scene"], ["entry"], ["entry", "entry"]):
             rows = list(trace([16667] * 3))
