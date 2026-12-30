@@ -58,3 +58,7 @@ Run foreground recording and windowed performance tests one at a time when losin
 Feed the decision logic ordered frame times from a failing session and from clean controls, including a single hitch and a pause. Record when the adjustment activates and whether it oscillates. Verify the effective setting in the running game, then try a manual override, a display change and a restart. Separate three claims in the report. Did the detector recognise the problem? Did the device accept the change? Did delivery improve when the problem actually occurred? A repeat that stays smooth without activating recovery answers only how the normal path performed.
 
 When recovery fires, mark the decision and the observed setting change separately in the trace. Label any inferred timing. Compare equal intervals before and immediately after the change and again near the end. Report time to sustained improvement, any relapse, and the original whole-run verdict. A smooth ending alone cannot establish when or why the stalls stopped.
+
+## Retaining a static view
+
+Count drawing work separately from delivered frames. Keep a stationary screen open, then change one visual input at a time. Include keyboard focus, pointer movement inside a drag target, cancellation, paging, resize, text size and re-entry. Compare captures with the uncached build at the same states. Check hit testing on the first changed frame. Repeat the live timing trace and report both the reduction in drawing work and the frame intervals. Fewer redraws alone cannot establish smoother delivery.
