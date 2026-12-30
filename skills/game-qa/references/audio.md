@@ -4,6 +4,7 @@ Make a cue sheet covering state, trigger, expected onset, source, bus, position,
 
 ## Listen and measure
 
+- After moving a source or reversing a camera, replay each localised cue from the new view. Compare the visible source with the emitter position, channel routing and stereo capture. Check explicit playback overrides as well as defaults. Use an isolated cue to distinguish reversed channels from music masking. Leave intentionally centred dialogue and interface sounds alone.
 - Capture isolated groups and the final stereo mix at default settings. Keep an event log aligned to the recording. Listen across each transition and the whole critical route. Use overlapping excerpts for long takes. Recheck encoded playback. Identify which captures were actually heard.
 - Measure integrated loudness, loudness range, true peak and short passages with dialogue over the busiest effects. Compare representative voices and quiet lines. Check left, right, mono fold-down, unexpected silence, DC offset, distortion and repeated transients. Choose targets for the platform. A limiter cannot fix masking.
 - With FFmpeg, run `ffmpeg -hide_banner -i play.wav -af ebur128=peak=true -f null -`. Record units and version. The optional [PCM window checker](../scripts/check_mix.py) checks measured silence and audibility against an explicit timeline. It accepts 16-bit PCM WAV. See its help for syntax. Preserve the original when converting. RMS and sample peaks cannot establish true peak, loudness or artistic quality.
