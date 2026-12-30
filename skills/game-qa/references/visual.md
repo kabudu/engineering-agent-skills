@@ -15,7 +15,7 @@ Check for accidental tangencies in the composite. A bright fixture touching a ha
 
 Test label clearance and movement together. From each authored stop, focus every target and reveal all markers, including those of neighbouring objects. Compare the name, shadow and icon against the player, other actors, clues and unlocked controls. When a stop changes, verify it lies inside that room’s actual walking boundary, approach it normally, save there and reload. A stop just outside the boundary can look fine in a still and jump on load. Include the original failure as a negative test.
 
-Walk to every hotspot from both directions. Inspect the frame after the character settles and again after closing the interaction. A valid click target can still place the player over a companion’s face or a clue. Keep the approach position separate from the point the character should face. Verify gaze, feet, nearby silhouettes and the next clickable target together. Recheck after a character or prop changes position.
+Walk to every hotspot from both directions. Repeat from the exact interaction position while facing away. A zero-distance action can skip the turn that normally runs at the end of a walk. Check that the actor turns toward the target without stepping and the action fires once. Inspect the frame after the character settles and again after closing the interaction. A valid click target can still place the player over a companion’s face or a clue. Keep the approach position separate from the point the character should face. Verify gaze, feet, nearby silhouettes and the next clickable target together. Recheck after a character or prop changes position.
 
 ## Review staging across the playable world
 
