@@ -28,6 +28,8 @@ Map state transitions before counting clicks. A useful row looks like this.
 
 After adding a system with numeric defaults, round-trip a pristine profile and a save from an earlier location through the actual serializer before unlocking it. Verify Continue and the first unlock. Some formats decode integers as floats. Accept equivalent integral values after validating type and range, reject fractional or forged progress, and check older profiles without the new fields.
 
+Add a permanent round-trip assertion to a shared early-game regression. Test three distinct states for a new subsystem. Cover fields absent from a legacy save, explicitly present with untouched defaults, and active. Comparing a whole nested record with a typed default can reject equivalent decoded values even when individual range checks pass. Prove the regression fails on the affected build and check actual disk reload as well as the in-memory assertion.
+
 Record the save contract. Distinguish checkpoint progress, transient animation and durable preferences. Quit and relaunch at the start, before and after each irreversible transition, during a conversation and at completion. Compare inventory, unlocked targets, characters, log, goals and settings. Verify the restored game remains finishable. Test absent, malformed, older and unwritable profiles in isolation. Preserve a known-good save through a failed write. Check for silent resets and leftover test profiles.
 
 ## Controls and legibility
