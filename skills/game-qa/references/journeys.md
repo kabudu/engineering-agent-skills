@@ -271,3 +271,9 @@ When players can compare clues, try both selection orders and compare drag with 
 ### New scenes for previously earned relationships
 
 Start with a save containing completed relationships from the previous version. Open new correspondence from both participants. Verify the speaker on each line against the script, including the first line when entering from the second participant. Distinguish messages that follow the reader’s perspective from a fixed exchange. Page away mid-conversation, change the selected character, close and reopen. Check that text, attribution and button actions reset together. Complete a new relationship, reload and compare both old and new rewards. A new way to inspect an old reward must work without replaying the quest.
+
+### Switching subtitle languages
+
+List the scope for each language, including dialogue, player choices, hints, interface, logs and audio. Exercise an old save, an unsupported language setting, a missing entry and a language change during paused speech. Check the active line, a past conversation and the next decision after resuming. Selecting a translated response should execute the same action as its original. Verify that the speaker, animation timing, recording and story facts survive the switch. Confirm the intended language persists after quitting and that an untranslated section falls back cleanly.
+
+Test the extracted package with the actual game font and the largest text option. Check the full set for missing glyphs, lost variables, wrap limits and clipping. Inspect rendered examples in every layout, including buttons with number prefixes and history rows with attribution. Time unskipped playback with longer translations and short recordings. Confirm the text stays long enough to read while the voice and mouth still finish together. Ask fluent players to solve wordplay and puzzles without the source text. Track that editorial work separately from technical coverage.
