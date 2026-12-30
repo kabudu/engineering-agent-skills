@@ -51,6 +51,8 @@ Freeze the same simulation time, animation phase, camera, settings and input sta
 
 When progress adds or moves a large prop in an earlier scene, compare each arrival point, restored position and interaction stopping point against the prop at both ends of its travel. Inspect a composited frame before moving and another after approach. Keep faces and actionable details readable. Check secondary inspection and focus markers against the visible prop in motion, with reduced motion and after reloading. Passing a center-point click alone misses a character covering the clue.
 
+After moving a fixture, check effects activated elsewhere or much later. Visit before the trigger, activate it through play and return. Compare each intended endpoint and the vacated area at the same animation phase. Check how the effect meets the object, including the last few pixels of travel. Save and resume, then repeat with reduced motion. Shared coordinates can prevent drift in production, but verify the attachment against the actual artwork independently.
+
 When repetition carries meaning, check each pass and the quiet interval between passes. At the return entrance, compare the same phase on successive passes with the interval where the cue is absent. Look for occlusion midway through the path, including the actor’s head and the cursor label. Verify that reduced motion preserves the meaning through a still, caption or persistent record. Two identical frames prove little unless the cue is visible in both and disappears when expected.
 
 ## Interrupting a moving indicator
