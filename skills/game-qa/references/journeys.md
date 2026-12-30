@@ -237,3 +237,9 @@ For a revision, compare the entire sequence again. Can the player explain why th
 Replace the known solution in a playthrough with a loop that follows the suggested action through ordinary controls. Check that the marker, hit target and keyboard action agree. Inspect the rendered result on small controls and with focus, hover and accessibility overlays active. Bound the loop and report the state and last move if it stalls.
 
 Start again after a wrong move, a partially selected tool and an undo. Check that advice updates after another hint, a reload and a mode change. Preserve the player's choice between valid routes. Verify that a solved board still waits for any required confirmation and that guidance disappears after completion or when another screen owns input. Compare progress with guidance disabled and time the most expensive hint in live play.
+
+## Inventory across locations
+
+Compare the bag with the world after pickup, use, transformation, handover and reload on each branch. Check the empty bag and a late save with optional duplicates. Count physical copies separately from catalogue entries. Read both sides of changing documents before and after discovery. Keep future clues hidden and spent evidence readable only where intended.
+
+Try the same action through the bag and the scene from equivalent saves. Compare travel, prerequisites, dialogue, animation and resulting progress. Try again while another screen owns input. Check pause and resume during speech, including sound and focus. Browse the fullest collection with pointer, wheel and keyboard at the largest text size. Check the last partial page, removal of a selected item, return to play and real-time frame pacing.
