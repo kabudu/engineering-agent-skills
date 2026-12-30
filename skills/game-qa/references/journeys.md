@@ -272,6 +272,8 @@ When players can compare clues, try both selection orders and compare drag with 
 
 Start with a save containing completed relationships from the previous version. Open new correspondence from both participants. Verify the speaker on each line against the script, including the first line when entering from the second participant. Distinguish messages that follow the reader’s perspective from a fixed exchange. Page away mid-conversation, change the selected character, close and reopen. Check that text, attribution and button actions reset together. Complete a new relationship, reload and compare both old and new rewards. A new way to inspect an old reward must work without replaying the quest.
 
+When two views should show the same signed exchange, compare the rendered body and attributions from both entry points at the same scale and language. Exclude changing titles, focus marks and animated decoration. Compare against a different branch as a negative control. Identical empty regions or the same stale reply could otherwise pass. Inspect the reference against the authored text, since two copies may share the same error.
+
 ### Switching subtitle languages
 
 List the scope for each language, including dialogue, player choices, hints, interface, logs and audio. Exercise an old save, an unsupported language setting, a missing entry and a language change during paused speech. Check the active line, a past conversation and the next decision after resuming. Selecting a translated response should execute the same action as its original. Verify that the speaker, animation timing, recording and story facts survive the switch. Confirm the intended language persists after quitting and that an untranslated section falls back cleanly.
