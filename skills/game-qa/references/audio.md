@@ -45,3 +45,5 @@ When a decision changes cue order, derive each expected sequence from the design
 ## Checking what a recorded signal says
 
 When dialogue or a caption describes a rhythm inside one clip, have a listener transcribe the audible pattern before showing them the script. Compare the source and the shipped mix under speech and music. Mark each attack, the gaps and the audible lengths. A longer gap before a note can sound different from a longer note. Check the final decay through the next interaction. One successful playback event can still contain a missing beat. Use a version with a beat removed to check whether the review catches it.
+
+For repeated movement sounds, mark the intended contacts on a video timeline for each moving figure. Compare them with the audible attacks in the exported mix. When one audio player handles successive contacts, sample its playback position in real time. A backward jump between contacts can reveal an accidental restart even when the player stays active. Exclude intentional loops, seeks and pauses. Check a deliberately doubled contact to confirm the test catches it.
