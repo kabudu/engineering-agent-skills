@@ -37,6 +37,8 @@ Test bare ground separately from object interactions. An object can send the act
 
 When scenery projects into a path, test the space between valid stops. Walk both ways from each entrance and between targets across the obstruction. Redirect mid-stride and restore a save from the old floor. Check foot clearance along each segment, changes in stride and facing at bends, and that only the final target triggers an action. Confirm the actor leaves the next clue visible.
 
+For free movement, add ground samples at both ends of every slope, either side of each bend and along the front edge. Combine them with authored stops. Sweep ordered pairs using the actual path follower and check whether a save at each intermediate position would resume at the same point. A straight segment can clip a curve even when its endpoints are legal. Replay a failing pair on screen and verify a real interrupted save as well.
+
 For a character passing behind scenery, capture the same frame with the character elsewhere and at several crossings. Compare a patch above the edge where the character must appear and one below where the scenery should be unchanged. Include any opening through which the character should still show. Keep camera, lighting and animation phase fixed. Checking the hidden patch alone can pass when the character disappears entirely.
 
 ## Check painted detail at delivery size
