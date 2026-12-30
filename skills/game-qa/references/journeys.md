@@ -46,6 +46,10 @@ For a character or other foreground object in front of an exit, probe the visibl
 
 Check minimum size, intended size, alternate aspect, high DPI, fullscreen and live resize. Use long lines, largest text, reduced motion, mute and persistent interaction markers. Verify names, choices, inventory, hints and subtitles remain legible and no essential cue depends solely on sound, colour or movement. Separate scripted event coverage from physical device and first-time player testing.
 
+## Inherited layout helpers
+
+When screens share a controller through inheritance, check new helper names against ancestor methods. A later screen can silently replace an earlier layout even while inactive. Reopen both screens through the shipped entry point. Derive expected targets independently of the rendering helper. Probe the centre, both edges and the intended dead space between adjacent controls. Compare a capture with the previous layout. Drawing and input can agree on the same wrong coordinates.
+
 ## Knowledge and input parity
 
 When inspection reveals a complete clue, try the dependent action immediately using that knowledge. Repeat with every supported way to inspect, then save, reload and retry. Check that the visible information and the recorded discovery agree. Keep passive inspection distinct from collecting an item.
