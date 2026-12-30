@@ -41,6 +41,10 @@ Measure source pixels, imported texture size and the largest on-screen use of ea
 
 If detail is missing, check import limits and find the original layers before repainting. Preserve the source. Verify any higher-resolution replacement in motion and recheck alignment, transparency, loading time and texture memory.
 
+Also check the smallest on-screen use of a detailed sprite. A high-resolution source drawn very small can turn fine paint into speckles or make thin contours flicker. Compare identical native-size views on the packaged renderer at rest and in motion. Check texture filtering and mipmap generation together. For painted assets try a filtered reduction and confirm that outlines, small clues and transparent edges survive. Preserve deliberately crisp pixel art.
+
+For a repeatable comparison, sample adjacent-pixel luminance differences inside a known smooth surface, away from its outline. Calibrate on matched broken and corrected captures and keep the threshold specific to that view. Independently check a salient detail and silhouette. A blank patch or excessive blur can also produce a low score.
+
 ## Match moving figures to painted light
 
 Compare a standing figure with neighbouring objects at several points along the path. A small contact shadow can hide a missing cast shadow. Check direction, length, tint and softness against the scene’s light sources. Watch the shadow at a planted foot, a raised foot, a turn and a change of slope. Try both directions of travel. Flipping a sprite should leave the sun in place.
