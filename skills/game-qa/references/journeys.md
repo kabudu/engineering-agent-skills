@@ -24,6 +24,10 @@ Map state transitions before counting clicks. A useful row looks like this.
 - Verify start, pause, focus loss, resume, restart confirmation and cancellation, win, replay and quit. Repeat the ending and ensure one reward, one completion cue and a clean next run.
 - For procedural or timed play record seed and input timing. Compare outcomes at low and high frame rates. For connected play cover disconnect, reconnect and ownership only on authorized test systems.
 
+## Conversations that offer help
+
+Ask the same question with empty pockets, after each pickup in either order, after combining or handing over an item, and after the person or place changes. Try a first conversation late, then repeat it after a reload. Check the offered question, the recorded answer and what the player can actually do next. Follow the spoken directions literally using the current controls. Flag instructions to find an item already held, a greeting that forgets a discovery, or advice that names a gesture the game cannot perform. Verify that optional conversation leaves progress intact and that an unchanged question can still retrieve the right new reply.
+
 ## Save and restore
 
 After adding a system with numeric defaults, round-trip a pristine profile and a save from an earlier location through the actual serializer before unlocking it. Verify Continue and the first unlock. Some formats decode integers as floats. Accept equivalent integral values after validating type and range, reject fractional or forged progress, and check older profiles without the new fields.
