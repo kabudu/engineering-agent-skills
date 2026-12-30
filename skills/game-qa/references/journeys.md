@@ -111,6 +111,8 @@ Populate a journal with every clue that can coexist with its action button. Meas
 
 Bookmark an older journal page, close the journal, discover a clue and reopen it. Verify the new entry is discoverable according to the game's navigation design. Repeat after a milestone, an interrupted save and a return visit. Revisit the physical source of an earlier clue after the active objective changes. Confirm its own text or consequences still make sense independently of the current inventory document. Check both objects separately, including secondary inspection.
 
+When a journal doubles as a puzzle, test the boundary between reading and acting. While a new request is pending, reopen an older answer. Try an unearned entry, a previously valid action, an inspection and an empty part of the page. Verify nothing answers the pending request or spends a reward. Return to the current request, solve it, then reload and review every unlocked entry. Compare each displayed question and response with the actual history, including any earlier decision that changed the wording. Check all secondary controls while the page is open for input passing through to the scene underneath.
+
 ## Hints during a partial move
 
 For a two-step command, ask for help before selecting anything, after selecting the recommended source and after selecting a different source. Follow the displayed instructions literally. Check whether they explain how to cancel or change a selection when needed. Include an empty source, a valid but inconvenient move, an already solved arrangement and a save made with a selection pending. Verify that hints do not change the puzzle state.
