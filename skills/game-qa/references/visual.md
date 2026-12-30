@@ -95,6 +95,8 @@ When a puzzle requires absolute alignment, move every part the same distance awa
 
 Leave the pointer on the object that opened a close-up. Dismiss the close-up and capture the scene with that object hovered, keyboard-focused and marked by persistent accessibility cues. Compare with an unobstructed frame. Check that labels, focus rings and markers leave the clue legible in every state, including the result of a successful action. Use the smallest supported viewport and largest text. A reachable target can still hide the information the player needs.
 
+Where players can reveal every target, freeze the scene and compare each focused label with the other markers hidden and visible. Check the rendered text, especially when neighbouring markers draw later. Then check the reverse direction. Does the label conceal another marker or a clue painted on the scene? A label moved clear of a symbol can land on an unmarked puzzle detail. Recheck the original puzzle evidence as well as the interface, at each supported scale.
+
 ## Collecting output from a machine
 
 Separate completion of a process from collection of its product. Capture the source, output slot and inventory before processing, while the product awaits collection and after transfer. Interrupt the handoff, then reload on either side of the moment ownership changes. Inspect the actual scene after closing any confirmation. A collected item can remain painted in its slot or a machine can still ask for collection even when inventory and save data agree. Verify that an unclaimed product stays recoverable and a claimed one cannot be collected twice.
