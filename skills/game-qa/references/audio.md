@@ -40,6 +40,8 @@ For recognition over a long game, compare characters who never share a scene. Ch
 
 When the cast grows, reconcile the credited speakers, shipped recordings, comparison page, quizzes and test fixtures. Check actual playable controls and unique answers, including small review groups. A new role can have a reference and a separate recall line without a prior take. Omit the unavailable comparison and reject fabricated or duplicated baselines. Confirm that a test double cannot silently create a button missing from the real page.
 
+When a character starts speaking after communicating in writing, compare the speaker identifiers with every existing message type, including silent notes. Play a written response and a spoken response in both orders. Check the sound source, mouth at rest during text, portrait, speaker label and transcript after reloading an older save. Verify that the player can still request the written response. Exercise each unlock path and confirm that refusing the conversation leaves progress intact.
+
 ## Room ambience tails
 
 Measure the outgoing layer during the fade and again after its stop threshold. Check the recorded mix and the player state separately. Derive the deadline from the fade law, starting gain, target gain, stop threshold and mixer latency. An exponential fade in linear gain is nonlinear in decibels when its target is nonzero. A quiet player can still consume resources indefinitely. Reverse direction during the tail and check that only one layer returns, without a volume jump.
