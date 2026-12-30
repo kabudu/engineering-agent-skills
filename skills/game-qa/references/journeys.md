@@ -190,3 +190,7 @@ If a clue can describe more than one selectable object, follow each matching cho
 ## Routes that change with a decision
 
 For each alternative outcome, check the same walk before the decision, immediately after dismissal and after loading. A shortcut may open for one solution while another clears the entire area. Compare the rendered barriers with the paths taken and click each newly exposed patch of floor. Test from both sides, interrupt the walk, and resume from an older save inside a new obstacle. Check that the character reaches a safe point without changing the decision. Sample the transition with normal and reduced motion. A flag and a final destination alone cannot prove the route was clear.
+
+### Recovery when a legal move closes the route
+
+For a one-way puzzle, work backwards from each goal using only forward transitions. Mark the positions that can still reach it. Test both a position with no moves and a position that still offers moves but has already lost every forward solution. Save and reload inside the losing branch. Follow the visible hints through the real controls until solved. Include a case where one undo leaves the player in another losing position. Check that advice keeps recommending recovery until a winning choice is available and never sends the player straight back into the branch. Compare the restored history as well as the board.
