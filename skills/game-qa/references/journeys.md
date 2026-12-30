@@ -160,6 +160,14 @@ For a deduction puzzle, calculate each possible answer’s predicted observation
 
 Take an advanced save from before the quest existed or omit its new fields in a verified copy. Return to the original giver, try a wrong answer, leave and complete the quest later. Compare the entire serialized progress record before and after. Name the fields allowed to change, including incidental movement, and fail on unexpected additions, removals or edits. Check the new reward, later objectives and exits after a cold load. Repeat without earning the reward to prove the main route remains open.
 
+## Character registers and cross-references
+
+Compare a fresh profile, partial discovery, both routes through a decision and an advanced save. Check whether names, titles, relationships, page totals or empty slots disclose future encounters. Test the link in both discovery orders. Reopen after a choice, reload and restart. The description should reflect what the player actually learned.
+
+Use the index to return to an actionable note from the wrong page after later notes have accumulated. Include two entries with similar headings. Check the recipient and available actions before following the link, after arriving and after explicit confirmation. Visiting the note alone must leave progress unchanged. Repeat away from the required location and check that cancelling goes back to the original page.
+
+A shared pause flag can be active for several unrelated screens. Verify that a new command belongs to the screen providing the controls. Repeatedly query each screen's actions before and after opening a shortcut, including fixed choice lists and lists with a single exit. Compare order, duplicates, hit targets and keyboard focus. Inspect engine errors even on a successful route. A caller that appends to a shared list may change the next frame or fail on a read-only list.
+
 ## Optional actions after a list grows
 
 Leave an optional action pending, unlock several later entries, then return and restore a save. Verify the action appears on its intended entry and disappears on adjacent entries. Invoke it once and verify the correct recipient, updated entry and feedback on repeat visits. Bind the action to its owner. A check against the last page can silently transfer it to a different character as content grows.
