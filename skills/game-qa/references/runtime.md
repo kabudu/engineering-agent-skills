@@ -43,6 +43,10 @@ Compare the recurring slow frames with ordinary frames performing the same actio
 
 A fixed walk can make elapsed time and location look like the same cause. Record position, action and monotonic time for each frame. Compare every pass through the suspect area, then vary the starting end or delay the first action by a known amount while keeping other settings fixed. Check both the original time window and the original location. A repeat in another scene is useful as a control. A clean repeat alone leaves the cause unresolved.
 
+## Reusing rendered artwork
+
+When profiling points to repeated drawing, separate what never changes from what carries live state. If you replace drawing commands with a texture or cache, compare the same route and scene state before and after. Measure both ordinary frames and transitions. Check the exported build at minimum size and a fractional scale. Exercise every variant in a different position, restore a changed layout, undo it and verify the final view against an independent expectation. Watch for clipped edges, neighbouring pixels leaking into a tile, doubled shadows and lighting frozen into a moving object. A reproducible texture proves the generator is consistent. Only the rendered scene can show whether the right object appears at the right moment.
+
 ## Focus during capture
 
 Run foreground recording and windowed performance tests one at a time when losing focus pauses gameplay. Keep the pause behaviour enabled. Require the expected final scene, interaction checks and clean log before encoding the recording. A valid movie file and a normal frame count can hide several minutes of a pause menu. If a recording stalls, compare the first stalled frame with the launch time of other windows, preserve a sample and rerun in isolation. Track the exit and completion marker of each background check separately so a failed recording cannot silently cancel unrelated coverage.
