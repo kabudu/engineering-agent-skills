@@ -132,6 +132,8 @@ When a journal doubles as a puzzle, test the boundary between reading and acting
 
 For a two-step command, ask for help before selecting anything, after selecting the recommended source and after selecting a different source. Follow the displayed instructions literally. Check whether they explain how to cancel or change a selection when needed. Include an empty source, a valid but inconvenient move, an already solved arrangement and a save made with a selection pending. Verify that hints do not change the puzzle state.
 
+When solving and confirming are separate actions, test help in the interval between them. A solver that returns no further moves may be correct while the visible help control appears broken. Check that help names the next available action, leaves confirmation to the player and updates if the solution is disturbed. Test after reload too.
+
 ## First contact outside the usual introduction
 
 If a character can speak through a prop, remote device or event before a direct conversation, play both orders. Check the greeting, displayed name, current objective, prior knowledge and next reply. Distinguish hearing a voice, learning an identity and obtaining testimony. Interrupt after first contact, resume, then verify that the character recognises completed actions without awarding undiscovered clues.
