@@ -77,6 +77,8 @@ When a puzzle has a close-up and a smaller instrument painted into the scene, co
 
 For a bank of indicators, test each position independently. A reversed row can still pass all-off and all-on checks. Use asymmetric patterns and include a transition that turns a light back off. Enumerate small input sets where practical. Derive the expected pattern from the puzzle rules independently of the renderer, then compare positions as well as counts. Check that collecting an adjacent reward leaves the correct pattern visible.
 
+When the player draws a path, check the rendered connections as well as the selected points. Trace a partial path, change an endpoint, finish it and reload. Compare the segments with the unmarked artwork in each view, including any closing edge. Check that deselected segments disappear. If the outline determines which objects count, verify the same landmarks lie inside and outside after projecting onto an angled surface.
+
 For ordered objects shown in two views, capture both views after the same move. Read the identity in each occupied position, including which end is accessible, and check empty positions too. Include two layouts with identical counts but different contents. Close and reopen the detail view, reload a partial move, undo it and repeat at the smallest supported size. A colour sample can validate order, but inspect the silhouettes separately to verify that players can distinguish objects without colour.
 
 ## Checking alignment against a fixed target
