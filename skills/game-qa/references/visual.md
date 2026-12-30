@@ -61,6 +61,12 @@ Confirm each image contains the intended visible subject before comparing pixels
 
 Freeze the same simulation time, animation phase, camera, settings and input state in each build. Capture into fresh folders. At readback, assert the expected screen and check for focus-loss menus or unexpected overlays. Require the same complete set of image names and dimensions before computing differences. Inspect the composites and local detail, especially text, thin strokes, alpha edges and lighting. A low whole-frame error can hide a missing cursor or a covered scene. Keep image readback out of performance trials.
 
+## Preview and execution
+
+For an aiming guide, route preview or predicted landing, check sightlines from every control position once the character arrives. Compare the farthest reachable markers and all alternate routes. The controls may remain readable while the character hides the feedback needed to use them.
+
+Independently mark the expected checkpoints in play space. Sample the actual moving object there and at its destination in the rendered build. Distinguish the object from a static guide or a success flash. Check that its interaction moves with it, that the previous target retires and that a skip, reload or exit mid-action leaves exactly one usable result. Verify reduced motion conveys the same outcome.
+
 ## Returning to altered scenery
 
 When progress adds or moves a large prop in an earlier scene, compare each arrival point, restored position and interaction stopping point against the prop at both ends of its travel. Inspect a composited frame before moving and another after approach. Keep faces and actionable details readable. Check secondary inspection and focus markers against the visible prop in motion, with reduced motion and after reloading. Passing a center-point click alone misses a character covering the clue.
