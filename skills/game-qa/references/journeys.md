@@ -11,6 +11,7 @@ Map state transitions before counting clicks. A useful row looks like this.
 ## Explore and interrupt
 
 - For a puzzle or document inside a general overlay, start a move and click the gaps between targets, the heading and the reading surface. Test the outer margin separately. Check that the overlay follows its own dismissal rules, keeps any selection and accepts the next action. Repeat as the contents change. Verify the explicit close control and keyboard cancel still work. A parent overlay may interpret every missed click as a request to close.
+- Before meeting an entry condition, read the sign or inspection text, try the action and compare the refusal with what the sign promised. Earn the requirement, return and repeat both interactions. Include alternate inputs and reload. Derive the expected condition from the successful route. A test that compares the rendered text only with its own content file can preserve a contradictory clue.
 - If several visible objects lead to one action, click each object on the rendered scene. Verify that inspection and activation agree with the primary control before and after completion. Check nearby empty space, inventory and modal overlays for accidental activation. A helper that clicks the primary control by name can pass while a second painted target is dead.
 
 - For repeatable controls, Tab to a noninitial choice once and activate it repeatedly through a full cycle. Check the focus indicator, selected control and value after each press. A helper that reacquires the target before every action can hide lost focus.
