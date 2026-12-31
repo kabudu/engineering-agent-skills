@@ -91,6 +91,8 @@ When repetition carries meaning, check each pass and the quiet interval between 
 
 When an input changes a target immediately but the rendered indicator moves over time, send a second input during that motion. Try both directions, reset and a move that reaches a limit. Compare the visible position just before the input with the new animation’s origin. Starting from the previous target can produce a jump even when every saved value and final pose is correct. Verify the settled value, instant reduced-motion path, disabled or redundant input sounds and resume during motion.
 
+When a number, dial and moving object describe one quantity, compare them in the same frame during forward travel, reversal and reset. Allow for rounding at the displayed precision. Include a boundary where a digit rolls over. If one display intentionally shows a destination, label it as a target. Check the settled value after restoring a save made in transit.
+
 ## Following a relocated character
 
 When an interaction moves a character onto another clickable object, test both targets independently. Click the character at its visibly occupied position, then the supporting object and the vacated position. Check hover labels, inspection, keyboard focus, approach direction and hotspot markers. Repeat after an early dismissal, a room revisit and a save reload. Verify that loading a pre-move save restores the original layout. A test that clicks the centre returned by the hit map can keep passing after the character moves away.
