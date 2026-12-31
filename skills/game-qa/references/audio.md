@@ -4,6 +4,8 @@ Make a cue sheet covering state, trigger, expected onset, source, bus, position,
 
 ## Listen and measure
 
+- Drive automatic dialogue tests from the end of the exchange and the resulting interactive state. Bound the wait in playback seconds for the full set of replies, including speed changes and per-line reading holds. Trace each cue. A frame cap sized for one line can send the next action during a second line on a faster display.
+
 - For dialogue cut from timed batches, compare the first and last audible syllable with the file boundaries. Identical clip lengths can conceal very different waits. Measure the combined delay from source padding, playback speed, mixer tails and the automatic reading hold. Preserve intentional beats and quiet consonants. Rebuild mouth timing after edits and replay consecutive lines in story order with short and long subtitles.
 
 - After moving a source or reversing a camera, replay each localised cue from the new view. Compare the visible source with the emitter position, channel routing and stereo capture. Check explicit playback overrides as well as defaults. Use an isolated cue to distinguish reversed channels from music masking. Leave intentionally centred dialogue and interface sounds alone.
