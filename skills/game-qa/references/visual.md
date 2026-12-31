@@ -93,6 +93,8 @@ When an input changes a target immediately but the rendered indicator moves over
 
 When a number, dial and moving object describe one quantity, compare them in the same frame during forward travel, reversal and reset. Allow for rounding at the displayed precision. Include a boundary where a digit rolls over. If one display intentionally shows a destination, label it as a target. Check the settled value after restoring a save made in transit.
 
+For a swap, include a long crossing over an untouched item. Sample the visible bounds of all labels, including the stationary one, throughout travel. Check that a bystander stays still. Interrupt the crossing with a second swap and with reset. Verify the displayed order after settling and restoring. If the logical arrangement changes immediately, wait for the visual result before announcing a match.
+
 ## Following a relocated character
 
 When an interaction moves a character onto another clickable object, test both targets independently. Click the character at its visibly occupied position, then the supporting object and the vacated position. Check hover labels, inspection, keyboard focus, approach direction and hotspot markers. Repeat after an early dismissal, a room revisit and a save reload. Verify that loading a pre-move save restores the original layout. A test that clicks the centre returned by the hit map can keep passing after the character moves away.
