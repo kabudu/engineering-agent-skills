@@ -127,6 +127,10 @@ Separate completion of a process from collection of its product. Capture the sou
 
 When checking that a reward appeared, include a failed attempt that leaves a panel or dimmer over the expected location. A large pixel difference can come from the dimmer alone. Confirm the room is visible, then identify the reward by details in distinct locations. Measure those details against a clean capture at each supported scale. Try the empty scene, the covered scene and versions missing one detail at a time. The test should reject each of them.
 
+## Reading layered status indicators
+
+Check the symbol and its background independently. A bright check mark, a reflection or a border can cover the very pixel chosen to measure the fill. Inspect the samples on both states at gameplay size. Choose a patch that stays inside the fill in every state and separate points that distinguish the symbols in greyscale. Test two broken examples, one with the correct symbol on the wrong fill and one with the correct fill under a stale symbol. Each should fail for its own reason. Repeat after rescaling and restoring progress.
+
 ## Sampling a letterboxed scene
 
 Identify which image the test reads. A window capture can include borders that the viewport texture omits. Use the window transform for window events and map pixel samples into the captured content rectangle. Verify the mapping against a known landmark away from the centre at both matching and mismatched aspect ratios. Sample the result during its confirmation as well as after dismissal. Keep the same frame and change only the coordinate conversion when diagnosing a false failure. Never relax the colour threshold to compensate for a displaced sample.
