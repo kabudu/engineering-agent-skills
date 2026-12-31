@@ -4,6 +4,8 @@ Make a cue sheet covering state, trigger, expected onset, source, bus, position,
 
 ## Listen and measure
 
+- For dialogue cut from timed batches, compare the first and last audible syllable with the file boundaries. Identical clip lengths can conceal very different waits. Measure the combined delay from source padding, playback speed, mixer tails and the automatic reading hold. Preserve intentional beats and quiet consonants. Rebuild mouth timing after edits and replay consecutive lines in story order with short and long subtitles.
+
 - After moving a source or reversing a camera, replay each localised cue from the new view. Compare the visible source with the emitter position, channel routing and stereo capture. Check explicit playback overrides as well as defaults. Use an isolated cue to distinguish reversed channels from music masking. Leave intentionally centred dialogue and interface sounds alone.
 - Capture isolated groups and the final stereo mix at default settings. Keep an event log aligned to the recording. Listen across each transition and the whole critical route. Use overlapping excerpts for long takes. Recheck encoded playback. Identify which captures were actually heard.
 - Measure integrated loudness, loudness range, true peak and short passages with dialogue over the busiest effects. Compare representative voices and quiet lines. Check left, right, mono fold-down, unexpected silence, DC offset, distortion and repeated transients. Choose targets for the platform. A limiter cannot fix masking.
