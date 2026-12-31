@@ -30,6 +30,8 @@ Exercise quitting during a load, changing course before prefetch completes, alte
 
 When later progress adds a character or prop to an earlier scene, walk back from each newly relevant neighbour in a fresh process. Check resource residency just before the transition, including layers that only appear after progression. Compare direct entry cost with the longest delivered frame. A cached background can hide a synchronous load of the new layer. Verify that prefetch keeps the cache bounded, works with rapid backtracking and leaves early visits unchanged.
 
+For a shortcut unlocked elsewhere, compare the same approach with an early profile and a later one. Match the visible exit, accepted action and actual load queue. Check what starts decoding before the shortcut can be used and what it evicts. Keep the immediate destination of a local puzzle ready if solving it can open the exit in place. Recheck both directions with the shortcut unlocked, including resume and a quick return.
+
 Trace speculative loads by resource and destination from enqueue through decode, retention and first use. Let jobs finish before crossing, then repeat with an immediate crossing. Count decodes on both paths. A cache may accept neighbouring textures yet discard neighbouring speech. Skip work the destination cannot retain, or prove the result survives until use within the memory budget.
 
 ## Frame delivery and pacing
