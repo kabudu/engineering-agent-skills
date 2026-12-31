@@ -13,6 +13,10 @@ Where a panel combines permanent instructions with changing feedback, capture th
 
 When the player solves a puzzle by comparing positions, test the comparison during selection. Put a correctly aligned pair next to a near miss. Capture the same edges at rest, hover, keyboard focus, selection, cancellation and after a move. Verify the intended match remains visible while deciding which piece to move. Compare the rendered endpoints with fixed landmarks at multiple scales and in reduced motion. If selection shifts the apparent answer, use an outline or a separate handle, or keep a clear reference at the original position.
 
+## Reversing a move in progress
+
+If Undo reverses a moving piece, capture the composite immediately before and after the input at the same animation time. Check the piece, its carrier and stationary neighbours. Repeat during pickup, travel and placement. A second Undo may refer to an earlier move by a different piece. Verify that it starts at the correct endpoint instead of inheriting the first reversal’s elapsed time. Compare the final layout and saved state with the original. Check the idle position of an empty carrier before the first action.
+
 ## Stopping beside interactive objects
 
 Check for accidental tangencies in the composite. A bright fixture touching a hat can read as part of the costume. A companion’s tail behind a shoulder can look like a new limb. Compare the empty set and occupied frame at the smallest supported size. Scrub through idle and speech extremes and check both approaches. Preserve intentional contact such as feet on a ledge while separating unrelated silhouettes. Recheck readability and hit areas after moving or scaling an actor.
