@@ -34,6 +34,8 @@ After adding a system with numeric defaults, round-trip a pristine profile and a
 
 Add a permanent round-trip assertion to a shared early-game regression. Test three distinct states for a new subsystem. Cover fields absent from a legacy save, explicitly present with untouched defaults, and active. Comparing a whole nested record with a typed default can reject equivalent decoded values even when individual range checks pass. Prove the regression fails on the affected build and check actual disk reload as well as the in-memory assertion.
 
+Before changing a spoken or written line, check whether saves store its wording as a key. Use the previous package to earn the line, then load a copy in the candidate. Compare the entire decoded record with only the intended replacements, replay the corrected exchange, save again and reopen. Check an almost matching string and a malformed value to catch overbroad migration. Prefer stable IDs for new history formats.
+
 Record the save contract. Distinguish checkpoint progress, transient animation and durable preferences. Quit and relaunch at the start, before and after each irreversible transition, during a conversation and at completion. Compare inventory, unlocked targets, characters, log, goals and settings. Verify the restored game remains finishable. Test absent, malformed, older and unwritable profiles in isolation. Preserve a known-good save through a failed write. Check for silent resets and leftover test profiles.
 
 ## Controls and legibility
