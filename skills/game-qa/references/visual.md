@@ -109,6 +109,10 @@ For a centred stack of actions, compare each rendered button midpoint against th
 
 Follow the prop until its former support has finished moving. Capture contact, separation, landing and the return of the support. A prop can fall correctly and then rise when the launcher resets because its position still uses the live parent transform. Compare the final contact point with a stationary landmark, including on an instant finish and a restored view. If possible, replay with a different return speed and verify that only the support changes.
 
+## Clearance around pointed shapes
+
+A stroked corner can extend past every vertex of a moving illustration. A sharp miter join, rotation and fractional scaling can consume a small gap beside stationary text. Freeze the first visible pose, the closest approach and the settled pose. Compare the entire label and a narrow margin with an empty control at the same scale. Inspect changed pixels in context to distinguish a stroke crossing the margin from a covered glyph. Repeat at fractional scale and with motion reduced. If the outline intrudes, adjust the join, silhouette or motion and check again with the same margin.
+
 ## Repeated parts and drawing coordinates
 
 When a loop draws matching assemblies, check each connection in the rendered frame, including the last iteration. A local transform used for one detail can carry over to the next assembly even when every computed joint is correct. Inspect the span between the anchors during rotation and at rest. Choose a sample band clear of trim, shadows and other parts. Include a pose that opens a visible gap if the connector disappears. If possible, reverse the draw order in isolation and check whether a missing part follows the order or the side.
