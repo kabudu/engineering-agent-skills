@@ -105,6 +105,10 @@ When an interaction moves a character onto another clickable object, test both t
 
 For a centred stack of actions, compare each rendered button midpoint against the panel centre. A narrow secondary action can inherit the left edge of a wider primary action and still pass every click and containment test. Check the single-action and multiple-action states at both UI scales. Use the intended alignment for each state and allow for pixel rounding. Inspect the composited frame and exercise dismissal and reopening to verify placement and focus together.
 
+## After a prop is released
+
+Follow the prop until its former support has finished moving. Capture contact, separation, landing and the return of the support. A prop can fall correctly and then rise when the launcher resets because its position still uses the live parent transform. Compare the final contact point with a stationary landmark, including on an instant finish and a restored view. If possible, replay with a different return speed and verify that only the support changes.
+
 ## Repeated parts and drawing coordinates
 
 When a loop draws matching assemblies, check each connection in the rendered frame, including the last iteration. A local transform used for one detail can carry over to the next assembly even when every computed joint is correct. Inspect the span between the anchors during rotation and at rest. Choose a sample band clear of trim, shadows and other parts. Include a pose that opens a visible gap if the connector disappears. If possible, reverse the draw order in isolation and check whether a missing part follows the order or the side.
