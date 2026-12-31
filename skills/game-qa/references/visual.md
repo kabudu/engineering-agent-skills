@@ -105,6 +105,10 @@ When an interaction moves a character onto another clickable object, test both t
 
 For a centred stack of actions, compare each rendered button midpoint against the panel centre. A narrow secondary action can inherit the left edge of a wider primary action and still pass every click and containment test. Check the single-action and multiple-action states at both UI scales. Use the intended alignment for each state and allow for pixel rounding. Inspect the composited frame and exercise dismissal and reopening to verify placement and focus together.
 
+## Reading silent performances
+
+When a caption describes a visible sequence, cover just the words in the final composite and ask a reviewer to describe what happened in order. Compare against the caption, including reversals, refusals and punchlines. Check an early frame before the reversal as well as the completed pose. A final screenshot alone can pass when every beat appears at once. With reduced motion, verify the static alternative conveys the same meaning. Check the full silhouettes on both sides of the text panel after each approach.
+
 ## Nested messages after rendering changes
 
 When an action opens a message and changes the scene at the same time, capture the first response with the message still open. Can the player see the intended feedback before dismissing anything? A brief effect can play entirely behind an opaque panel. If it carries meaning, show it on the panel, move it into view or cue it after dismissal. Check the lasting change separately after closing, on reload and with motion reduced. Reopening a receipt should never grant the reward twice.
