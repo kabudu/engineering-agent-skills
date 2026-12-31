@@ -151,6 +151,10 @@ Bookmark an older journal page, close the journal, discover a clue and reopen it
 
 When a journal doubles as a puzzle, test the boundary between reading and acting. While a new request is pending, reopen an older answer. Try an unearned entry, a previously valid action, an inspection and an empty part of the page. Verify nothing answers the pending request or spends a reward. Return to the current request, solve it, then reload and review every unlocked entry. Compare each displayed question and response with the actual history, including any earlier decision that changed the wording. Check all secondary controls while the page is open for input passing through to the scene underneath.
 
+## Guidance when a room changes purpose
+
+With guidance enabled, revisit a solved location when it offers a different task. Follow the markers through the new puzzle and then open each optional conversation or personal choice in the same interface. Verify that no answer inherits a marker from a previous task or from its position in a list. Check that the guide stays silent on choices even after a reload. Include a positive control where the same setting visibly marks a known puzzle step so a disabled guide cannot pass the test.
+
 ## Hints during a partial move
 
 For a two-step command, ask for help before selecting anything, after selecting the recommended source and after selecting a different source. Follow the displayed instructions literally. Check whether they explain how to cancel or change a selection when needed. Include an empty source, a valid but inconvenient move, an already solved arrangement and a save made with a selection pending. Verify that hints do not change the puzzle state.
