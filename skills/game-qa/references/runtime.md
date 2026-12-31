@@ -50,6 +50,8 @@ When a hitch appears only after sustained play, repeat the same actions across c
 
 Compare the recurring slow frames with ordinary frames performing the same action. Inspect the worst frame separately. Align timings for suspected work with frame boundaries and check whether the same work grows across the cluster. Distinguish a first-use cost, a sustained slowdown and an isolated stall. After a fix, repeat the long run on the exported build without detailed probes. Report remaining failures even when the targeted work is cheaper.
 
+For brief events, mark the frame where each event starts separately from later frames where it remains visible or audible. Count how many frames exceeded the budget in each group and divide by the number of frames in that group. Include a group without the event. A rare action can account for a small share of all hitches while hitching on most attempts. Check that the comparison run contains the same sequence of events, including repeats. Use nested timings to investigate the association before attributing a stall to one operation.
+
 A fixed walk can make elapsed time and location look like the same cause. Record position, action and monotonic time for each frame. Compare every pass through the suspect area, then vary the starting end or delay the first action by a known amount while keeping other settings fixed. Check both the original time window and the original location. A repeat in another scene is useful as a control. A clean repeat alone leaves the cause unresolved.
 
 ## Reusing rendered artwork
