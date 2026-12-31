@@ -11,6 +11,8 @@ Inventory every actor, portrait, prop, camera state and effect. Include idle, tu
 
 Where a panel combines permanent instructions with changing feedback, capture the busiest states at the smallest supported window and largest text size together. Show the longest hint, a multi-line refusal and the selected object's name in turn. Inspect the actual gap between the last instruction, the first feedback line and the nearest control. Separate text boxes can fit their bounds while the lines appear joined. Save the failing frame and repeat the same inputs after the fix.
 
+Place a movable marker on each fixed landmark it can share a position with. Check that both are identifiable at the smallest supported display size, including during selection and after restore. Compare any enlarged or cropped explanation with the playable map. Preserve orientation, relative spacing and the number of steps to a relevant edge. Mark any omitted area clearly so a crop cannot suggest a false boundary.
+
 When the player solves a puzzle by comparing positions, test the comparison during selection. Put a correctly aligned pair next to a near miss. Capture the same edges at rest, hover, keyboard focus, selection, cancellation and after a move. Verify the intended match remains visible while deciding which piece to move. Compare the rendered endpoints with fixed landmarks at multiple scales and in reduced motion. If selection shifts the apparent answer, use an outline or a separate handle, or keep a clear reference at the original position.
 
 ## Reversing a move in progress
