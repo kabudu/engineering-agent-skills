@@ -123,6 +123,8 @@ When the same piece contributes to more than one clue, work out the legal arrang
 
 For a small distribution puzzle, enumerate every legal allocation independently of the game. Restore the same allocation before testing each outgoing action. Check the exact source, destination, unchanged stores and total, including a transfer from an empty store. A fixed total alone misses a transfer to the wrong neighbour. Round-trip allocations through the save format before and after acceptance. Reject fabricated totals, fractions and negative values. Verify a route from each failed attempt to a solution without starting a new game.
 
+When local success marks imply that a group can stay as it is, check that at least one complete solution preserves it. Keep the total constant and swap items that have different obligations elsewhere. Include a group with no explicit restrictions that holds an item required by another group. Compare the visible marks with independently enumerated solutions, including every valid alternative. Distinguish a correct subtotal from a completed group with words or shapes as well as colour. Repeat after a transfer settles and a save reloads.
+
 When animated quantities share a fixed supply, measure the displayed values during the transfer. Start another transfer before the first finishes, then reset from a state where several stores must drain into one. Check the total and each store’s bounds every frame, including frames after interruption. Compare the settled indicators with the expected allocation using the rendered image. Different travel distances at a common speed can briefly create or lose stock even when both endpoints are correct.
 
 ## Autosave without movement
