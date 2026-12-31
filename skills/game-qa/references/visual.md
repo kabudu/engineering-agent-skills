@@ -75,6 +75,8 @@ Freeze the same simulation time, animation phase, camera, settings and input sta
 
 ## Preview and execution
 
+When a control previews several changes at once, capture the display before focus, during the preview and after activation. Derive the expected changes from the player-facing rules. Check that focus preserves the current values and marks every affected target. Compare each predicted direction with the actual change and check that unmarked targets stay put. Include a mixed case where one value rises and another falls. Move focus to an unrelated control and verify the prediction clears. Repeat with keyboard focus and pointer hover.
+
 For an aiming guide, route preview or predicted landing, check sightlines from every control position once the character arrives. Compare the farthest reachable markers and all alternate routes. The controls may remain readable while the character hides the feedback needed to use them.
 
 Independently mark the expected checkpoints in play space. Sample the actual moving object there and at its destination in the rendered build. Distinguish the object from a static guide or a success flash. Check that its interaction moves with it, that the previous target retires and that a skip, reload or exit mid-action leaves exactly one usable result. Verify reduced motion conveys the same outcome.
