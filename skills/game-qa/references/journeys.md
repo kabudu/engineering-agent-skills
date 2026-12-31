@@ -265,6 +265,10 @@ Play through neighbouring objectives without chapter jumps. Describe what the pl
 
 For a revision, compare the entire sequence again. Can the player explain why this activity belongs here? Did something happen in the world that they can point to? A short reaction can carry the story without delaying the next action. Check it while moving, with reduced motion, with sound off, after an interruption and on a return visit. A replayable reaction must never award progress twice.
 
+## Preview, local test and delivery
+
+When a puzzle simulates an outcome before applying it, separate the preview, a successful local test and the actual change elsewhere. Set a correct preview before meeting the prerequisites. Verify what the player can see and hear, what guidance recommends and what remains locked. After a successful test, revisit the destination before delivery. Confirm that only the intended intermediate result exists. Complete delivery, reload and compare the destination, records and any follow-up messages on each branch. A shared success flag can make an effect or a reply appear too early.
+
 ## Optional puzzle guidance
 
 Replace the known solution in a playthrough with a loop that follows the suggested action through ordinary controls. Check that the marker, hit target and keyboard action agree. Inspect the rendered result on small controls and with focus, hover and accessibility overlays active. Bound the loop and report the state and last move if it stalls.
