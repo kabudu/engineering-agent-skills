@@ -21,6 +21,8 @@ Test label clearance and movement together. From each authored stop, focus every
 
 Walk to every hotspot from both directions. Repeat from the exact interaction position while facing away. A zero-distance action can skip the turn that normally runs at the end of a walk. Check that the actor turns toward the target without stepping and the action fires once. Inspect the frame after the character settles and again after closing the interaction. A valid click target can still place the player over a companion’s face or a clue. Keep the approach position separate from the point the character should face. Verify gaze, feet, nearby silhouettes and the next clickable target together. Recheck after a character or prop changes position.
 
+When a status effect changes a character’s visible height without changing their floor position, test the same stopping points with the effect off, at both extremes and in reduced motion. Check the full range of the head against painted details, including thin supports that can appear attached to the character. Verify the rendered result after approaching from either side and after resuming. A valid floor coordinate alone cannot establish clearance.
+
 ## Review staging across the playable world
 
 Compare existing areas alongside new work. Hide names and look for a repeated horizon, an identical walking strip and rows of unrelated objects at a single depth. Separate repetition that helps navigation or serves a puzzle from repetition that flattens the space. Record where an existing scene needs a change and what that change should let the player see or do.
