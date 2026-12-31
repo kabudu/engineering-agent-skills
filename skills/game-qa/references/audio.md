@@ -22,6 +22,8 @@ Solve again with audio muted and motion reduced. Check that the same distinction
 
 ## Exercise transitions
 
+When the last reply leads directly into another scene, compare the visible subtitle, playback, active speaker and cue identifier on both sides of the transition. Check the quiet destination before interacting. A leftover ID can inflate measured reading time or keep effects active after speech has stopped. Verify an upper bound on display time as well as a minimum. Keep the last history entry separate from current playback.
+
 1. Hear the beginning, steady state and wrap of each music and ambience loop in the engine. Seek close to the boundary for rapid checks and allow a natural wrap when possible. Compare the last and first frames and listen for clicks, tempo slips, doubled accents and reverb tails.
 2. Change puzzle state on and between beats. Reverse before a scheduled change, rush through milestones and restore directly into a later state. Check competing melodies, missing attacks, repeated stingers, silence, layering and stale cues. Time the recovery after a deliberate musical rest.
 3. Match footsteps to contact and surface. Check room perspective, positional cues, distance, variation, cooldowns, foreground versus background and long idle repetition. Verify rare events with a controlled seed. Ensure one audio event per physical action.
