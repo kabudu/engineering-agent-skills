@@ -65,6 +65,8 @@ When screens share a controller through inheritance, check new helper names agai
 
 ## Knowledge and input parity
 
+When a familiar object receives a new item after a decision, inspect the visible item before using it. Compare the response with the branch, the original description and the result of primary activation. Repeat after leaving and loading. Confirm that reading the result does not retroactively mark the original clue as discovered on a route that skipped it.
+
 When inspection reveals a complete clue, try the dependent action immediately using that knowledge. Repeat with every supported way to inspect, then save, reload and retry. Check that the visible information and the recorded discovery agree. Keep passive inspection distinct from collecting an item.
 
 Exercise secondary clicks, wheel events and held reveal keys over focused navigation, replay and puzzle controls. Check that they cannot submit, travel or discard progress. Compare a direct transition with a cold load from its preceding result screen. Verify the spawn, first line, fade and sound play once in both cases.
