@@ -30,6 +30,8 @@ Exercise quitting during a load, changing course before prefetch completes, alte
 
 When later progress adds a character or prop to an earlier scene, walk back from each newly relevant neighbour in a fresh process. Check resource residency just before the transition, including layers that only appear after progression. Compare direct entry cost with the longest delivered frame. A cached background can hide a synchronous load of the new layer. Verify that prefetch keeps the cache bounded, works with rapid backtracking and leaves early visits unchanged.
 
+Trace speculative loads by resource and destination from enqueue through decode, retention and first use. Let jobs finish before crossing, then repeat with an immediate crossing. Count decodes on both paths. A cache may accept neighbouring textures yet discard neighbouring speech. Skip work the destination cannot retain, or prove the result survives until use within the memory budget.
+
 ## Frame delivery and pacing
 
 Check delivered frame count divided by elapsed wall time independently of spikes. Consistent 18 ms intervals can meet a 20 ms tail budget while delivering fewer than 56 frames per second. Conversely, a brief stall may disappear from both the average and p99. Keep a separate maximum. Test the measurement with a deliberately lower cap, a single hitch and missing data. Set limits before running.
