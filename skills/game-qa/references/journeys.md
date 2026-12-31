@@ -38,6 +38,8 @@ Before changing a spoken or written line, check whether saves store its wording 
 
 Record the save contract. Distinguish checkpoint progress, transient animation and durable preferences. Quit and relaunch at the start, before and after each irreversible transition, during a conversation and at completion. Compare inventory, unlocked targets, characters, log, goals and settings. Verify the restored game remains finishable. Test absent, malformed, older and unwritable profiles in isolation. Preserve a known-good save through a failed write. Check for silent resets and leftover test profiles.
 
+When several editable choices compose a later scene, check the contribution of each choice independently. For a small set, enumerate the combinations. Distinct outputs alone can hide swapped or inverted branches. Change one early answer while a later draft is open, then after completion. Compare the affected line or illustration and all unrelated details before and after reload, including the unfinished work. Check the last page as a read-only destination if that is its intended role.
+
 ## Controls and legibility
 
 Finish with each supported primary input method independently. Test focus order, reverse traversal, visible focus, remapping where supported, switching devices and mouse-free menu exit. Test target centres, edges, overlaps and letterbox bars with the actual viewport transform. Compare hover, cursor, prompt, activation and cancellation.
