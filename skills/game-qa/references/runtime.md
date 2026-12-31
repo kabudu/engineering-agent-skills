@@ -32,6 +32,8 @@ When later progress adds a character or prop to an earlier scene, walk back from
 
 For a shortcut unlocked elsewhere, compare the same approach with an early profile and a later one. Match the visible exit, accepted action and actual load queue. Check what starts decoding before the shortcut can be used and what it evicts. Keep the immediate destination of a local puzzle ready if solving it can open the exit in place. Recheck both directions with the shortcut unlocked, including resume and a quick return.
 
+At a busy junction, unlock the most demanding combination of exits and optional artwork. Before each departure, check every visible destination and its first-frame layers, including unchanged paths. Repeat after returning from each branch. Compare slot count, retained bytes and delivered frames. Grouping layers by destination can prevent eviction while increasing memory use. Label direct test jumps separately from playable approaches because they can skip the game's normal preparation.
+
 Trace speculative loads by resource and destination from enqueue through decode, retention and first use. Let jobs finish before crossing, then repeat with an immediate crossing. Count decodes on both paths. A cache may accept neighbouring textures yet discard neighbouring speech. Skip work the destination cannot retain, or prove the result survives until use within the memory budget.
 
 ## Frame delivery and pacing
