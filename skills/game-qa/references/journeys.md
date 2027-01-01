@@ -285,6 +285,8 @@ Replace the known solution in a playthrough with a loop that follows the suggest
 
 Start again after a wrong move, a partially selected tool and an undo. Check that advice updates after another hint, a reload and a mode change. Preserve the player's choice between valid routes. Verify that a solved board still waits for any required confirmation and that guidance disappears after completion or when another screen owns input. Compare progress with guidance disabled and time the most expensive hint in live play.
 
+For small puzzles that promise the fewest actions, seed a reverse breadth-first search with every solution for the chosen goal. Derive predecessors from legal inputs, including one-way turns. For equal-cost actions, the suggested move must reduce the distance by one. Check that a solved alternative asks for confirmation without disturbing any pieces. Show the requested destination separately from the destination actually reached. Change the goal while holding the layout fixed and check both indicators.
+
 ## Inventory across locations
 
 Compare the bag with the world after pickup, use, transformation, handover and reload on each branch. Check the empty bag and a late save with optional duplicates. Count physical copies separately from catalogue entries. Read both sides of changing documents before and after discovery. Keep future clues hidden and spent evidence readable only where intended.
