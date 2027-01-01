@@ -60,6 +60,12 @@ For brief events, mark the frame where each event starts separately from later f
 
 A fixed walk can make elapsed time and location look like the same cause. Record position, action and monotonic time for each frame. Compare every pass through the suspect area, then vary the starting end or delay the first action by a known amount while keeping other settings fixed. Check both the original time window and the original location. A repeat in another scene is useful as a control. A clean repeat alone leaves the cause unresolved.
 
+## Attribute a slow frame
+
+Record start and end timestamps on the same monotonic clock as the frame trace. Match the slow interval to the calls that actually ran in it. A draw call that took 8 ms including a 6 ms overlay accounts for 8 ms of the frame. For exclusive time subtract the union of child intervals. Distinguish queuing a write from doing the write. An interval between render callbacks can include waiting and scheduling. Use a GPU trace before attributing that entire interval to GPU work.
+
+Buffer samples during play and flush after the measured section. Confirm the result in the ordinary packaged scene with the extra instrumentation removed. Keep failed samples alongside repeats.
+
 ## First appearance of a symbol
 
 If a frame stalls when a label first gains an icon or a new script, check whether the primary font contains those characters. In a fresh process at the actual display scale, compare the same label with and without the symbol and record first and repeated draw costs separately. Align the frame trace to the action that reveals it. Repeat on the packaged build and verify legibility at each supported size. Attribute only the measured component of the delay to font fallback.
