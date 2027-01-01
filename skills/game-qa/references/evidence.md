@@ -10,6 +10,8 @@ Use passed, failed, blocked, untested or inapplicable with a reason. Distinguish
 
 For a full visual sweep, derive the expected scenes and interactions from playable content independently of the capture list. Compare their identifiers with successful captures and report which frames received visual review. A duplicate can hide a missing view in the total. Track entry, interaction and review coverage separately. Give scenes with unusual layouts their own checks and record any exclusions with reasons.
 
+When a completion estimate stops changing, report the movement in its underlying measures. Keep the original targets, show prior and current numerators, and separate playable content, automated interaction coverage and independent acceptance on a named build. Count distinct scenes with a meaningful action in a completed run. Exclude duplicate visits, automatic entries and interrupted runs from that measure. Label partial catalogues and unknowns. Combine percentages only if a justified weighting and a fixed scope exist.
+
 ## Close a defect
 
 - Keep the smallest failing setup and a clean control. Capture the affected pixels, sound or saved state before and after. If only a proxy is available, explain the gap.
