@@ -328,3 +328,9 @@ List the scope for each language, including dialogue, player choices, hints, int
 Test the extracted package with the actual game font and the largest text option. Check the full set for missing glyphs, lost variables, wrap limits and clipping. Inspect rendered examples in every layout, including buttons with number prefixes and history rows with attribution. Time unskipped playback with longer translations and short recordings. Confirm the text stays long enough to read while the voice and mouth still finish together. Ask fluent players to solve wordplay and puzzles without the source text. Track that editorial work separately from technical coverage.
 
 Switch languages between the live scene and its history. Compare speaker headings as well as lines in letters, filmed sequences and logs. A silent message should remain silent, and a replay should keep the right recording and shot order. Check that changing the language never changes which event a saved transcript refers to.
+
+## Where the puzzle happens
+
+Trace a full playthrough and mark where the player learns a rule, makes the decisive move and sees the consequence. Separate direct actions in the scene, inventory use, dialogue, close-ups, full boards and journal pages. Include custom boards that reuse the journal or pause state. A runtime flag can locate candidates for review. Check the actual screen before classifying one. Count puzzles separately from rooms, clicks and commands.
+
+Look for runs of rooms where the scenery merely opens another panel. If the player can already see the relevant objects, try manipulating them in place. Verify that the actors, props and sound react, including on mistakes, and that the changed state survives leaving and returning. Keep close-ups where they enable precision or legibility. Test the same interaction with reduced motion, keyboard and nonvisual controls, and check that any alternate view uses the same state and rules.
