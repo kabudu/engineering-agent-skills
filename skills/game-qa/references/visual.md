@@ -79,6 +79,10 @@ When art changes, check whether a pixel test still measures the visible state or
 
 Freeze the same simulation time, animation phase, camera, settings and input state in each build. Capture into fresh folders. At readback, assert the expected screen and check for focus-loss menus or unexpected overlays. Require the same complete set of image names and dimensions before computing differences. Inspect the composites and local detail, especially text, thin strokes, alpha edges and lighting. A low whole-frame error can hide a missing cursor or a covered scene. Keep image readback out of performance trials.
 
+### Reflections and paired views
+
+Use an asymmetric pattern with landmarks on and off the reflection axis. Check that the first stays fixed and the second changes sides. Compare rendered markers and text independently of the solution function. Try the same arrangement in both views, then reload and recover from the wrong view. Keep an undiscovered reference hidden in both words and pictures. Give small graphical targets a larger labelled control and verify that either input changes the same component exactly once.
+
 ## Preview and execution
 
 Compare the physical object in the scene with its close-up, instructions and keyboard order. Use asymmetric values so a swapped pair is visible. If a clue describes spatial relationships, check that the same directions make sense on the interactive surface. Read both sets of rendered indicators independently after a partial move, a wrap and a reload. Identical starting values or a solved screenshot alone can hide a reversed mapping.
