@@ -63,6 +63,8 @@ For a repeatable comparison, sample adjacent-pixel luminance differences inside 
 
 Compare a standing figure with neighbouring objects at several points along the path. A small contact shadow can hide a missing cast shadow. Check direction, length, tint and softness against the scene’s light sources. Watch the shadow at a planted foot, a raised foot, a turn and a change of slope. Try both directions of travel. Flipping a sprite should leave the sun in place.
 
+For a walk on a changing slope or at changing scale, track the sole relative to its supporting surface from touchdown through lift-off. Check contact throughout the stance, including the first and last steps. The body can translate and rotate while the planted contact stays fixed. Sample the other foot at mid-swing to catch a slide without lift. Compare the rendered contact against terrain features as well as checking animation coordinates.
+
 Separate paint defects from motion defects. Inspect the background alone and with the actor moving. Retouch a fixed seam on a separate layer. Fix a sliding or detached shadow in the animation or renderer. Retest in the playable view, including places where foreground objects or the interface hide part of the shadow.
 
 ## Example regression
