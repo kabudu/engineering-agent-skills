@@ -203,6 +203,10 @@ Check the symbol and its background independently. A bright check mark, a reflec
 
 Identify which image the test reads. A window capture can include borders that the viewport texture omits. Use the window transform for window events and map pixel samples into the captured content rectangle. Verify the mapping against a known landmark away from the centre at both matching and mismatched aspect ratios. Sample the result during its confirmation as well as after dismissal. Keep the same frame and change only the coordinate conversion when diagnosing a false failure. Never relax the colour threshold to compensate for a displaced sample.
 
+## Comparing repeated symbols
+
+Test both a known match and a known difference in the same capture. Verify that each symbol is visible before comparing masks. When a symbol appears at different fractional pixel positions, measure the rasterisation difference separately from changes in identity. Limit any tolerance to the affected axis and require coverage in both directions. A partial symbol can fit inside a complete one. Keep exact checks for aligned copies and repeat the negative control at every scale.
+
 ## Verify the view from the actual stopping point
 
 An image test that positions the actor out of the way can pass while a normal interaction hides a clue. Use fixtures to initialise puzzle state. Reach the control through player input from each approach, close the panel and read each visible indicator in the occupied scene. Repeat immediately after confirmation and after loading. Keep a known obstructed capture as a negative control for the image check.
