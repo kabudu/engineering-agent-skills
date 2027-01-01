@@ -93,3 +93,9 @@ Test the case where the device accepts an automatic adjustment but sustained del
 ## Retaining a static view
 
 Count drawing work separately from delivered frames. Keep a stationary screen open, then change one visual input at a time. Include keyboard focus, pointer movement inside a drag target, cancellation, paging, resize, text size and re-entry. Compare captures with the uncached build at the same states. Check hit testing on the first changed frame. Repeat the live timing trace and report both the reduction in drawing work and the frame intervals. Fewer redraws alone cannot establish smoother delivery.
+
+## Rechecking a native crash after an engine change
+
+Keep the failing stack, build identity and shortest interaction. Compare the component in every shipped architecture with the failing version. An upstream source change can explain why a fix might work. Keep the issue open until the same native interaction passes on a rebuilt package in an isolated graphical session. Check selection and focus after recovery, along with speech if a screen reader is involved.
+
+Check that a release executable actually accepts the test driver. Require a distinctive completion record and meaningful assertions. An app that opens its title screen, waits for a frame limit and exits cleanly may have ignored the test. Record separately what ran against source, what a matching editor exercised from an exported data pack, and what the shipping executable did. Repeat loading, shutdown and frame timing measurements after changing the runtime.
