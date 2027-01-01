@@ -99,6 +99,8 @@ Compare the physical object in the scene with its close-up, instructions and key
 
 When a control previews several changes at once, capture the display before focus, during the preview and after activation. Derive the expected changes from the player-facing rules. Check that focus preserves the current values and marks every affected target. Compare each predicted direction with the actual change and check that unmarked targets stay put. Include a mixed case where one value rises and another falls. Move focus to an unrelated control and verify the prediction clears. Repeat with keyboard focus and pointer hover.
 
+Leave focus on the last control after solving a puzzle that needs a separate confirmation. Check the very next frame and the settled display. A forecast of another move must not obscure the completion cue or prompt players to undo their solution. Move away from the solution, return and reload. Verify that the preview and confirmation prompt each reappear at the right time.
+
 When the player controls a target and an area of effect independently, verify both on the same frame. Hold the area fixed and move the target, then change the area without moving the target. Read the target marker, the affected objects and any count independently. Include edge positions and areas that cover everything. Check that pointer shortcuts preserve the other setting and that a failed attempt lets players see and correct their previous choice.
 
 For an aiming guide, route preview or predicted landing, check sightlines from every control position once the character arrives. Compare the farthest reachable markers and all alternate routes. The controls may remain readable while the character hides the feedback needed to use them.
