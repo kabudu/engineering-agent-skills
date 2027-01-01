@@ -23,6 +23,8 @@ Compare the rendered arrowheads for each affected piece against an independent l
 
 Sample the whole arc in both directions. At the highest point a mover may clear its neighbour while clipping a label above it. During takeoff and landing the trailing edge can still cut through the neighbour. Compare the stationary piece and nearby labels against the settled board at each sample, including the edges between slots. Reverse the direction to expose occlusion caused by draw order. Verify a visible change in the flight path itself so a covered screen or disabled animation cannot pass. Check the reduced-motion result against the settled pose separately.
 
+For an animation confined to one slot, fill adjacent slots and vary placement order so every piece lands in each position. Freeze unrelated motion. Capture the settled board for that move, then compare every animation frame against it outside a fixed rectangle around the destination. Include instructions, totals and controls in the comparison. Require visible movement inside the rectangle and an immediate settled image in reduced motion. Set the rectangle from the layout before sampling so it cannot grow to hide an excursion.
+
 ## Showing a player’s solution
 
 When several arrangements win, inspect the first success frame the player can read. Check whether the final move is visible and the result preserves the player’s exact order and orientation. Capture different winning paths with the same endpoint. At each fixed position compare repeated labels and expected differences within one scale. Inspect the reference text and any invariant positions separately. A generic success message or a single example solution can conceal a missing last piece or a rewritten route.
