@@ -29,6 +29,12 @@ For an animation confined to one slot, fill adjacent slots and vary placement or
 
 When several arrangements win, inspect the first success frame the player can read. Check whether the final move is visible and the result preserves the player’s exact order and orientation. Capture different winning paths with the same endpoint. At each fixed position compare repeated labels and expected differences within one scale. Inspect the reference text and any invariant positions separately. A generic success message or a single example solution can conceal a missing last piece or a rewritten route.
 
+## Reading a puzzle through scenery
+
+For a small set of arrangement-dependent signals, derive each expected display from an independent description of the rules. Exercise every arrangement, including unsolved ones. Sample the rendered result after the frame has been drawn, using the viewport transform to locate each signal. Check known off and on examples at both display sizes. Repeat with the target hidden, then discovered. Compare what the player sees to the accessible description. A shared calculation can make two views agree while both are wrong.
+
+Inspect the whole composition too. A bright sample cannot prove a symbol is readable. Check adjacent light spill, a character walking in front, highlighted controls and success text obscuring the result. Confirm the reward remains understandable when motion or sound is disabled.
+
 ## Reversing a move in progress
 
 If Undo reverses a moving piece, capture the composite immediately before and after the input at the same animation time. Check the piece, its carrier and stationary neighbours. Repeat during pickup, travel and placement. A second Undo may refer to an earlier move by a different piece. Verify that it starts at the correct endpoint instead of inheriting the first reversal’s elapsed time. Compare the final layout and saved state with the original. Check the idle position of an empty carrier before the first action.
