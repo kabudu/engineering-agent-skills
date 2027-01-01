@@ -75,6 +75,8 @@ A resting sleeve was baked into a scene. The animated arm passed every joint con
 
 Confirm each image contains the intended visible subject before comparing pixels. A logically active scene can still be hidden by a fade. Check a landmark and a feature that changes between poses. Two identical captures of a transition are a failed setup. Wait for the reveal before freezing animation, then recapture both sides.
 
+When art changes, check whether a pixel test still measures the visible state or merely the previous palette. If a surface covers an object, compare each covered region with an independent sample of the same material visible in that frame. Also check that the underlying object is absent. Exercise both directions, including earlier and later saves. Require a clear difference between those states so an empty or uniformly dark capture cannot pass.
+
 Freeze the same simulation time, animation phase, camera, settings and input state in each build. Capture into fresh folders. At readback, assert the expected screen and check for focus-loss menus or unexpected overlays. Require the same complete set of image names and dimensions before computing differences. Inspect the composites and local detail, especially text, thin strokes, alpha edges and lighting. A low whole-frame error can hide a missing cursor or a covered scene. Keep image readback out of performance trials.
 
 ## Preview and execution
