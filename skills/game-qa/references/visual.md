@@ -274,3 +274,7 @@ Watch moving props against every nearby character at normal speed. Freeze the ap
 ## Compare motion at each viewing scale
 
 When a mechanism works both in the scene and in a close view, check the clearance of the rendered pieces independently in each. The spacing, outline thickness and arcs can scale differently. Sample each path through its closest pass, including the return trip. Measure the gap between visible edges. Where Undo should reverse a move, compare the same piece at complementary phases and try reversing midway. Check the actual image at the smallest supported size, including the player's standing position. Switch views between a move and its reversal and verify a single shared history.
+
+## When several objects can occupy one position
+
+Check each object alone, then put all of them at one position that also contains a permanent feature. Repeat with each editing layer active. At the smallest supported size, identify every object and the fixed feature independently, including without colour. Check the accessible description of the shared target. Move one object away, verify the others remain and check for a stray copy elsewhere. Switch layers and try a queued or retired action for the same coordinate. It must not silently edit a different object.
