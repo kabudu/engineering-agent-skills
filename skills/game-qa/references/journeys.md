@@ -181,6 +181,8 @@ A setting can be within range on every dial and still be impossible to reach. Fo
 
 For a limited undo history, save snapshots after a varied sequence that exceeds the limit. Check the moves just before, at and just after the limit. Reload, undo to the oldest retained state and compare every step with the snapshots. One more undo must explain the limit and leave the board intact. Verify reset still reaches the original start. Include a sequence whose oldest retained state differs from the start. Repeating the same move and its inverse can hide a shifted history.
 
+Return to the starting layout through a cycle of legal moves. Compare it with a fresh board and with a different cycle that ends at the same layout. Preview Undo and Reset before activating either. Check the exact previous state, which history will be lost, and the result after reloading. A preview cached by layout alone can be stale even when the displayed pieces are correct.
+
 ## Deductions that survive a reset
 
 For a deduction puzzle, calculate each possible answer’s predicted observation independently of the game. After each experiment, compare the displayed possibilities with the answers consistent with every observation so far. Check an invalid experiment, a repeat, a different experiment that gives no new information and a valid shortcut. Repeat after clearing the apparatus and after reloading a partially prepared experiment. Keep the current setup separate from established facts. If the game requires proof, a guessed answer must stay locked until the observations uniquely identify it. Try a damaged history containing individually legal observations that cannot all be true.
