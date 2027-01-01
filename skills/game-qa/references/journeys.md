@@ -157,6 +157,10 @@ When a journal doubles as a puzzle, test the boundary between reading and acting
 
 With guidance enabled, revisit a solved location when it offers a different task. Follow the markers through the new puzzle and then open each optional conversation or personal choice in the same interface. Verify that no answer inherits a marker from a previous task or from its position in a list. Check that the guide stays silent on choices even after a reload. Include a positive control where the same setting visibly marks a known puzzle step so a disabled guide cannot pass the test.
 
+## Repeated guidance on cycling controls
+
+A recommended control can stay the same while its value changes. Follow the marker through each intermediate value and compare the state before and after each action. Flag an unchanged state or a repeated full state with no progress. Include the last accepted result in the comparison when submission clears the inputs. Check that the written hint and the marker agree when they specify a single next move.
+
 ## Hints during a partial move
 
 For a two-step command, ask for help before selecting anything, after selecting the recommended source and after selecting a different source. Follow the displayed instructions literally. Check whether they explain how to cancel or change a selection when needed. Include an empty source, a valid but inconvenient move, an already solved arrangement and a save made with a selection pending. Verify that hints do not change the puzzle state.
