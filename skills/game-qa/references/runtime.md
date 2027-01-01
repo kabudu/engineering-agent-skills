@@ -74,6 +74,8 @@ Feed the decision logic ordered frame times from a failing session and from clea
 
 When recovery fires, mark the decision and the observed setting change separately in the trace. Label any inferred timing. Compare equal intervals before and immediately after the change and again near the end. Report time to sustained improvement, any relapse, and the original whole-run verdict. A smooth ending alone cannot establish when or why the stalls stopped.
 
+Test the case where the device accepts an automatic adjustment but sustained delivery gets worse. Replay both sides of the switch in order. Check that an isolated burst cannot reverse it, a consistently poor result has a bounded exit, and the original trigger cannot immediately start another cycle. Verify when adaptation becomes eligible again and that explicit player settings survive.
+
 ## Retaining a static view
 
 Count drawing work separately from delivered frames. Keep a stationary screen open, then change one visual input at a time. Include keyboard focus, pointer movement inside a drag target, cancellation, paging, resize, text size and re-entry. Compare captures with the uncached build at the same states. Check hit testing on the first changed frame. Repeat the live timing trace and report both the reduction in drawing work and the frame intervals. Fewer redraws alone cannot establish smoother delivery.
