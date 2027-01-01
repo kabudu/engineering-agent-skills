@@ -4,6 +4,7 @@ Use these unbranded scenarios when changing the skill. Give the reviewer only th
 
 | Task and input | Expected evidence | A failure to catch |
 |---|---|---|
+| A ferry can be called back empty before the passenger lands. A help marker also shifts when the player calls it. | Compare both moving pictures immediately across the input and at their separate destinations. Check marker movement independently and verify nonzero travel. | A passenger jumps ashore, or the test mistakes the moving marker for a passenger jump. |
 | Two different control sequences return a machine to its starting position. Reset looks redundant. | Compare the untouched machine with both histories before and after reload. Verify each Undo preview and the effect of Reset on history. | The preview treats all three positions as identical, even though two can be undone and have different predecessors. |
 | An invalid move opens a single Close action. Clicking Close and pressing Enter from the first column both work. | Open it from each column and an unavailable Undo. Count key presses and compare the held item and history after dismissal. | A stale focus index consumes the first Enter from later columns. |
 | A workshop offers repairs on the first visit and a calibration puzzle later. The guided run reports two completed panels there. | Assert the active task and completion state on each visit in order. Count the workshop once for location coverage. | Repeating repairs twice gives the expected panel total while calibration has no guidance. |

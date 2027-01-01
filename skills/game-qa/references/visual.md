@@ -27,6 +27,8 @@ Sample the whole arc in both directions. At the highest point a mover may clear 
 
 If Undo reverses a moving piece, capture the composite immediately before and after the input at the same animation time. Check the piece, its carrier and stationary neighbours. Repeat during pickup, travel and placement. A second Undo may refer to an earlier move by a different piece. Verify that it starts at the correct endpoint instead of inheriting the first reversal’s elapsed time. Compare the final layout and saved state with the original. Check the idle position of an empty carrier before the first action.
 
+Also interrupt an occupied trip with an empty return. The passenger and carrier may share a position at interruption and need different destinations afterward. Check each before the input, at the same timestamp after it and at rest. If focus or help markers move across the sampled area, isolate the moving pictures for the continuity comparison and inspect a separate composite with the markers enabled. Include evidence that the pictures actually moved.
+
 ## Stopping beside interactive objects
 
 Check for accidental tangencies in the composite. A bright fixture touching a hat can read as part of the costume. A companion’s tail behind a shoulder can look like a new limb. Compare the empty set and occupied frame at the smallest supported size. Scrub through idle and speech extremes and check both approaches. Preserve intentional contact such as feet on a ledge while separating unrelated silhouettes. Recheck readability and hit areas after moving or scaling an actor.
