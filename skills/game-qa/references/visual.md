@@ -89,6 +89,10 @@ For a mesh intended to stay flat, sample motion through an entire cycle and comb
 
 When optimising a mesh, compare old and new vertex positions across the cycle and all expression extremes, then compare the rendered results. A correct CPU array can coexist with a stale GPU buffer or clipped bounds. Test the first pose, a repeated pose, a changed pose and a return to rest. Measure the cost of the changed operation separately from full frame intervals.
 
+## Check what should stay still
+
+A mesh can keep every triangle facing forward while stretching a neighbouring feature. Compare open, partial and closed expressions at the same head pose. Track stable landmarks such as the eye sockets and the base of the ears relative to the head, accounting for intended motion. Check the result at gameplay and portrait scales. Verify that each capture contains the character after the transition and that the expression actually changed.
+
 ## Preview and execution
 
 Compare the physical object in the scene with its close-up, instructions and keyboard order. Use asymmetric values so a swapped pair is visible. If a clue describes spatial relationships, check that the same directions make sense on the interactive surface. Read both sets of rendered indicators independently after a partial move, a wrap and a reload. Identical starting values or a solved screenshot alone can hide a reversed mapping.
