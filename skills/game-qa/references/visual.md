@@ -15,6 +15,10 @@ Place a movable marker on each fixed landmark it can share a position with. Chec
 
 When the player solves a puzzle by comparing positions, test the comparison during selection. Put a correctly aligned pair next to a near miss. Capture the same edges at rest, hover, keyboard focus, selection, cancellation and after a move. Verify the intended match remains visible while deciding which piece to move. Compare the rendered endpoints with fixed landmarks at multiple scales and in reduced motion. If selection shifts the apparent answer, use an outline or a separate handle, or keep a clear reference at the original position.
 
+## Direction previews
+
+Compare the rendered arrowheads for each affected piece against an independent list of origins and destinations. Include unmoved pieces and verify that no arrow appears there. Test each direction at multiple scales. Sample the angled strokes away from the shaft and shared corners so an arrow pointing sideways cannot pass as one pointing up. Check the landing against the preview and verify that previewing alone changes no puzzle state.
+
 ## Crossing a stationary piece
 
 Sample the whole arc in both directions. At the highest point a mover may clear its neighbour while clipping a label above it. During takeoff and landing the trailing edge can still cut through the neighbour. Compare the stationary piece and nearby labels against the settled board at each sample, including the edges between slots. Reverse the direction to expose occlusion caused by draw order. Verify a visible change in the flight path itself so a covered screen or disabled animation cannot pass. Check the reduced-motion result against the settled pose separately.
