@@ -6,7 +6,8 @@ import math
 import sys
 
 
-def measure(rows, minimum_fps, p99_ms, maximum_ms, minimum_seconds, maximum_fps=None, group_by=(), require=()):
+def measure(rows, minimum_fps, p99_ms, maximum_ms, minimum_seconds, maximum_fps=None, group_by=(), require=(),
+            short_ms=None, maximum_short_run=None):
     limits = minimum_fps, p99_ms, maximum_ms, minimum_seconds
     if not all(math.isfinite(x) and x > 0 for x in limits) or maximum_ms < p99_ms:
         raise ValueError("invalid timing limits")
@@ -17,6 +18,12 @@ def measure(rows, minimum_fps, p99_ms, maximum_ms, minimum_seconds, maximum_fps=
     expected = dict(require)
     if len(expected) != len(require) or any(not k.strip() or not v.strip() for k, v in expected.items()):
         raise ValueError("invalid or duplicate required field")
+    if short_ms is not None or maximum_short_run is not None:
+        if (short_ms is None or not math.isfinite(short_ms) or not 0 < short_ms < p99_ms
+                or type(maximum_short_run) is not int or maximum_short_run < 0):
+            raise ValueError("supply a positive short interval below the p99 limit and a nonnegative run limit")
+    run = longest = total_short = 0
+    first_longest = None
     violations = {}
     groups = {}
     intervals = []
@@ -32,6 +39,11 @@ def measure(rows, minimum_fps, p99_ms, maximum_ms, minimum_seconds, maximum_fps=
         previous = end
         dt = (end - start) / 1000
         intervals.append(dt)
+        if short_ms is not None:
+            run = run + 1 if dt < short_ms else 0
+            total_short += int(dt < short_ms)
+            if run > longest:
+                longest, first_longest = run, index - run + 1
         for field, value in expected.items():
             observed = row.get(field)
             if observed is None or not str(observed).strip():
@@ -62,6 +74,11 @@ def measure(rows, minimum_fps, p99_ms, maximum_ms, minimum_seconds, maximum_fps=
     failures.extend(violations)
     result = dict(frames=count, seconds=seconds, fps=fps, p99_ms=percentile,
                 maximum_ms=worst, worst_frame=intervals.index(worst) + 1, failures=failures)
+    if short_ms is not None:
+        result["short_intervals"] = dict(below_ms=short_ms, count=total_short, longest_run=longest,
+                                         first_frame=first_longest)
+        if longest > maximum_short_run:
+            failures.append("short_run")
     if group_by:
         result["groups"] = list(groups.values())
     if expected:
@@ -75,6 +92,8 @@ def main():
     for name in ("minimum-fps", "p99-ms", "maximum-ms", "minimum-seconds"):
         parser.add_argument("--" + name, type=float, required=True)
     parser.add_argument("--maximum-fps", type=float)
+    parser.add_argument("--short-ms", type=float, help="Count consecutive intervals strictly below this duration.")
+    parser.add_argument("--maximum-short-run", type=int, help="Longest permitted run. Supply with --short-ms.")
     parser.add_argument("--group-by", action="append", default=[], metavar="COLUMN",
                         help="Report counts and peaks by label. Repeat to combine columns.")
     parser.add_argument("--require", nargs=2, action="append", default=[], metavar=("COLUMN", "VALUE"),

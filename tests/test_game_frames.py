@@ -33,6 +33,19 @@ class Frames(unittest.TestCase):
     def test_repeated_stutter(self):
         self.assertEqual(self.check([12000, 22000] * 150)["failures"], ["fps", "p99"])
 
+    def test_burst_hidden_by_average(self):
+        values = [16840] * 150 + [7000] * 5 + [16840] * 145
+        self.assertEqual(self.check(values)["failures"], [])
+        result = measure(trace(values), 59.5, 20, 50, 5, 60.5, short_ms=9, maximum_short_run=2)
+        self.assertEqual(result["failures"], ["short_run"])
+        self.assertEqual(result["short_intervals"], dict(below_ms=9, count=5, longest_run=5, first_frame=151))
+        separated = measure(trace([8000, 9000, 8000]), 50, 20, 50, .01, short_ms=9, maximum_short_run=1)
+        self.assertEqual(separated["failures"], [])
+        self.assertEqual(separated["short_intervals"]["longest_run"], 1)
+        for threshold, limit in [(None, 2), (9, None), (9, -1), (float("nan"), 2), (20, 2)]:
+            with self.assertRaises(ValueError):
+                measure(trace(values), 59.5, 20, 50, 5, short_ms=threshold, maximum_short_run=limit)
+
     def test_short(self):
         self.assertEqual(self.check([16667] * 30)["failures"], ["duration"])
 
