@@ -77,6 +77,8 @@ Freeze the same simulation time, animation phase, camera, settings and input sta
 
 ## Preview and execution
 
+Compare the physical object in the scene with its close-up, instructions and keyboard order. Use asymmetric values so a swapped pair is visible. If a clue describes spatial relationships, check that the same directions make sense on the interactive surface. Read both sets of rendered indicators independently after a partial move, a wrap and a reload. Identical starting values or a solved screenshot alone can hide a reversed mapping.
+
 When a control previews several changes at once, capture the display before focus, during the preview and after activation. Derive the expected changes from the player-facing rules. Check that focus preserves the current values and marks every affected target. Compare each predicted direction with the actual change and check that unmarked targets stay put. Include a mixed case where one value rises and another falls. Move focus to an unrelated control and verify the prediction clears. Repeat with keyboard focus and pointer hover.
 
 For an aiming guide, route preview or predicted landing, check sightlines from every control position once the character arrives. Compare the farthest reachable markers and all alternate routes. The controls may remain readable while the character hides the feedback needed to use them.
