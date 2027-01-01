@@ -270,3 +270,7 @@ Reconcile a review register with the full world inventory. Track whole locations
 ## Check overlapping motion in the final scene
 
 Watch moving props against every nearby character at normal speed. Freeze the approach, the nearest pass, release and follow-through with the full silhouette visible. A line on a different depth plane can appear to grow from a face or hand for only a few frames. Check facing, walk stops, camera crops and the reduced-motion pose. For unintended contact, change the blocking or trajectory and replay. Where practical sweep the path against the vulnerable region in screen coordinates and keep before and after captures. Geometry alone cannot show which object a player sees as the attachment point.
+
+## Compare motion at each viewing scale
+
+When a mechanism works both in the scene and in a close view, check the clearance of the rendered pieces independently in each. The spacing, outline thickness and arcs can scale differently. Sample each path through its closest pass, including the return trip. Measure the gap between visible edges. Where Undo should reverse a move, compare the same piece at complementary phases and try reversing midway. Check the actual image at the smallest supported size, including the player's standing position. Switch views between a move and its reversal and verify a single shared history.
