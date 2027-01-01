@@ -201,6 +201,8 @@ Use the index to return to an actionable note from the wrong page after later no
 
 When adding a contextual control, compare its internal action name with existing actions across the game. Check both use and inspect in every location that reuses the name. An early return in a global handler can swallow a valid local command before routing reaches its owner. Run the dedicated location test even if the main story route passes.
 
+Repeat this check for shared panel identifiers. When guidance is enabled, assert that the suggested action is available in the current panel, has a visible marker and activates the intended control. A valid answer from another location may disappear silently when the renderer filters out unavailable actions. Check the optional panel directly, including the alternative route where no choice should be suggested.
+
 Exercise independent pickups in both orders. Include a visit with both items visible, a partially completed task, a reload and the state after one control retires. Check every visible button’s bounds, hit result and keyboard activation against what it displays. Capture the crowded state. Separate screenshots of each item alone can miss a shared slot.
 
 A shared pause flag can be active for several unrelated screens. Verify that a new command belongs to the screen providing the controls. Repeatedly query each screen's actions before and after opening a shortcut, including fixed choice lists and lists with a single exit. Compare order, duplicates, hit targets and keyboard focus. Inspect engine errors even on a successful route. A caller that appends to a shared list may change the next frame or fail on a read-only list.
