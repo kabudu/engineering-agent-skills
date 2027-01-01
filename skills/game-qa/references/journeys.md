@@ -261,6 +261,8 @@ Keep confirmed observations separate from editable guesses. Enter a guess that f
 
 ## Repeated labels on distinct targets
 
+When guidance proposes recovery, compare the highlighted action with the nearby instruction and explicit hint in the same frame. A correct highlight can contradict an instruction still asking for the next forward move. Check both after each undo, reload and change of assistance mode. Preserve the unaided challenge when guidance is off.
+
 If a clue can describe more than one selectable object, follow each matching choice. Record which object received the input by position or stable identity. Two paths can display the same words so far while only one can finish. Save each path and verify that loading restores the exact selections, their order, the next legal actions and the available recovery. Check whether the most explicit hint distinguishes the right copy using a visible or accessible cue. Follow the hint using the actual controls. Repeat for translations that turn previously distinct labels into the same word and for layouts that reorder the choices.
 
 ## Routes that change with a decision
