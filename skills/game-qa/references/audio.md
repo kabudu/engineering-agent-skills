@@ -20,6 +20,8 @@ Write down the intended sequence independently of the playback code. Include ove
 
 Solve again with audio muted and motion reduced. Check that the same distinctions survive in shapes, text or static positions and that the player can inspect them without racing a moving cursor. Change a control during playback, stop, replay, leave and reload. Check for stale cues, stuck indicators and any change to the saved solution. Measure timing separately during an isolated real-time run if concurrent test jobs affect recording speed.
 
+For a sequence players assemble, deliberately swap two entries in a full answer. Compare each preview's audible cue, visible marker and caption with the player's actual order. Distinguish slot positions from input shortcuts. With audio muted, keep the description available on focus or hover at the player's reading pace. Interrupt a replay with a preview, pause and resume, then wait beyond the next expected cue. Confirm no extra cue plays and the saved answer and progress survive a reload unchanged.
+
 ## Exercise transitions
 
 When the last reply leads directly into another scene, compare the visible subtitle, playback, active speaker and cue identifier on both sides of the transition. Check the quiet destination before interacting. A leftover ID can inflate measured reading time or keep effects active after speech has stopped. Verify an upper bound on display time as well as a minimum. Keep the last history entry separate from current playback.
