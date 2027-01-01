@@ -291,6 +291,8 @@ For a revision, compare the entire sequence again. Can the player explain why th
 
 When a puzzle simulates an outcome before applying it, separate the preview, a successful local test and the actual change elsewhere. Set a correct preview before meeting the prerequisites. Verify what the player can see and hear, what guidance recommends and what remains locked. After a successful test, revisit the destination before delivery. Confirm that only the intended intermediate result exists. Complete delivery, reload and compare the destination, records and any follow-up messages on each branch. A shared success flag can make an effect or a reply appear too early.
 
+When a move can meet the final requirement and enter the goal at once, preview it before committing. Compare three cases from independent fixtures. Arrive with one requirement missing, finish it on arrival, and finish it earlier. Check the visible prediction against the actual transition, including after a reload. A counter checked before the move can reject a valid finish in the preview even when play succeeds.
+
 ## Optional puzzle guidance
 
 Replace the known solution in a playthrough with a loop that follows the suggested action through ordinary controls. Check that the marker, hit target and keyboard action agree. Inspect the rendered result on small controls and with focus, hover and accessibility overlays active. Bound the loop and report the state and last move if it stalls.
