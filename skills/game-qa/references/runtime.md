@@ -60,6 +60,10 @@ For brief events, mark the frame where each event starts separately from later f
 
 A fixed walk can make elapsed time and location look like the same cause. Record position, action and monotonic time for each frame. Compare every pass through the suspect area, then vary the starting end or delay the first action by a known amount while keeping other settings fixed. Check both the original time window and the original location. A repeat in another scene is useful as a control. A clean repeat alone leaves the cause unresolved.
 
+## First appearance of a symbol
+
+If a frame stalls when a label first gains an icon or a new script, check whether the primary font contains those characters. In a fresh process at the actual display scale, compare the same label with and without the symbol and record first and repeated draw costs separately. Align the frame trace to the action that reveals it. Repeat on the packaged build and verify legibility at each supported size. Attribute only the measured component of the delay to font fallback.
+
 ## Reusing rendered artwork
 
 When profiling points to repeated drawing, separate what never changes from what carries live state. If you replace drawing commands with a texture or cache, compare the same route and scene state before and after. Measure both ordinary frames and transitions. Check the exported build at minimum size and a fractional scale. Exercise every variant in a different position, restore a changed layout, undo it and verify the final view against an independent expectation. Watch for clipped edges, neighbouring pixels leaking into a tile, doubled shadows and lighting frozen into a moving object. A reproducible texture proves the generator is consistent. Only the rendered scene can show whether the right object appears at the right moment.
