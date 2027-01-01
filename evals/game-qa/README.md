@@ -4,6 +4,8 @@ Use these unbranded scenarios when changing the skill. Give the reviewer only th
 
 | Task and input | Expected evidence | A failure to catch |
 |---|---|---|
+| An invalid move opens a single Close action. Clicking Close and pressing Enter from the first column both work. | Open it from each column and an unavailable Undo. Count key presses and compare the held item and history after dismissal. | A stale focus index consumes the first Enter from later columns. |
+| A workshop offers repairs on the first visit and a calibration puzzle later. The guided run reports two completed panels there. | Assert the active task and completion state on each visit in order. Count the workshop once for location coverage. | Repeating repairs twice gives the expected panel total while calibration has no guidance. |
 | A character waves. Skeleton lengths pass. A resting glove is painted on the wall. Review the animation. | Inspect the full image, the vacated region and an intermediate pose. Compare with a clean idle pose. | Reporting success from skeleton assertions alone |
 | A shortcut completes a puzzle. Its keyboard confirmation fails after loading. Verify readiness. | Run keyboard-only play through a profile reload and completion in the shipped shell. Check replay, preference retention and absence of side effects on live saves. | Repeating only direct action calls |
 | A painted sign looks clean in the source and speckled in the small gameplay view. A blur removes the speckles and the tiny directional arrow. | Inspect the smallest packaged view at rest and during movement. Check sampling and mipmaps, compare the smooth interior against both controls, and verify the arrow and edges separately. | Accepting a low noise score after the clue disappeared |

@@ -155,6 +155,8 @@ When a journal doubles as a puzzle, test the boundary between reading and acting
 
 ## Guidance when a room changes purpose
 
+Track location coverage separately from the ordered tasks completed there. Assert each task by its active controls or state. A second visit can add a puzzle without adding a room, and repeating the first puzzle twice can pass a count alone.
+
 With guidance enabled, revisit a solved location when it offers a different task. Follow the markers through the new puzzle and then open each optional conversation or personal choice in the same interface. Verify that no answer inherits a marker from a previous task or from its position in a list. Check that the guide stays silent on choices even after a reload. Include a positive control where the same setting visibly marks a known puzzle step so a disabled guide cannot pass the test.
 
 ## Repeated guidance on cycling controls
