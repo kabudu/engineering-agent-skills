@@ -167,6 +167,8 @@ A recommended control can stay the same while its value changes. Follow the mark
 
 For a two-step command, ask for help before selecting anything, after selecting the recommended source and after selecting a different source. Follow the displayed instructions literally. Check whether they explain how to cancel or change a selection when needed. Include an empty source, a valid but inconvenient move, an already solved arrangement and a save made with a selection pending. Verify that hints do not change the puzzle state.
 
+When several finishes or equally short routes exist, test every possible first selection on a small board. Independently compute the distance to the nearest finish from each state. Group all moves that reduce that distance by their first selection, including reversed orders when permitted. If the player holds a useful piece, check that the guide continues with it even when another solution comes first in the solver. Compare the hint and marker after each change of selection without moving any pieces.
+
 When solving and confirming are separate actions, test help in the interval between them. A solver that returns no further moves may be correct while the visible help control appears broken. Check that help names the next available action, leaves confirmation to the player and updates if the solution is disturbed. Test after reload too.
 
 ## First contact outside the usual introduction
