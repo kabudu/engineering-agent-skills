@@ -345,6 +345,8 @@ Trace a full playthrough and mark where the player learns a rule, makes the deci
 
 Look for runs of rooms where the scenery merely opens another panel. If the player can already see the relevant objects, try manipulating them in place. Verify that the actors, props and sound react, including on mistakes, and that the changed state survives leaving and returning. Keep close-ups where they enable precision or legibility. Test the same interaction with reduced motion, keyboard and nonvisual controls, and check that any alternate view uses the same state and rules.
 
+For concentric or curved controls, sample the visible track and both edges of its active band at several angles. Round to real display pixels at each supported scale before mapping back to the scene. Check the hub, gaps and rim separately. Click the moving marks themselves, then verify which part changed and which stayed put. A passing test of a large equivalent button says nothing about the smaller physical target.
+
 When an action includes collecting a prop, carrying it and placing it, interrupt each stage separately. Cancel, change destination, pause and reload. Verify where the prop belongs, which step advances the puzzle and what Undo removes. Inspect the moving hand, the source and the destination in the same frames. Check for duplicate or floating props, especially where a character turns. After completion, hit-test the scene again. Retiring an interaction can expand a neighbouring target over a control that still matters.
 
 ## Check shortcuts into completed scenes
