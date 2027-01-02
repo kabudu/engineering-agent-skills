@@ -239,6 +239,8 @@ An image test that positions the actor out of the way can pass while a normal in
 
 Test a one-step move across the wrap point in both directions. Inspect intermediate frames for a full revolution in the wrong direction. Interrupt the move with an adjacent control that also drives the same pointer. For a small dial, sample a band between the hub and labels along each candidate bearing, compensating for perspective, scale and borders. Require a clear winner over every other bearing. Include a blank face and a face with a second pointer as negative controls. A bright sample at the expected angle alone can accept both an old painted hand and its moving replacement.
 
+For coupled motion, interrupt a move affecting A and B with one affecting B and C. Sample all three at the same timestamp before and after the input. B should continue from its visible pose, C should start from rest, and A should finish on its original schedule. Repeat with Undo before the second move settles. Check the completion time as well as the final pose. A shared timer can restart an unrelated part without changing its destination.
+
 ## Distinguishing places
 
 Start with the intended player experience. List which places should feel related, which boundaries should signal travel and where repetition or disorientation is deliberate. Agree on a landmark or other cue for each decision the player must make. For a deliberately repeated layout, check whether players can still find the required exit or recognise a meaningful change.
