@@ -257,6 +257,10 @@ Record the expected location, the reviewer’s guess, the cue they used and any 
 
 After a repaint, compare the playable composite with the old frame. Check entrances, foot contact, moving light sources, target centres and edges. Test before and after collecting painted objects and after reload. Recheck any patches sampled from the old scenery. A logical hit test can pass with the control over empty space.
 
+## Check intermediate images when paths converge
+
+Some puzzles let different inputs reveal the same picture. Capture the editable surface, the result of the player’s operation and the final reveal separately for each path. Identify which details must differ and when they should become identical. Read the rendered marks against an independently specified example at each supported scale. A check of the final picture alone can miss a machine that always displays the same input. Try swapping the intermediate captures and require the check to fail.
+
 ## Keep state changes out of the base painting
 
 For local lighting, compare the source, its intended subject and an area that should stay unchanged. Hold actor position and exposure constant and sample the same patches after transitions settle. Check that another light stays off and that the illuminated detail remains legible. Check the path against the visible interface too. New foreground scenery can force an otherwise clear walk under an inventory bar.
