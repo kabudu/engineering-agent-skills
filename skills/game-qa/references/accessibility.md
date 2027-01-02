@@ -8,6 +8,7 @@ Start with the barriers to playing. Inventory required actions, information and 
 - Freeze a representative state. Capture default, enlarged and restored text without moving the pointer. Include a known responsive label as a control. Measure the rendered glyph height of the same word and check each promised area separately. A wider panel, changing cursor or animated background can produce a pixel difference with unchanged text.
 - Combine the smallest viewport with the largest type, long translations, maximum values, focus marks and adverse puzzle states. Inspect line wrapping, spacing to the next heading, table columns and the last entry above navigation. Test several consecutive wrapped entries. Verify every entry remains reachable exactly once when paging and that a mid-task change preserves selections and focus. Recheck a window with borders using the actual viewport transform.
 - Check contrast on busy art and in different lighting states. Verify shape, pattern or explicit text conveys any essential colour distinction. Include selected, disabled and error states.
+- Check symbols together across the whole scene. Capture a valid selection that succeeds, the same selection that fails and an unselected control. View them without colour or animation at the smallest size. Ask a fresh player which setting is active and which result is blocked. Give the setting and its consequence distinct cues if the same mark could mean either.
 
 ## Equivalent ways to play
 
