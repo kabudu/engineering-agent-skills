@@ -101,6 +101,8 @@ Confirm each image contains the intended visible subject before comparing pixels
 
 When art changes, check whether a pixel test still measures the visible state or merely the previous palette. If a surface covers an object, compare each covered region with an independent sample of the same material visible in that frame. Also check that the underlying object is absent. Exercise both directions, including earlier and later saves. Require a clear difference between those states so an empty or uniformly dark capture cannot pass.
 
+For repeated thin strokes, measure each stroke separately. A renderer can distribute a single stroke over different numbers of pixels at different scales. Sample a narrow band along each expected line and count distinct positions along its length so a thicker neighbour cannot compensate for a missing line. Verify real captures at each scale, then mask each stroke in turn on a test copy and require a failure for every omission.
+
 Freeze the same simulation time, animation phase, camera, settings and input state in each build. Capture into fresh folders. At readback, assert the expected screen and check for focus-loss menus or unexpected overlays. Require the same complete set of image names and dimensions before computing differences. Inspect the composites and local detail, especially text, thin strokes, alpha edges and lighting. A low whole-frame error can hide a missing cursor or a covered scene. Keep image readback out of performance trials.
 
 ### Reflections and paired views
