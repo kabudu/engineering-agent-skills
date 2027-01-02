@@ -13,6 +13,8 @@ Where a panel combines permanent instructions with changing feedback, capture th
 
 Place a movable marker on each fixed landmark it can share a position with. Check that both are identifiable at the smallest supported display size, including during selection and after restore. Compare any enlarged or cropped explanation with the playable map. Preserve orientation, relative spacing and the number of steps to a relevant edge. Mark any omitted area clearly so a crop cannot suggest a false boundary.
 
+When changing perspective on a playable surface, check which side of each line the player sees. Measure endpoints and landmark centres from the rendered surface independently of the rules. Try the closest misses on both sides, including wrong arrangements. Compare the visible result with the enlarged view, the spoken description and the outcome. For a small set of positions, enumerate every shape. If a thick stroke hides a distinction, provide a readable sign or text equivalent.
+
 When the player solves a puzzle by comparing positions, test the comparison during selection. Put a correctly aligned pair next to a near miss. Capture the same edges at rest, hover, keyboard focus, selection, cancellation and after a move. Verify the intended match remains visible while deciding which piece to move. Compare the rendered endpoints with fixed landmarks at multiple scales and in reduced motion. If selection shifts the apparent answer, use an outline or a separate handle, or keep a clear reference at the original position.
 
 ## Direction previews
