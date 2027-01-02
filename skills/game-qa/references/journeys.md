@@ -355,6 +355,8 @@ Look for runs of rooms where the scenery merely opens another panel. If the play
 
 For concentric or curved controls, sample the visible track and both edges of its active band at several angles. Round to real display pixels at each supported scale before mapping back to the scene. Check the hub, gaps and rim separately. Click the moving marks themselves, then verify which part changed and which stayed put. A passing test of a large equivalent button says nothing about the smaller physical target.
 
+When the centre has its own action, start drags at the diagonals where a rectangular hit area can extend over the inner track. Confirm that a drag across the angle wrap takes a single step in the intended direction. Compare the live preview with the committed result and cancel once after crossing the wrap.
+
 When an action includes collecting a prop, carrying it and placing it, interrupt each stage separately. Cancel, change destination, pause and reload. Verify where the prop belongs, which step advances the puzzle and what Undo removes. Inspect the moving hand, the source and the destination in the same frames. Check for duplicate or floating props, especially where a character turns. After completion, hit-test the scene again. Retiring an interaction can expand a neighbouring target over a control that still matters.
 
 ## Check shortcuts into completed scenes
