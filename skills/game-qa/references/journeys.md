@@ -109,6 +109,10 @@ When an overlay repeats the name of an object in the scene, verify each visible 
 
 When a recording teaches a clue, identify the precise moment when the game credits it. Pause and reload before that moment and again after it. Try manual advance, rapid skips, automatic playback and replay. Check the journal, unlocked action and dialogue history independently. Confirm that an interrupted player can recover the clue, replay never duplicates a reward and leaving stops all playback layers. Inspect close-ups at full size during a blink and an open vowel, including the most tightly cropped shot.
 
+## Long exchanges in automated play
+
+Run a conversation longer than the test driver’s usual advance limit. Check the actual final line, the action that becomes available after dismissal and the absence of early credit. Use a bound that accommodates the authored exchange and fail explicitly if lines remain. When a route stalls, report the last line reached and whether the driver stopped sending input. Include printed dialogue and accessible actions.
+
 ## Skipping into a follow-up message
 
 When a skippable action leads to a new message, test each skip input before, during and after contact. Check the rendered message immediately after one input, including a click on a dimmed background control. One gesture should finish the action and leave the new message readable until separately dismissed. Pause during the action and verify that motion and delayed effects resume together. Compare with reduced motion and reload, checking that the reward is granted once and the clue remains recoverable.
