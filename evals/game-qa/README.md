@@ -319,4 +319,6 @@ Two foremen propose different bridge sites. Talking to either draws a temporary 
 
 A puzzle asks players to restore a panorama by lining up a skyline. The official order passes, but two other orders look almost continuous on the compact display. Require independent measurements of each rendered edge at minimum size, the closest incorrect arrangement, selection stability and agreement with the expanded view. Reject a test that reads only the saved order or checks one winning screenshot.
 
+A nested navigation check faults halfway through its final return trip. The shared runner still prints an empty failure list and exits normally. Require the final scene assertion and a unique completion marker inside the nested check. Reject a missing or duplicate marker and any earlier engine error, even with a clean outer summary.
+
 Run `python3 -m unittest discover -s tests -p "test_game*.py" -v` from the repository root. These deterministic fixtures cover channel isolation, silent windows, a single full-scale transient, missing audio and invalid evidence. The timing fixtures cover slow delivery, isolated and repeated hitches, short samples and gaps. The route fixtures cover recovery loops, traps, unreachable states and broken references. These tests exercise the helpers only. Keep future evaluations free of private project assets and identifiers.
