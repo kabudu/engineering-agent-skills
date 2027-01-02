@@ -323,4 +323,6 @@ A nested navigation check faults halfway through its final return trip. The shar
 
 A signal lamp flashes two colours together and then goes dark for one beat. A transcript lists both colours in order and omits the gap. Replay recreates the Stop button on each flash. Expect a failed check even if the sound and animation agree. Require an untimed account of simultaneity and silence, uninterrupted focus on Stop and a mid-play edit that cancels stale cues.
 
+A two-cell crate is announced only at its first cell. A second crate blocks the next square, but a longer drag can drop into an empty square beyond it. Expect failures for the missing occupied cell and for jumping the obstruction. Compare the announced legal moves with actual movement by pointer and keyboard before and after reload.
+
 Run `python3 -m unittest discover -s tests -p "test_game*.py" -v` from the repository root. These deterministic fixtures cover channel isolation, silent windows, a single full-scale transient, missing audio and invalid evidence. The timing fixtures cover slow delivery, isolated and repeated hitches, short samples and gaps. The route fixtures cover recovery loops, traps, unreachable states and broken references. These tests exercise the helpers only. Keep future evaluations free of private project assets and identifiers.
