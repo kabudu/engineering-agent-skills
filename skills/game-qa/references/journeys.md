@@ -263,6 +263,8 @@ For puzzles that accept a set of choices, distinguish the number of successful i
 
 ## Choices that change the puzzle rules
 
+When players can compare mutually exclusive offers in the scene, preview both in each order. Keep the first confirmation target and its assistive action. Switch offers, try the old target during travel and after arrival, then withdraw the new offer. Check that inspection, withdrawal and a save before acceptance leave the choice open. Confirm at the physical destination shown by the preview. Compare the committed layout and the restored layout with the last preview. Assistance must respect any choice the design reserves for the player.
+
 If an earlier decision changes a later puzzle, pair identical board states across the branches. Include a position that wins on one branch and fails on the other, then reverse the test. Compare the displayed obstacles, rejection text, hints and save validation with independently derived answers for each branch. Load the two saves in alternating order within one session to catch rules cached from the previous playthrough. Check old evidence and local help after each solution.
 
 ## Verifying a network puzzle
