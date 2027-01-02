@@ -327,4 +327,6 @@ A two-cell crate is announced only at its first cell. A second crate blocks the 
 
 A rotary selector has a centre button. Grabbing the inner ring at forty-five degrees closes it, but the four cardinal directions work. An animated preview also reverses when the pointer crosses the zero angle. Expect checks along the diagonal, a drag across zero in both directions, and a cancelled preview. Verify the selected value and that the centre action never fired.
 
+Dragging out a measuring tape previews the correct length, but the old grip covers the last digit until release. The two coloured markers stay visible. Require a failure with a comparison of the complete readout while held and after release, plus cancellation restoring the grip. Matching both marker colours alone is insufficient.
+
 Run `python3 -m unittest discover -s tests -p "test_game*.py" -v` from the repository root. These deterministic fixtures cover channel isolation, silent windows, a single full-scale transient, missing audio and invalid evidence. The timing fixtures cover slow delivery, isolated and repeated hitches, short samples and gaps. The route fixtures cover recovery loops, traps, unreachable states and broken references. These tests exercise the helpers only. Keep future evaluations free of private project assets and identifiers.
