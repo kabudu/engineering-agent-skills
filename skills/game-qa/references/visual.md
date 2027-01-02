@@ -195,6 +195,8 @@ If an overlay skips drawing the world behind it, capture its edges before, durin
 
 ## Reading the same instrument in two views
 
+For a puzzle solved by matching visible edges, measure the joins in the final image. Compare the intended arrangement with the closest wrong one at the smallest supported size. If the set is small, score every arrangement by its worst mismatch and verify that the intended solution is distinguishable under the same tolerance. Check the underlying marks again after selection, hover and magnification. Decoration or a raised piece can make the correct join look broken. Keep the measurements independent of the internal answer key.
+
 When a puzzle has a close-up and a smaller instrument painted into the scene, compare both at initial, partial, solved and restored settings. Dismiss the close-up before capturing the scene. Read the displayed values independently from the final pixels or by inspection. Reject ambiguous readings. A test that checks the game variable twice will miss a dial frozen in the background art. Keep an example with the original static art as a negative control. For moving, finely detailed props, compare consecutive frames near the smallest rendered size and verify the exported texture’s mipmaps and filtering if fine details sparkle.
 
 For a pointer moving over a graduated scale, sweep every marked value using the actual control. Read the pointer direction separately from numeral legibility. Inspect the ink under the pointer, especially on diagonals and at the smallest supported size. A correct angle and matching text readout can still hide the very number the player needs. Verify the return sweep and intermediate transfers between linked instruments.
