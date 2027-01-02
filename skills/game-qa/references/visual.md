@@ -205,6 +205,8 @@ Check character markers against the full motion of the eyes, brows and mouth. Fr
 
 Where players can reveal every target, freeze the scene and compare each focused label with the other markers hidden and visible. Check the rendered text, especially when neighbouring markers draw later. Then check the reverse direction. Does the label conceal another marker or a clue painted on the scene? A label moved clear of a symbol can land on an unmarked puzzle detail. Recheck the original puzzle evidence as well as the interface, at each supported scale.
 
+When an object becomes a readable working surface, repeat the marker comparison after the change. Its own marker may now land on text inside its own valid hit area. Crop the rendered clue, toggle all markers with no hover and compare the letters. Include a control crop where a marker must appear so a disconnected toggle cannot pass. Repeat with focus and after restoring the active surface.
+
 ## Collecting output from a machine
 
 Separate completion of a process from collection of its product. Capture the source, output slot and inventory before processing, while the product awaits collection and after transfer. Interrupt the handoff, then reload on either side of the moment ownership changes. Inspect the actual scene after closing any confirmation. A collected item can remain painted in its slot or a machine can still ask for collection even when inventory and save data agree. Verify that an unclaimed product stays recoverable and a claimed one cannot be collected twice.
