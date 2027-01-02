@@ -43,6 +43,8 @@ If Undo reverses a moving piece, capture the composite immediately before and af
 
 Also interrupt an occupied trip with an empty return. The passenger and carrier may share a position at interruption and need different destinations afterward. Check each before the input, at the same timestamp after it and at rest. If focus or help markers move across the sampled area, isolate the moving pictures for the continuity comparison and inspect a separate composite with the markers enabled. Include evidence that the pictures actually moved.
 
+When a game accepts several moves while the first is still animating, distinguish the visible move from the last accepted move. Start one move, queue a different piece and undo before that piece starts. At the same timestamp, check that the first piece stays in place and the second never departs. Let the first finish and compare with an isolated single move. Repeat with two rapid undos so the second press reverses the visible piece. Compare the final picture, saved progress and next available actions with a fresh start. Include a control run that lets both moves finish.
+
 ## Stopping beside interactive objects
 
 Check for accidental tangencies in the composite. A bright fixture touching a hat can read as part of the costume. A companion’s tail behind a shoulder can look like a new limb. Compare the empty set and occupied frame at the smallest supported size. Scrub through idle and speech extremes and check both approaches. Preserve intentional contact such as feet on a ledge while separating unrelated silhouettes. Recheck readability and hit areas after moving or scaling an actor.
